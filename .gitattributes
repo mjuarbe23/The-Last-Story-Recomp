@@ -1,0 +1,2 @@
+# Preserve archived source bytes and mixed upstream line endings for audit hashes.
+* -text
