@@ -1,0 +1,5 @@
+# Browser-only GitHub import
+
+Keep the repo private until licensing and release review are complete. Extract the ZIP into a new folder, not into the current game installation. Open the private repository in the browser, choose **Add file → Upload files**, and drag extracted files/folders in groups of at most 100 files per upload, preserving the directory structure. GitHub limits browser-uploaded individual files to 25 MiB. Make sure hidden `.github`, `.gitignore` and `.gitattributes` are included. If the repo has existing work, use a separate branch for review. Do not upload the ZIP, local dependencies, game files, generated guest code, caches or saves.
+
+This package replaces the previous private source snapshot; do not mix it with `builder-reference`. If you already uploaded that folder, remove its obsolete files via the browser or use a fresh branch/repository. No Git client or GitHub Desktop is required. No source files should be edited in the browser during import: the builder verifies exact archived input hashes.

@@ -1,0 +1,9 @@
+# v0.1.0 extracted-folder-only candidate
+
+This edition intentionally does not include or invoke a Wii disc-image reader or embedded Wii decryption material. ISO/WBFS/split WBFS/RVZ/WIA are not accepted. The full Dolphin archive has been removed from the installer because it includes unrelated disc-decryption code. The matched resource generator, original license texts, and relevant signature-database implementation source are retained. Pinned upstream source: https://github.com/dolphin-emu/dolphin/tree/cfa6508ddd165946d6b75140d314aace21ae35db . This is a reference, not a certification of complete corresponding source.
+
+Use your own already-extracted NTSC-U SLSEXJ DATA folder, containing `sys/`, `files/`, `ticket.bin` and `tmd.bin`, or its parent with a DATA subfolder. Setup verifies the original DOL hash and file table, stages only required files, then recompiles locally. No automatic extraction, keys, downloads, administrator rights or existing-installation changes. Install Microsoft Visual C++ x64 first if necessary: https://aka.ms/vc14/vc_redist.x64.exe .
+
+The underlying graphics, audio and controller runtime is unchanged. The older multi-format build remains a separate private baseline. The owner reported a successful fresh Windows compilation of the folder-only candidate. Previous builds established initial OpenGL/Vulkan gameplay; this is not a full-game or clean-PC certification.
+
+The upstream license collection and reconstructed TEV source are included. Project-owned contributions are offered under GPL-3.0-or-later; see ../LICENSING.md. Original third-party terms are retained. Database-specific terms, exact glyph provenance and full dependency corresponding-source scope are not certified. This change reduces one distribution risk but does not establish legal clearance. Do not distribute compiled game data.
