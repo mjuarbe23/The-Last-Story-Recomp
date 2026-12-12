@@ -1,0 +1,27 @@
+Controller Studio v0.8 photograph credits and licenses
+========================================================
+These are photographs of actual game controllers, cropped and resized into the launcher.
+Any alterations to CC BY-SA photos are made available under the same CC BY-SA 4.0 terms.
+
+Xbox Series Carbon Black photograph:
+Author: uKER
+Source: https://commons.wikimedia.org/wiki/File:Xbox_Series_Controller_Carbon_Black.jpg
+License: Creative Commons Attribution-ShareAlike 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Modification: countertop excluded by approximate mask; scaled and exported as PNG.
+
+Sony PlayStation 5 DualSense (white) photograph:
+Author: Alex Cochrane (Viper polo)
+Source: https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png
+License: Creative Commons Attribution-ShareAlike 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Modification: scaled, white background made partially transparent, exported as PNG.
+
+Nintendo Switch Pro Controller photograph:
+Author: Evan-Amos (Vanamo Media)
+Source: https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg
+License: Public domain (dedicated by author)
+Modification: scaled, white background made partially transparent, exported as PNG.
+
+Only these image assets are under the listed terms. This does not change the license
+of The Last Story game, the launcher source, or the Wii runtime code.

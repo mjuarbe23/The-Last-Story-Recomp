@@ -1,0 +1,212 @@
+{
+  "Xbox": {
+    "leftstick": [
+      163,
+      102
+    ],
+    "rightstick": [
+      341,
+      168
+    ],
+    "dpup": [
+      221,
+      144
+    ],
+    "dpdown": [
+      221,
+      192
+    ],
+    "dpleft": [
+      202,
+      167
+    ],
+    "dpright": [
+      240,
+      167
+    ],
+    "south": [
+      398,
+      134
+    ],
+    "east": [
+      428,
+      103
+    ],
+    "north": [
+      398,
+      70
+    ],
+    "west": [
+      367,
+      103
+    ],
+    "leftshoulder": [
+      153,
+      28
+    ],
+    "rightshoulder": [
+      409,
+      28
+    ],
+    "lefttrigger": [
+      153,
+      10
+    ],
+    "righttrigger": [
+      409,
+      10
+    ],
+    "start": [
+      312,
+      102
+    ],
+    "back": [
+      246,
+      102
+    ],
+    "guide": [
+      280,
+      56
+    ]
+  },
+  "PlayStation": {
+    "leftstick": [
+      205,
+      173
+    ],
+    "rightstick": [
+      355,
+      173
+    ],
+    "dpup": [
+      138,
+      81
+    ],
+    "dpdown": [
+      138,
+      132
+    ],
+    "dpleft": [
+      112,
+      105
+    ],
+    "dpright": [
+      160,
+      105
+    ],
+    "south": [
+      421,
+      141
+    ],
+    "east": [
+      454,
+      106
+    ],
+    "north": [
+      421,
+      72
+    ],
+    "west": [
+      390,
+      106
+    ],
+    "leftshoulder": [
+      139,
+      26
+    ],
+    "rightshoulder": [
+      421,
+      26
+    ],
+    "lefttrigger": [
+      139,
+      10
+    ],
+    "righttrigger": [
+      421,
+      10
+    ],
+    "start": [
+      385,
+      52
+    ],
+    "back": [
+      175,
+      52
+    ],
+    "guide": [
+      280,
+      167
+    ]
+  },
+  "Nintendo": {
+    "leftstick": [
+      153,
+      111
+    ],
+    "rightstick": [
+      341,
+      165
+    ],
+    "dpup": [
+      210,
+      152
+    ],
+    "dpdown": [
+      210,
+      195
+    ],
+    "dpleft": [
+      183,
+      173
+    ],
+    "dpright": [
+      235,
+      173
+    ],
+    "south": [
+      399,
+      141
+    ],
+    "east": [
+      435,
+      109
+    ],
+    "north": [
+      399,
+      76
+    ],
+    "west": [
+      365,
+      109
+    ],
+    "leftshoulder": [
+      170,
+      26
+    ],
+    "rightshoulder": [
+      393,
+      26
+    ],
+    "lefttrigger": [
+      170,
+      10
+    ],
+    "righttrigger": [
+      393,
+      10
+    ],
+    "start": [
+      336,
+      75
+    ],
+    "back": [
+      223,
+      75
+    ],
+    "guide": [
+      312,
+      111
+    ]
+  }
+}

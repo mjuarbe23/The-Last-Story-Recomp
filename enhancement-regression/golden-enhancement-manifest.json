@@ -1,0 +1,60 @@
+{
+  "reference": "TLS_Master_Locked_Bloom_Fixed_Source_2026-12-02.zip",
+  "files": {
+    "tls_selfshadow_v1.inl": "d97a15d77426cb6d1f26f3d9b8204a5fad1f37a04511c71fc5b918871d9b1658",
+    "tls_ssao_experiment_v0.inl": "5804b8c07ecca8225aa87b659b7061f9f1c71fb267197b06757b1389a9580010",
+    "tls_dof_high_v1.inl": "b00618ac6059638c029482ee926e515dae38cfe73a3c06f87181ad67a66a9894",
+    "tls_msaa_v1.inl": "7ddb1f83da3f6674a4bed29c152076bfe263b11d97bc7765c86f5428fda0a8a1",
+    "tls_smaa_vendor.hpp": "1f881f180d90fef4c98a6d53e97b72543b9e925815af1985f4d628bf0014e2ef",
+    "tls_smaa_areatex.h": "126325b3950025aff18e299446a43a0b1b92f780bab9beb1da376cf430b43ab0",
+    "tls_smaa_searchtex.h": "8c1dc14f08bc1466af58909f48bcee4b5d1f8452adcef6fc38453a3ef4093f74",
+    "gxshader.cpp": "1aa858199ed7b0a0eb369eadd7ed9cc0f7d19e52e295db8e1e28328b2d5103a6",
+    "gx.cpp": "cab664f84937b0b5c2e9ce6858a98d8f4af7454270f7372d9d48e6ca9a901a99",
+    "video.h": "0af6e59bc05b2f1a91c2efff210ac9e10db1bf0800736b83f233ff5d06a3d04f"
+  },
+  "shaders": {
+    "FULLSCREEN_VS": {
+      "file": "tls_graphics_utility_shaders.hpp",
+      "sha256": "0bf5a7ae396328f5f16191a296422022bfc9dd4dd740823cdea1700fb8137a90"
+    },
+    "TLS_CAS_FS": {
+      "file": "tls_graphics_utility_shaders.hpp",
+      "sha256": "c7d9d3a859120e2ed0c7570e65988b0e7afcfbe41eba1c1a849085bb3deb8b79"
+    },
+    "TLS_FXAA_FS": {
+      "file": "tls_graphics_utility_shaders.hpp",
+      "sha256": "582f276b6ae75271be3e34111233a13920279a8c3e9a0934a68f57987a63b539"
+    },
+    "TLS_FSR_EASU_FS": {
+      "file": "tls_graphics_utility_shaders.hpp",
+      "sha256": "38b0a9ee1c84a11b4e96ea158fb63ce12e1b0d2fdf0c9a1643b27c8cd908c2e0"
+    },
+    "TLS_FSR_RCAS_FS": {
+      "file": "tls_graphics_utility_shaders.hpp",
+      "sha256": "289f244617108aff823a4a1c5ceb413740a682e19c47c7b4de62eff16f2e56f1"
+    },
+    "TLS_BLOOM_BLUR_FS": {
+      "file": "tls_graphics_bloom.hpp",
+      "sha256": "b0bcb7f4df3d162a767ce71e932fff3c437bbd9d23a8761bba64a8ae284a4c6c"
+    },
+    "TLS_BLOOM_VISUAL_PROBE_FS": {
+      "file": "video.cpp",
+      "sha256": "aff948d008ee362da467b3b1b196d30374cf0eb00c039f3aa2a59f6b6a3dd263"
+    }
+  },
+  "hook_lines": [
+    "tls_ssao_experiment_v0::on_clear(); // SSAO conservative clear guard",
+    "tls_ssao_experiment_v0::finish_xfb(t,x,y,w,h); // XFB-only, guarded preview",
+    "tls_selfshadow_v1::finish_xfb(t,x,y,w,h);",
+    "tls_dof_high_v1::after_copy(dest,tw,th,(bp[0x43] & 7)==3,false);",
+    "tls_dof_high_v1::after_copy(dest,w,h,false,true);",
+    "tls_ssao_experiment_v0::before_draw(); // capture before 2D overlays",
+    "const GLuint tls_dof_high_override = tls_dof_high_v1::before_draw();",
+    "tls_selfshadow_v1::capture(prim,vflags,vtx-4,npieces);",
+    "const bool verified=tls_bloom_lineage.final_match(m);",
+    "tls_bloom_override=tls_bloom_prepare(it->second.name,tls_bloom_setting);",
+    "case VC_THP_FRAME: tls_selfshadow_v1::mark_thp_frame(); tls_ssao_experiment_v0::mark_thp_frame(); break; // THP protection",
+    "tls_msaa_v1::init();"
+  ],
+  "smaa_generation_sha256": "a743430666176bb8af6bc3f7ab217c05639ec9c1c707fd18e4490194496025d3"
+}

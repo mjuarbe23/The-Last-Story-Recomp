@@ -1,0 +1,2 @@
+Controller artwork v0.8.3, calibrated to original user-supplied front-view photographs.
+Static images only; launcher code and game unchanged.
