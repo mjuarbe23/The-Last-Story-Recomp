@@ -65,3 +65,11 @@ See [Dolphin provenance comparison](docs/DOLPHIN-PROVENANCE.md).
 ## License
 
 Project-owned contributions: GPL-3.0-or-later. Original upstream and third-party notices remain in place. See [LICENSING.md](LICENSING.md).
+
+## Support My Work
+
+My projects will always be free. If you enjoy my
+work and would like to buy me a coffee, I would
+greatly appreciate it!
+
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/coolhardy100)
