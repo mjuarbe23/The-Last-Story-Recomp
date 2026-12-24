@@ -1,0 +1,74 @@
+{
+  "glslang-1.4.309.0-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/KhronosGroup/glslang/vulkan-sdk-1.4.309.0/LICENSE.txt",
+    "sha256": "adb783e734e906d1f46db5df29991dbde84bdb0ceab502ac2febb44fe3c2b5f4"
+  },
+  "SPIRV-Tools-1.4.309.0-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/KhronosGroup/SPIRV-Tools/vulkan-sdk-1.4.309.0/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "SPIRV-Headers-1.4.309.0-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/KhronosGroup/SPIRV-Headers/vulkan-sdk-1.4.309.0/LICENSE",
+    "sha256": "ff04ae7e6a468587fe59434fee2e67c0e2a749b592c794b764ff80f30b94a084"
+  },
+  "Vulkan-Headers-1.4.309.0-LICENSE.md": {
+    "url": "https://raw.githubusercontent.com/KhronosGroup/Vulkan-Headers/vulkan-sdk-1.4.309.0/LICENSE.md",
+    "sha256": "ac24e5ea920e4318e4d02c4086ae51f53cfb03feed06c18df1019e7ada1ec7bc"
+  },
+  "PyCryptodome-3.22.0-LICENSE.rst": {
+    "url": "https://raw.githubusercontent.com/Legrandin/pycryptodome/v3.22.0/LICENSE.rst",
+    "sha256": "4e04660d77c1c64e89d79537919fb8240fa21484a7e3db29f358b2c7f84ea073"
+  },
+  "AMD-FSR-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/GPUOpen-Effects/FidelityFX-FSR/master/license.txt",
+    "sha256": "db089274ce766da70f5b7d791029c3486f9f9e27c8c79c652689603d3192e802"
+  },
+  "AMD-CAS-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/GPUOpen-Effects/FidelityFX-CAS/master/LICENSE.txt",
+    "sha256": "e008031a95f6f655def9eaf914118531c9e1055b8ea201eb98b9f95f1af9bec4"
+  },
+  "CMake-3.31.12-Copyright.txt": {
+    "url": "https://raw.githubusercontent.com/Kitware/CMake/v3.31.12/Copyright.txt",
+    "sha256": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+  },
+  "Ninja-1.13.2-COPYING.txt": {
+    "url": "https://raw.githubusercontent.com/ninja-build/ninja/v1.13.2/COPYING",
+    "sha256": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea"
+  },
+  "OpenSSL-3.0.15-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.15/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  "Tcl-8.6.14-license.terms": {
+    "url": "https://raw.githubusercontent.com/tcltk/tcl/core-8-6-14/license.terms",
+    "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16"
+  },
+  "Tk-8.6.14-license.terms": {
+    "url": "https://raw.githubusercontent.com/tcltk/tk/core-8-6-14/license.terms",
+    "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+  },
+  "zlib-1.3.1-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/LICENSE",
+    "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+  },
+  "Inter-OFL-reference.txt": {
+    "url": "https://raw.githubusercontent.com/rsms/inter/master/LICENSE.txt",
+    "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+  },
+  "mingw-w64-c28e9555.zip": {
+    "url": "https://github.com/mingw-w64/mingw-w64/archive/c28e9555bb8800c53449f42a465ad9a5676fce88.zip",
+    "sha256": "4a6393d238e306dbd68408ff3160b1a01f866f5ec0aa0dbee948e219c669ace4"
+  },
+  "llvm-mingw-20260616-build-scripts.zip": {
+    "url": "https://github.com/mstorsjo/llvm-mingw/archive/refs/tags/20260616.zip",
+    "sha256": "4459b61704698b8a22e5c1ed186cb4e8c43830a83af15b790955368cb7719f53"
+  },
+  "pycryptodome-3.22.0-source.zip": {
+    "url": "https://github.com/Legrandin/pycryptodome/archive/refs/tags/v3.22.0.zip",
+    "sha256": "8a0bee82f5bd833bdcc425f34865afa0eb2d11136bef7113f294c335a890b0ee"
+  },
+  "dolphin-cfa6508ddd165946.zip": {
+    "url": "https://github.com/dolphin-emu/dolphin/tree/cfa6508ddd165946d6b75140d314aace21ae35db",
+    "sha256": "4f135b504fc94aaa82d4b5cf4a20156d5cd8ffc76c66e6f0b4e8a4e8935a32e8"
+  }
+}

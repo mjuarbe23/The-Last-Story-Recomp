@@ -1,0 +1,1266 @@
+{
+  "builder/README.md": {
+    "origin": "R2 first-launch save guard correction and regression tests",
+    "sha256": "4f1167921c80c2d64bc314ab804da8f55605bc53b2484806b04297b5f2f9e10f"
+  },
+  "builder/build_from_dump.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "f981e8502b20253082b3ca16c88b01e2225e6997c997129b74f3e6618a67220d"
+  },
+  "builder/build_helpers.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "ffea24a21320f710e891e2757753a5c4cc4cda826dbb148477d8e9129fa893a5"
+  },
+  "builder/game_input.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "33662d4078f0d8ff612385c8493996749f512d0f4b71e85bac2ff2f4328b56ac"
+  },
+  "builder/local-kit-identity.json": {
+    "origin": "R2 repository builder integration; preserved local builder helpers where applicable",
+    "sha256": "8818cfe6d25dd24ecb1cb20fda544f5153efe045cca57aa4e42085d413946398"
+  },
+  "builder/native_launcher/TheLastStoryLauncher.c": {
+    "origin": "R2 repository builder integration; preserved local builder helpers where applicable",
+    "sha256": "e1b71cede81d86e2a59942e6a8dbab8e53b1b397101a719cfa002f8bcba05bf8"
+  },
+  "builder/native_launcher/create_native_launcher.py": {
+    "origin": "R2 repository builder integration; preserved local builder helpers where applicable",
+    "sha256": "e7aadcb6251981fdccb960622ea292454e0c744c108bf9d4d7e8de702c57b4a5"
+  },
+  "builder/setup_gui.pyw": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "3fee8ae91f84574676f1942ac5194bba6b2069b6456b62532c3542afaa8efc5c"
+  },
+  "builder/source-manifest.json": {
+    "origin": "R2 first-launch save guard correction and regression tests",
+    "sha256": "9b748f97a4a0e12d98706a7d75e7bc09b94283ef31753ee158b9f5d6d44ba0f0"
+  },
+  "builder/test_builder.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "93a9f5f1099012aff5c18f19460528992932a17055e482815e0a1680b4793cae"
+  },
+  "builder/test_disc_reader.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "9ba17da4547f6f0ab17687b83db083cc28ee7f84d6534058e1f1be3d07a4e558"
+  },
+  "builder/test_game_input.py": {
+    "origin": "R2 multi-format input integration; new or revised builder-only code, documentation or tests",
+    "sha256": "a9f8c429148e8ed10370294a12b9512586ea48809dcb042e7b1a08b2e28d4a04"
+  },
+  "builder/test_launcher_labels.py": {
+    "origin": "R2 lean launcher UI cleanup and label regression tests",
+    "sha256": "8491ead7be1f4c8fd394cb7c03b3ce08e3b7863db05dc8dad40994adecacf1b3"
+  },
+  "builder/test_nand_backup.py": {
+    "origin": "R2 first-launch save guard correction and regression tests",
+    "sha256": "75ea30f0b6cab18ef06fa89362eab77301cee141124532eb1c73e94d19057a81"
+  },
+  "compile_dual_tev.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "3f34e43284bfdab5119bd57c6cb0610bd5b4f84af107c248c145b432560d7965"
+  },
+  "compile_spirv.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "671c9c2a2174950210dbcab52106820ef887cb0aa0382a9f6b483803b1d679f5"
+  },
+  "enhancement-regression/apply_thp_guard.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "e1987d178a88d55d69629ce9806826459c256260f53fac220da0eff02ab66e28"
+  },
+  "enhancement-regression/golden-enhancement-manifest.json": {
+    "origin": "R2 recovery archive",
+    "sha256": "e3bc222726e0224b5cba8ef46f020ca58f3d760acfd14a6c28733ed6e91e2dad"
+  },
+  "enhancement-regression/verify_enhancement_regressions.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "76fc8289f165ea9bc18443e15f78e2462bd0c2ffddb3ebdf44f97504ddef0952"
+  },
+  "enhancement-regression/verify_thp_binary.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "534c5e08a77f8b3332209b12e061dd5ec05fa35711278fcfccc4dc400e2f0b3d"
+  },
+  "launcher/TheLastStoryLauncher.py": {
+    "origin": "R2 lean launcher UI cleanup and label regression tests",
+    "sha256": "3e285c7df38aba3114e2e23c2855bea9e080ab464c948b7b606f72f73b8d7802"
+  },
+  "launcher/assets/controllers/ARTWORK_VERSION.txt": {
+    "origin": "R2 recovery archive",
+    "sha256": "236d4db2fd0733c0e00fc5a98d4936e591360fd72d77c8e225ac2c75406bd8fb"
+  },
+  "launcher/assets/controllers/CREDITS-CONTROLLERS.txt": {
+    "origin": "R2 recovery archive",
+    "sha256": "caf2ec96ffb066dcfc5efbacacb3b0b19181d21a14548af5ea93df1472a192ff"
+  },
+  "launcher/assets/controllers/hotspots.json": {
+    "origin": "R2 recovery archive",
+    "sha256": "6052421cfe3768b860110a689709cae4345615eb5d2a82232d58c52bd491c001"
+  },
+  "launcher/launcher_gui_entry.pyw": {
+    "origin": "R2 recovery archive",
+    "sha256": "cf3124d95ef14af5a069b2559eb0c0cb3fa2991d7e2e9ab65ee34205800a8ef2"
+  },
+  "launcher/tls_audio_devices.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "69c07b6b9d31dc490e69f2673b5bc7fdb576a5daaafc0bcaef94ffc5240cee4d"
+  },
+  "launcher/tls_controller_studio.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "2da14bb3ea9f785cf1c100faf248396b29fbeace9c798bc95c55dc61c31256fe"
+  },
+  "launcher/tls_diagnostics.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "16a4f272780dd7167b513d7cb58f4154c84ed496c748ed020eb2e627a44398c9"
+  },
+  "launcher/tls_graphics_launch.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "4d4cc2e3be1b854e4236fc217ddd6f0f4fd154b1ecaf9515053f4cb12d6404bd"
+  },
+  "launcher/tls_keyboard_studio.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "6558b50705eb077c4e8a5fe16f236c63344b95a8b4292097cc0cf9554f799952"
+  },
+  "launcher/tls_launcher_core.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "4e36b8ec6cda4d980624bc8d94f40d4e7f82f698724f600ef1c821d1f93756ce"
+  },
+  "launcher/tls_nand_backup.py": {
+    "origin": "R2 first-launch save guard correction and regression tests",
+    "sha256": "37880c2578a6cb594d7db9a04cff8524d9e99239d0900944717ad5f2bcd67475"
+  },
+  "launcher/tls_runtime_features.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "174ebf6a3cd5e111b0b06220ec36f47d8b645bf1cd958c263f7a93a3f3d672a9"
+  },
+  "offline-tests/efb_cache_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "bd01a238c02a04dce5960cbbfe9e04f6bacb5c055b0c9e5ba4ca93237150d385"
+  },
+  "offline-tests/export_utility_shaders.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1930d76d7a8ac3ab807eca604a1deef0fc496b6f56bdb041ce569550f0695673"
+  },
+  "offline-tests/filter_override_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "eee7866fbbd5d5e2c36aca43d05c6aa908152a2c1697b314f525e721931bb417"
+  },
+  "offline-tests/fog_host_config_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "7f4c43189e76da6e50d39c4276122e36fc933e3392ed413cd0cde43d4d199d2e"
+  },
+  "offline-tests/graphics_backend_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "c4a8bd1be0114efc260fef6d1124d623727d74382317a3762bb3492567186c22"
+  },
+  "offline-tests/msaa_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "2ad53a323063af3e626bf3e86b7cb93e79ec05ce0fefbe69c8a6248bd572b67f"
+  },
+  "offline-tests/native_batch_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "c3c15b19430a4fefe54f897fa2a90e6a2d80ecac02a19e48f862ff0029ec572e"
+  },
+  "offline-tests/native_primitive_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "31b639616e5a11a0bbb23deed27d3a40fc32f01d538a57802e3af90e6c379233"
+  },
+  "offline-tests/native_stream_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "4239955445f8e7172cd92319d23e69d97625a1729e11c0e62766ae72d903e631"
+  },
+  "offline-tests/native_texture_cache_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "51768101296ec1e0156df8cb26f087eff6e8f758e2f60ad9451d762a096ed90c"
+  },
+  "offline-tests/new_game_shader_cache_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "df8184c9004e36177c2d1911241a940fb24cd6dbdd323bd1cbdd5aedbcc18b47"
+  },
+  "offline-tests/pe_factor_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "915ff273d9f8f27cda27c35a2915eb6a1f76ff2d61e572c87aa0415441390a76"
+  },
+  "offline-tests/pipeline_disk_cache_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "2888b0f3aff4326730eb3fa17bf9dc630df688808073eb1ba0191bad2de9fa4a"
+  },
+  "offline-tests/runtime_shader_cache_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "e6b6e6d53d1bb9f5677b2d26b6887fa93ae6affd6d0b4ff0fd04c8f8f8ed5c91"
+  },
+  "offline-tests/scene_blur_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "e0d36383a0f9be17a2d8a41af617db45280e68e6d23bf6ae4cbc35614df63e49"
+  },
+  "offline-tests/scene_guard_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "2ff5e3613ba9efca40499f25a7c1934e21d4987617dc9c395152fdddd58034ff"
+  },
+  "offline-tests/selfshadow_gpu_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "c3543648ec773baed32823d8624959740af385b4cd5c815f9b7ac354ef91f7ec"
+  },
+  "offline-tests/selfshadow_native_capture_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "86c59978908a75f5baf2081431f6e649d6cb204bae12ea3be66a9d6a27c4718a"
+  },
+  "offline-tests/selfshadow_plan_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1378c1911efaef509f9f7feb4d6812fc53bbcc7aacd689a7822c5ecb1f4c8d6d"
+  },
+  "offline-tests/selfshadow_shader_parity.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "51dc857992433335198f55db582c8752c7eb32bbed16def9c548da3e33590735"
+  },
+  "offline-tests/shader_disk_cache_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "7c93dc58d9b6624c20b886279ac1c45994bd9cc7300cee96276ba702fc76e8f1"
+  },
+  "offline-tests/shared_efb_geometry_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "775d3983a6f26531992aaddeec9102611c73440719e7273d48a2a0df8f7dd611"
+  },
+  "offline-tests/shared_render_state_parity.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "3a81ed56c35f751dd8bb380cd9e4b9fe767ab45d0867f4223abbe6d804ce2dc7"
+  },
+  "offline-tests/smaa_source_parity.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "3fceaf0679977e31701cbf4a5f270eee0b103ebda871de28791a761e9fa095a6"
+  },
+  "offline-tests/ssao_gpu_regression.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "edca34e51e785e091a2f9ccc11439017fafc28ed5ba91e06c477b9c9a21254a4"
+  },
+  "offline-tests/tev_pixel_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "78220d4fe46404bcfe945acd4a4ae7d106ce47cef7e18aef0403922aa6dbf156"
+  },
+  "offline-tests/utility_plan_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "0fe1a6b72018525726af876011f56e43ea60e0b184c7db9f48e5b88f2f2c79e1"
+  },
+  "offline-tests/utility_shader_source_test.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "bcaaf13765b583ad4a6a9ed10c9cfb5751f673681ef604260d0feed040228bc2"
+  },
+  "runtime_shader_preflight.py": {
+    "origin": "R2 optional local captured-shader preflight; updated explicit input directory",
+    "sha256": "18c9236c75558f8ca01f87221ebd4d27792285e9391885279fa7704afeb9f0db"
+  },
+  "shaders/efb_bloom.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "002e917463d913c12d5e0d5e4b17281f242ad8262feb6b0f4f9ba35dbefe57a3"
+  },
+  "shaders/efb_copy.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e310c38f1ec784424826ac7bb9327928b2407412b99e34be49d4eb1d596f77e5"
+  },
+  "shaders/efb_copy.vert": {
+    "origin": "R2 recovery archive",
+    "sha256": "649c68ff3f71a1e982d46fbd4607ef419af2cd9fc5f950cfba26ceb6910ecaeb"
+  },
+  "shaders/efb_mask_clear.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "1601cc672c57a1b4f347a8bb4a35bfdebca25181dd05c8ee58a87b4de8200fef"
+  },
+  "shaders/efb_msaa_depth.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e582a0bd3a1c3334ee1a6bc99ba00c0cc67cae550ab1ed7bbf0ed361df6a2851"
+  },
+  "shaders/gx_line.geom": {
+    "origin": "R2 recovery archive",
+    "sha256": "f3ec5cc3a66f8db15c478c288dfe863904a9c6aee401262617b74671cbec3cd4"
+  },
+  "shaders/gx_point.geom": {
+    "origin": "R2 recovery archive",
+    "sha256": "88af4c9ef25d97079eb81f12e97094fa54fe355a337fdd11a4d4e1f710d0d140"
+  },
+  "shaders/scene_dof.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "073d5a390ab474be82030370cb36c9bae58c44283ecfb47807faf9dcdbcaa1c6"
+  },
+  "shaders/scene_dof.vert": {
+    "origin": "R2 recovery archive",
+    "sha256": "27b336598c6f145229782add6580edd50da679f4945ebe3f326607543a7c01f7"
+  },
+  "shaders/scene_ssao_ao.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "32c7a7694a69e129f1f31ab28c21c9f68dbc292bf8e9fc4256fa145d6985d1e2"
+  },
+  "shaders/scene_ssao_blend.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "787ad70920cd67fb567d43f80b5735b654417388dba603989ddd04f8e8e4c5c0"
+  },
+  "shaders/scene_ssao_filter.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "19d4a80c3494b4c75b5f6449ae1a10a61ff5d2f9003fd0779cc9185cf76b89a3"
+  },
+  "shaders/shadow_depth.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "dde7560feba6093d644b80278d5b38c6516109b6483b873c0a934fc1c5f07c71"
+  },
+  "shaders/shadow_light.vert": {
+    "origin": "R2 recovery archive",
+    "sha256": "c2bb878abe6a414ac3bbc41cf1c77ddf5d8f1b48955e0132cfc86c6ee7e2a9aa"
+  },
+  "shaders/shadow_overlay.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0c3c2b0ac61f1fe516e400cb9c67c82ef5a6274cf899a479863b34d52d77fc5f"
+  },
+  "shaders/shadow_receiver.vert": {
+    "origin": "R2 recovery archive",
+    "sha256": "e5b4e65b5585796a11178091b78b8283a5a230ff180ac9a7d1ef3703e59e9da8"
+  },
+  "shaders/tev_000.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "140a6fe5521fa27f1cb729734831a2175cadaccab13dc6022c826d7409f59dc7"
+  },
+  "shaders/tev_001.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "b289c4b2d29dcff94822256a4ecd1cbc064de82ddd55df92075c5f6ca917ad3d"
+  },
+  "shaders/tev_002.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "84aee2b4848e56b054adf837fe804fa6162ec1d3fa222f7c1425f97c35c334e0"
+  },
+  "shaders/tev_003.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "a5a9ef1249e96487474c160a7cf180edde080f6dc5d622e8d09bca186509164c"
+  },
+  "shaders/tev_004.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ec9d94301aeea1420dc32320b7bb25e40f0e63ddd3ccb7cd770cb316225f5c1c"
+  },
+  "shaders/tev_005.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "81ea999dbdfd99c71b58b78b3a17d267f56c06f3a68a41da661f3ffa9821fe0d"
+  },
+  "shaders/tev_006.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e504fc64447a67611c22d95e88a52d4cfc06be560ea60b6ddf59c0ddfa0d0727"
+  },
+  "shaders/tev_007.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8f7c1e297375b259cf2944c3b8b85d62405ad1a4e8eadc893caa42f904d818dd"
+  },
+  "shaders/tev_008.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "339939a0a46d2bb558227edab32726cc6aa575af6fb0a7ff28845e9c50ec81b2"
+  },
+  "shaders/tev_009.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ff6325c792fb552045e389c5ec3b96830f45d44f3f78924156cd94b8589e53f2"
+  },
+  "shaders/tev_010.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "024a6c93466f7e289fbe45c9b7e39577ac8dc1e902a73fa080f77a3b73e3fb00"
+  },
+  "shaders/tev_011.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "5d46c767ed42c90e1869188469fff56415d5926c56d20851ef7fc17b6b68f2c0"
+  },
+  "shaders/tev_012.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "b265db7087f263b8fe93b0db7b49d602a6e6265f76308e48a18ffcd7abd76297"
+  },
+  "shaders/tev_013.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "7b73e663e5cfcc8655513e719405abf8ea8ebb15c26ab01e616f4b88d96615ce"
+  },
+  "shaders/tev_014.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "c1ca67878478c5ecde6fe9ebb179ea2cad9ec1b04925816e59261e567ae13318"
+  },
+  "shaders/tev_015.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8963f7b267bfa6d8bf8f7dc436a0862c47d3db8bb946a28263bd78e8957feda6"
+  },
+  "shaders/tev_016.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "2cf47d8c749880e6df15fc7ad76a2e32476867f5458ae27baed95862dbd3a635"
+  },
+  "shaders/tev_017.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e0ce624bb0c0c15a41cfb0d5b734d22bf4877f1b3d4aff2507b0d57d3f662c06"
+  },
+  "shaders/tev_018.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "bc99289aad779571bf3934f51aa1e81c60f09c34bc874d332cebe3c309678501"
+  },
+  "shaders/tev_019.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "1bcedddfe3e2fae911949ab532d828c8c5d5af031c99d5494a2c6bf161cc8157"
+  },
+  "shaders/tev_020.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "9d89005d9951d190e3ad9dd63041fffabb24f3c3e388291a700d435b5ed306c3"
+  },
+  "shaders/tev_021.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "5283362cb5f2a2e28c8b45fe291c8a53f2e57e3f5793d92eafa8da56a8f80d7f"
+  },
+  "shaders/tev_022.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "5283362cb5f2a2e28c8b45fe291c8a53f2e57e3f5793d92eafa8da56a8f80d7f"
+  },
+  "shaders/tev_023.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8e6e29c8a600e2d6a82199893f8d6aeec95dd4a3d31a8e5025777dee00035524"
+  },
+  "shaders/tev_024.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e86e04e37dc3819dacf677b790f9a5e22ef99b70097a6afdd003da01cfb7ad0c"
+  },
+  "shaders/tev_025.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e0ce624bb0c0c15a41cfb0d5b734d22bf4877f1b3d4aff2507b0d57d3f662c06"
+  },
+  "shaders/tev_026.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8e6e29c8a600e2d6a82199893f8d6aeec95dd4a3d31a8e5025777dee00035524"
+  },
+  "shaders/tev_027.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "4b9e0e0d3ad894b8470251a1ae2701c20d6c03f222a619297157c2160d75b73f"
+  },
+  "shaders/tev_028.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "b94ed9794809444c353de6195ff7911a0e54fcc7ed10a1c4cd80db7523ca0fcd"
+  },
+  "shaders/tev_029.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "5015104874e8165681a59170c29aad403b732930c39d252b952741fa940b4e1b"
+  },
+  "shaders/tev_030.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "4bbfaaa698a0200bc720785da1cace288d4f583701bead3110ea7139d9b50873"
+  },
+  "shaders/tev_031.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "232d001a5b23d34722a19a731df1cc1bfef9179c852c6869ee0ad51cb97d5739"
+  },
+  "shaders/tev_032.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "7d57e7e8ee7b8fb9cdf82ad57b04664b68bac94a2b236be5dfa3df07994ad8c1"
+  },
+  "shaders/tev_033.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0f6b8a67f200fe5d2b7c48f0922405e1b7372f93cf2fdae7a409d0f46cacd68d"
+  },
+  "shaders/tev_034.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "769d438f9b39d2822c635e3de105b4a027f83ab0273af068da58f6adcb7ef7d5"
+  },
+  "shaders/tev_035.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "2a41f79c77dab7364b5b91bc43e63c02a6895754adef4d650374e816d24fe55e"
+  },
+  "shaders/tev_036.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "28e173b4d8ad95ead168e513b143956163fa38a02ef3bb4e193e48668de61b14"
+  },
+  "shaders/tev_037.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8a64969d7b758c0b5dc5298c9fed6c3874cc365d56a2b3badb73067eef519303"
+  },
+  "shaders/tev_038.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "b56ec83bd6d83eea1725e30b586108351237170dc83c561879abd9f16bc48036"
+  },
+  "shaders/tev_039.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "62136fe1fd58fb53ba4fc2233174cf832df6762375611bf6ae3aa2a832735833"
+  },
+  "shaders/tev_040.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "27f84094e9112391b5450c368967bf03d206def615b27bfcd02f3ec2ffa10d47"
+  },
+  "shaders/tev_041.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "4822721260a926f700e8ca84eb209adb4d104c6dc53914d35bb2ac8e955a167e"
+  },
+  "shaders/tev_042.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "bea6fbc6e63267b7ea4961deabfe1dd15b1922f9e6de8df141ebf97b60776d00"
+  },
+  "shaders/tev_043.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "9489fc1e2c938562248077d3d2b19fe0fd1b039e64ca7ee806be9b6d186e06fc"
+  },
+  "shaders/tev_044.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "66965e0f0d039631ee3b38cd2bbdafc4000a359a8807b3d235e114b1e6d10b84"
+  },
+  "shaders/tev_045.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0afc0a566563cee062dea5e054e5649a556828861594188682c2e98671b5232b"
+  },
+  "shaders/tev_046.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e79945f6364342c32a4ce91623150df413ce999256c61b982478d708b9638281"
+  },
+  "shaders/tev_047.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "15e4a57a22b2688c056a4152a277f9b0874f35d840cd02c9ab78132ee3b80981"
+  },
+  "shaders/tev_048.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "7fd3db45827e6bb59db7717533e121fedae51d6a555ea39a90245e8ecbce8f9f"
+  },
+  "shaders/tev_049.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "843e5c9cd11648af3e0c638f86af7fc6345476aba34897c3f6a9ac2d6df604fe"
+  },
+  "shaders/tev_050.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ec007fe60e4dec38d739d911ac965df517af1fa8b4fdce589dd84b2efaa21efb"
+  },
+  "shaders/tev_051.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "8600cd5371f1e5cd0dfad0655e948f857491d6651fb0334cb5c3a4da04d8a6ec"
+  },
+  "shaders/tev_052.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "f33e57ea58838873d492f6f9309c943e5ff304fe525840137c43896aac0ca4ad"
+  },
+  "shaders/tev_053.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "d03043bfca00d0ad6828c92f8a3ea0c350321eed0a716540021192f2de1d0d5b"
+  },
+  "shaders/tev_054.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "b361cf1d8f34a7cc1bc9db4359532fbd610154aa734dab0077d0cdac3d9802f5"
+  },
+  "shaders/tev_055.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e2cb6d1c7908433171818b25fa1bb24ad80a9ceeb1ac7287f683f6621a41d933"
+  },
+  "shaders/tev_056.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "5f8eb8fb0465b48b032b6a0ca4d88997f0008523ad526615d93d7722e8da2673"
+  },
+  "shaders/tev_057.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "adbe55c10049368676a623e7d2500ef0cbdabe9a9b8ba9d4b2488126ad2e4793"
+  },
+  "shaders/tev_058.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0232acc60109b01e8f63551cfce5b9a9dc183abf39adbe5819e51d9dad35e1ac"
+  },
+  "shaders/tev_059.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "efe515ad9594fa8e6f6903a0c491dee95169e5d1c40ebba0f5b4de7620943eb4"
+  },
+  "shaders/tev_060.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ff6325c792fb552045e389c5ec3b96830f45d44f3f78924156cd94b8589e53f2"
+  },
+  "shaders/tev_061.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "adc3495d3edf89a2729009e39c084c6a75e878f7b83b6f9348fd3357e6688c91"
+  },
+  "shaders/tev_062.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "d8fbe3d1568e50053a256248c6efec2e5198db5fd5d23961dc9a7b424ddbbc56"
+  },
+  "shaders/tev_063.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "7862d00c580c7c6443b2cd94354b2f83482f5b432703923804c18f207ddb9cea"
+  },
+  "shaders/tev_064.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+  },
+  "shaders/tev_065.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "2336b9a9e9b53e108f882977e959f6276a5d24b0a85580bb8249d4cc781b5264"
+  },
+  "shaders/tev_066.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "88159b6f4b3d00f0596f0117102e410f9b4471c34573a9273db2b3614e759310"
+  },
+  "shaders/tev_067.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "88159b6f4b3d00f0596f0117102e410f9b4471c34573a9273db2b3614e759310"
+  },
+  "shaders/tev_068.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "cdde6afdfb4fc18b1363ac36f8a178f0fbd550cfa5a34c8dad732906e9c9f8b7"
+  },
+  "shaders/tev_069.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "e0bf605631aa85d34932588afb361fe6b947ae2e6df7b8c540e3f312dcc2b1fe"
+  },
+  "shaders/tev_070.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "9d4eacfaca79e47770b0a8daf10e174a842500cb59d4c9b064d278ccd7a4afe9"
+  },
+  "shaders/tev_071.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ef11b2532cfd3228abc93fdb28f46b9c9759e31a9dcc0e04a594787261448127"
+  },
+  "shaders/tev_072.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "75b814c08f52704b6ad164bae75bd599cb0b549577ec9023a50697a46702e8a8"
+  },
+  "shaders/tev_073.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+  },
+  "shaders/tev_074.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "a898f29546f9779c3c61e48c31b9c878bba4534b2d4d5e7b61e11c453b4debc1"
+  },
+  "shaders/tev_075.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "7862d00c580c7c6443b2cd94354b2f83482f5b432703923804c18f207ddb9cea"
+  },
+  "shaders/tev_076.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ef11b2532cfd3228abc93fdb28f46b9c9759e31a9dcc0e04a594787261448127"
+  },
+  "shaders/tev_077.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "efe00f49015648d425e6af069f0e78a15773ce0575f92229a6ef6897ac1fbb6e"
+  },
+  "shaders/tev_078.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "35c059a3fbf46ed7b2862ce333d94e603b58a2d0f0f02a344500e331f768c4d7"
+  },
+  "shaders/tev_079.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "958188a0566f140cda8352407dcaf9f5caebade891315ec51fab6ab75888415a"
+  },
+  "shaders/tev_080.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "d822a0e23329b8f0b8b826bc78f9b257366f10b4456722939d894cb8bf595886"
+  },
+  "shaders/tev_081.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "c455789b3292ff190bb6270834a7ed100015498109dde757255c3ba46f2091cb"
+  },
+  "shaders/tev_082.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "a85df195409ad56d277219899145c9aaa4a39ae3d3714166b7f149b4ab5eab60"
+  },
+  "shaders/tev_083.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0ee82dcb28c03c9f5391a6e7d1a4b2a00ba09dbc6d7177594c5940cba05d9595"
+  },
+  "shaders/tev_084.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "c455789b3292ff190bb6270834a7ed100015498109dde757255c3ba46f2091cb"
+  },
+  "shaders/tev_085.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+  },
+  "shaders/tev_086.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "a85df195409ad56d277219899145c9aaa4a39ae3d3714166b7f149b4ab5eab60"
+  },
+  "shaders/tev_087.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "305097cb0f0ab6b804566eae032433cf16ea461eaec9889934f91cf8ccdc66a7"
+  },
+  "shaders/utility.vert": {
+    "origin": "R2 recovery archive",
+    "sha256": "1a9ecbc4deadd4033d534f5eecb5c19209961fa9a9cb83beaa90c3ab035b1d9d"
+  },
+  "shaders/utility_cas.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "fd2114ce30ff8fbc3e5a666aa0fcb14c68aa014f5bb30391c456f938f361d2ee"
+  },
+  "shaders/utility_easu.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "6cccdddd8f3fc776287ef03f27e3f9c497390c4e5d189a4b5ba5048e72931201"
+  },
+  "shaders/utility_fxaa.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "ad0905d0aefb73fb1d6236952357f45132baf581711253d64a2c2281f4f0f43e"
+  },
+  "shaders/utility_rcas.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "2f212fa6c211e83342beef92860afaf542071d7275ac9eed62873a08e1612b45"
+  },
+  "shaders/utility_smaa_blend.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "621115873254e8a78a64caec9c555397417371d58cb318edefe46e4cc0bd80f6"
+  },
+  "shaders/utility_smaa_edge.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "c949ee736b48d95ad5f5c5d7d81b89d1c071156161c21a2472d7da9c5286db7a"
+  },
+  "shaders/utility_smaa_weight.frag": {
+    "origin": "R2 recovery archive",
+    "sha256": "4fc45941d9339b8d1e3989bf87349f8f393817e0810ed67a66960c12dad1c044"
+  },
+  "source/.recomp.json": {
+    "origin": "December 2 private builder",
+    "sha256": "0f5bc566db67fbfadb97f0b52f96654e478a0a4a50ab6af28132bd5112e56101"
+  },
+  "source/LICENSE": {
+    "origin": "December 2 private builder",
+    "sha256": "4a6cce5130202480dc3833a1cc62b42d0c0c42f806427cdb216f774254cc1853"
+  },
+  "source/README.md": {
+    "origin": "December 2 private builder",
+    "sha256": "8b610fa38000efad633573bf1bc60c1224bfd9b2060a5d9fecbb15e3afd48232"
+  },
+  "source/tools/__init__.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source/tools/apply_thp_guard.py": {
+    "origin": "December 2 private builder",
+    "sha256": "e1987d178a88d55d69629ce9806826459c256260f53fac220da0eff02ab66e28"
+  },
+  "source/tools/dolphin.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "c60d947c9e25620712b3a98061d5d984fb5ae3229504f5ea8c9af18494375016"
+  },
+  "source/tools/look.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "d983e91dd81363b005860c3ce6ab81dc2ee62ec6883d3372497b004747041945"
+  },
+  "source/tools/master-generated-hashes.json": {
+    "origin": "December 2 private builder",
+    "sha256": "14c901d7f84241e6e813b5e90f578ce3b5de43c9ac4cc754943b7d85f60cc568"
+  },
+  "source/tools/names-manual.tsv": {
+    "origin": "R2 recovery archive",
+    "sha256": "509f0b77637003a60e37546fca59a2a8fd9eb765c1fd2fb2eddc392f233538d2"
+  },
+  "source/tools/names.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "3933a1bcf0beed1f52a0e56ffed4c083ae62b6f3deb6b4a79fc3b2ccb12ef926"
+  },
+  "source/tools/neighbors.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "603f1eb593f7d53ff973cf0933ffda4d96738b0bb6b6c77aad093ddfa0395afa"
+  },
+  "source/tools/shaderlist.txt": {
+    "origin": "R2 recovery archive",
+    "sha256": "c4bbad34ca467338425843b8fef178c30f037592c65433b5af10fc1f6ec233c5"
+  },
+  "source/tools/sigmatch.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "7aa140b247bc13168ff811a1f8d48ec87aceca5b0431a9b10cd77f152eef6ab5"
+  },
+  "source/tools/tls-hooks.txt": {
+    "origin": "R2 recovery archive",
+    "sha256": "cc8f4baaeba60c71b11dc58bfae3396e5aaff482638fe2799e9ddd5e286e462c"
+  },
+  "source/tools/tls.cmake": {
+    "origin": "R2 recovery archive",
+    "sha256": "fbf0ab556ca808ca7e370d81db9acb1560ca257607910f028eba1394817adaca"
+  },
+  "source/tools/tls.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "4b6db7860c73fc7edbe84b75b3d5f76e08355a63349e284383639e1f6ba7aaec"
+  },
+  "source/tools/verify_master_generated.py": {
+    "origin": "December 2 private builder",
+    "sha256": "657b29dc7eed7b8f05ef72931efa1e059a6992278e3c5639170ef18b40bd41a2"
+  },
+  "source/tools/verify_thp_binary.py": {
+    "origin": "December 2 private builder",
+    "sha256": "534c5e08a77f8b3332209b12e061dd5ec05fa35711278fcfccc4dc400e2f0b3d"
+  },
+  "source/wiikit/LICENSE": {
+    "origin": "December 2 private builder",
+    "sha256": "4a6cce5130202480dc3833a1cc62b42d0c0c42f806427cdb216f774254cc1853"
+  },
+  "source/wiikit/README.md": {
+    "origin": "December 2 private builder",
+    "sha256": "739452124743a88e35b7ff793be27bfde7b5feacc333dfa095681fab10e41588"
+  },
+  "source/wiikit/__init__.py": {
+    "origin": "December 2 private builder",
+    "sha256": "6a7498d5510a6d5da19a0760e1f043ed854d4d0aee1ca4feb11bf9b08fc193ee"
+  },
+  "source/wiikit/aes.py": {
+    "origin": "December 2 private builder",
+    "sha256": "2c93eee771535f7c078b4f781c23e2378cacb88b8d48d0e994c60d451898724b"
+  },
+  "source/wiikit/cw.py": {
+    "origin": "December 2 private builder",
+    "sha256": "a90aaea982f701265c84c428af4d969b692d732ae95a28f663a9156f5d21d787"
+  },
+  "source/wiikit/dol.py": {
+    "origin": "December 2 private builder",
+    "sha256": "211125516f658fe3e37439c0348062812abd2a7b902910a14e487e89b5640083"
+  },
+  "source/wiikit/dsp.py": {
+    "origin": "December 2 private builder",
+    "sha256": "67c0dcbd1fbdc1b4597e6b5d7688d353518b93ce1f194b58099a23aaba796077"
+  },
+  "source/wiikit/gxtex.py": {
+    "origin": "December 2 private builder",
+    "sha256": "b7c9b027a1f508d269913c390c719c7a0d06fb50029150e6cda528d86e73b5e0"
+  },
+  "source/wiikit/ppc.py": {
+    "origin": "December 2 private builder",
+    "sha256": "4eabbdec124fa7d8cfc8ff77a7142614de2970f8dcda09bd48b988aa17d7a1ec"
+  },
+  "source/wiikit/profile.py": {
+    "origin": "December 2 private builder",
+    "sha256": "232eac02af1a65d578f14e5f458fd46ff9f80d73c76f5b24d98e5c53f86d2727"
+  },
+  "source/wiikit/recomp/__init__.py": {
+    "origin": "December 2 private builder",
+    "sha256": "33e253d8b30b0edb17ea82677f74712439276f91305a8a3741e5c57dd93faf2d"
+  },
+  "source/wiikit/recomp/__main__.py": {
+    "origin": "December 2 private builder",
+    "sha256": "536ff594ba99e92444c3d4076b9be30111b7d92296ba4bafdceab518bd7dfadd"
+  },
+  "source/wiikit/recomp/discover.py": {
+    "origin": "December 2 private builder",
+    "sha256": "470c1eaa87b917d34828d028a3e2bc84c93594420948f127d3042fd911f5ebb0"
+  },
+  "source/wiikit/recomp/emit.py": {
+    "origin": "December 2 private builder",
+    "sha256": "7fb86f132e0a27493c5e6b71fe1518de3a1a78f65ce09306c17c231687f2828f"
+  },
+  "source/wiikit/recomp/program.py": {
+    "origin": "December 2 private builder",
+    "sha256": "c2fb8bf987c8d8f98418618bf642c325f09fd03fba6521642c47abfd706ed1f1"
+  },
+  "source/wiikit/rso.py": {
+    "origin": "December 2 private builder",
+    "sha256": "83e604c1ca457869a00ff217442a7595e985666782a6307ec997431b3618b092"
+  },
+  "source/wiikit/runtime/audio.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "5f453fd8cb7b3997bbb5e89679d4948d7218df52115acbb5a49a60d52a8647bd"
+  },
+  "source/wiikit/runtime/ax.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "72c20dfd5d66139e6f8bda905bb36b1199f9754fc5fbc13ed9c3a68386f5dbb6"
+  },
+  "source/wiikit/runtime/boot.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "74cd0281f69d6b60bb5e2e491285854dd2baa08517abe3adb80f776117930938"
+  },
+  "source/wiikit/runtime/boot.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "ee69c8e58308c2fad787c2575aa90fbb53d2fd0e1917324a45cdd6c40cc242e4"
+  },
+  "source/wiikit/runtime/core.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "db9ce2d5e8176aaed20ceb91e50091a33b8d2474aeae05dfedd6418f0bbae9c5"
+  },
+  "source/wiikit/runtime/disc.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d007042cfd25e15da3e119957c82db7eb5797d186ce4d051cdcb78809dba5742"
+  },
+  "source/wiikit/runtime/disc.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "75f86c62e811bc9832e24485af073754c3065f9a250b35aece5122d929848aa9"
+  },
+  "source/wiikit/runtime/gl.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "9f4f25df9059461d041cb29092b81d84deae68cfdf1171b067c63953bba45248"
+  },
+  "source/wiikit/runtime/gx.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "cab664f84937b0b5c2e9ce6858a98d8f4af7454270f7372d9d48e6ca9a901a99"
+  },
+  "source/wiikit/runtime/gx_render_commands.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d56ac01d10846a9cc5e8ab614b3dd3851e09bd78638f65779cfa988667865891"
+  },
+  "source/wiikit/runtime/gx_render_commands.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "29b593c0f81ce28b84b6147f6eafbef288f5d5b0d1df03bbb19792a7a77bd30a"
+  },
+  "source/wiikit/runtime/gxshader.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1aa858199ed7b0a0eb369eadd7ed9cc0f7d19e52e295db8e1e28328b2d5103a6"
+  },
+  "source/wiikit/runtime/gxtex.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "8e17d11ddcb61828be46ff603a258c366ae678d995e7d5ed5e15523c3385283a"
+  },
+  "source/wiikit/runtime/gxtex.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "e0255d8340ae66e1de6cc2c19adfd26f83beda6e9345523fbf659b539a9287ec"
+  },
+  "source/wiikit/runtime/hooks.txt": {
+    "origin": "R2 recovery archive",
+    "sha256": "fab250c3df0c4c03c08e8f48f9df9a272aad378610082e71a732c9e42660fc69"
+  },
+  "source/wiikit/runtime/hw.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "e8a289cb2e1cbaf3a704131a3573c98185b2e2bf5960fb59a836b2016f7e4dbc"
+  },
+  "source/wiikit/runtime/ios.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "fd84fbc91865e3754dace0f7e2c2f059535854483c660ef4551b81157b67e45f"
+  },
+  "source/wiikit/runtime/linkcheck.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d5b4169ffb4f0488b3a6416066360b129cdc5a75e59706b2f8ef1f4b03ac1f4d"
+  },
+  "source/wiikit/runtime/mem.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "340c34e1211ef480f686882da18de83ebe116ffe1bd24fde6f5c39559bae45a6"
+  },
+  "source/wiikit/runtime/mem.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "2d5d1a6d0ffadb0f013e2825b63cebace15d2caa7f071b07ee7821aa364e876d"
+  },
+  "source/wiikit/runtime/os.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "a75c2323ab4baf7e3c9e79256430bce167cb4ec8fe5d58ba2877885ad33b1dce"
+  },
+  "source/wiikit/runtime/ppc.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "5384ecd3419df1c65128955fe906f32650a4a7785e541085d6333ac0c4f4b3b4"
+  },
+  "source/wiikit/runtime/rso.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "baa1f2209b949d1adf262a3bab73d4fea0c047a40e86bcd27e6fbe444929412e"
+  },
+  "source/wiikit/runtime/rt.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "046844588999c66ac909cc331da748b098799c246dd37915988fa53a6b81afa2"
+  },
+  "source/wiikit/runtime/runtime.cmake": {
+    "origin": "R2 recovery archive",
+    "sha256": "4f032ed378be018c0cfaf09ec0eced09fe032569ce2e48e3798d9f4fc318d55c"
+  },
+  "source/wiikit/runtime/services_stub.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1009a4d371fa3d66b1b35ad0322d19de469355f244f164eb5d98b214b93b1068"
+  },
+  "source/wiikit/runtime/sysconf.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "59dcdaf67ee69ee59d2cb4ff46869512512b0654b4acfac00a24ea753da43019"
+  },
+  "source/wiikit/runtime/tls_dof_high_v1.inl": {
+    "origin": "R2 recovery archive",
+    "sha256": "b00618ac6059638c029482ee926e515dae38cfe73a3c06f87181ad67a66a9894"
+  },
+  "source/wiikit/runtime/tls_graphics_backend.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "42d55c32b6b77539aa0fa6865b5445b7d5a46db1095000c65aaf239c4bda7dbe"
+  },
+  "source/wiikit/runtime/tls_graphics_backend_adapters.inl": {
+    "origin": "R2 recovery archive",
+    "sha256": "86a20f02dc8624ef209b24057c2a5792e0d500904fcf6ded8b0b0d32b63fff05"
+  },
+  "source/wiikit/runtime/tls_graphics_bloom.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "ef571f6a2504aaffa02fef146f11c51b39a29007abc24d82b1c4c41befedbb5d"
+  },
+  "source/wiikit/runtime/tls_graphics_dof.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "f992f37911dca451dc8d8624b3b078b92b3974041ac79364c81b7aff97914c53"
+  },
+  "source/wiikit/runtime/tls_graphics_efb_geometry.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "28f10b9079c9ebc7defe075d427e68a1629fbc7fdeb9e0ee45ac1b81b5871b67"
+  },
+  "source/wiikit/runtime/tls_graphics_msaa.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "df9a356043b971a31dcb8b18049b05e04014d450fdca4dd3ef37b7c945ff6b5b"
+  },
+  "source/wiikit/runtime/tls_graphics_pixel_uniforms.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "41b0de1ce4d19f0522f517e5ae1dd27a5bf5df7ca64ecef28d463637bc28ed52"
+  },
+  "source/wiikit/runtime/tls_graphics_render_state.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "4061de9588f810a69e75935e86c10c6048546d4d4d2ce3c853a59b01eb266c6e"
+  },
+  "source/wiikit/runtime/tls_graphics_scene_guard.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "4834f8089233ad91cd7a2a48a07ffc2c0e81e57f77f0d42431416bdb93b6b08f"
+  },
+  "source/wiikit/runtime/tls_graphics_selfshadow_plan.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "863ff27c81f6e75a57eb5ab5f51b011b136bba97a852e9a2f74d3526d5334376"
+  },
+  "source/wiikit/runtime/tls_graphics_selfshadow_shaders.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d26e8b8188163631fcdec5ea07112b597c14688a4e148de2f9af49c4480a02df"
+  },
+  "source/wiikit/runtime/tls_graphics_smaa.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "009e5457211b0ad7a828181cde0d9b05afb58e7ce7968b34fe29d701cd4aa1e2"
+  },
+  "source/wiikit/runtime/tls_graphics_texture.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "7a5c68ca711a693b1bdab9aa246472bbf49121fa44f4741f18cb95571845da1a"
+  },
+  "source/wiikit/runtime/tls_graphics_utility_plan.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "df571a879186b55e93198a554a4a68011cba88c19fa8a12b6149d5ad8309cce4"
+  },
+  "source/wiikit/runtime/tls_graphics_utility_shaders.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d94b9593d62a555f4dc7cdc7d42620733e129330fd7b29952338d113219c6413"
+  },
+  "source/wiikit/runtime/tls_gx_record_dispatch.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "e1ecd7af968f7ebc6c0573dc45c96bb2104c40a3cdad3b5d88bd437b456587c0"
+  },
+  "source/wiikit/runtime/tls_msaa_v1.inl": {
+    "origin": "R2 recovery archive",
+    "sha256": "7ddb1f83da3f6674a4bed29c152076bfe263b11d97bc7765c86f5428fda0a8a1"
+  },
+  "source/wiikit/runtime/tls_precache_font.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "01075674a111a8219039f505c6980954c3257211e1529eefe6397a4a435fbd83"
+  },
+  "source/wiikit/runtime/tls_selfshadow_v1.inl": {
+    "origin": "R2 recovery archive",
+    "sha256": "d97a15d77426cb6d1f26f3d9b8204a5fad1f37a04511c71fc5b918871d9b1658"
+  },
+  "source/wiikit/runtime/tls_smaa_areatex.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "126325b3950025aff18e299446a43a0b1b92f780bab9beb1da376cf430b43ab0"
+  },
+  "source/wiikit/runtime/tls_smaa_searchtex.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "8c1dc14f08bc1466af58909f48bcee4b5d1f8452adcef6fc38453a3ef4093f74"
+  },
+  "source/wiikit/runtime/tls_smaa_vendor.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1f881f180d90fef4c98a6d53e97b72543b9e925815af1985f4d628bf0014e2ef"
+  },
+  "source/wiikit/runtime/tls_ssao_experiment_v0.inl": {
+    "origin": "R2 recovery archive",
+    "sha256": "5804b8c07ecca8225aa87b659b7061f9f1c71fb267197b06757b1389a9580010"
+  },
+  "source/wiikit/runtime/tls_vk_alpha_spirv.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "530d549e1361928d65c4e8f72fcb87333104b1f06b7c2dfcf34b4d20febf994b"
+  },
+  "source/wiikit/runtime/tls_vk_depth_spirv.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "a2ace79487c4153fda68883ce90ea078baa83fe82d6155ac4f9c3b27d22c4e56"
+  },
+  "source/wiikit/runtime/tls_vk_device.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "124c3ae9651f7868370558a15970a282ad2456e302fc8cb85767612c824882bb"
+  },
+  "source/wiikit/runtime/tls_vk_device.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "bd25068dd424879aa40085ac4ba024afdcbae2891eaf2efff80ca8beff94ad91"
+  },
+  "source/wiikit/runtime/tls_vk_efb_converter.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "014a3404aa3b519e18475f83fd7eebf6f2fe4c3cb64c1f2e919e20a19ec03909"
+  },
+  "source/wiikit/runtime/tls_vk_efb_mask_clear.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "041067a190a3270c83e201f3e87e5d52d8d83eacc259a17602d816b244bc9277"
+  },
+  "source/wiikit/runtime/tls_vk_efb_revision_cache.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "7e805c2d36e15bc4ffdbe258ba4dfbcfed02b811b3ebb6df79488872bc1a492b"
+  },
+  "source/wiikit/runtime/tls_vk_frame_scheduler.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "a0132bac5eebbd50025309b566d840f058d3ad8dc3ea18b187072fb3f347cbd6"
+  },
+  "source/wiikit/runtime/tls_vk_frame_scheduler.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "f746bcfd98b39c97ff550ece526316030056eb3743972decd37bd9fe5ac72cd4"
+  },
+  "source/wiikit/runtime/tls_vk_gx_projection.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "dca9acc8a62ba641187075f98a43c2bf6f29787feea12ef02771c9d1295c0ca2"
+  },
+  "source/wiikit/runtime/tls_vk_gx_record_player.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d534a698c7d7c65e76e11468cf2050d9a4d42027c9d34f665236da83ff735764"
+  },
+  "source/wiikit/runtime/tls_vk_gx_record_player.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "4121b1275352a09bf5cb93c4ef66f090d01018819729bdf0facd0e6038a2f3f9"
+  },
+  "source/wiikit/runtime/tls_vk_live_bridge.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "f689faaec3b2dd00142b4caa84ed6aebab150bd814ce128dfb22727b5f7ac49d"
+  },
+  "source/wiikit/runtime/tls_vk_live_bridge.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "f478be5ae54a16f84160992aeb9473936a1a472deca25d78a413280dae34378b"
+  },
+  "source/wiikit/runtime/tls_vk_live_raster.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "733f6ef5776ae806edfc41ffa62d6c7516ed3b74ec45a42e031f8a27b63b0f94"
+  },
+  "source/wiikit/runtime/tls_vk_live_raster.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "2c792fe885815136102116e666fd07d18cfafc22d40da413462524fba31ed83e"
+  },
+  "source/wiikit/runtime/tls_vk_mip_chain.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "39161c130c7061b3af070f01a2c03ff21fb72433192f4f4b6bf58988364ac7e4"
+  },
+  "source/wiikit/runtime/tls_vk_missing_shaders.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "6e3fe4fa90bc3464201801a7f5d7d980fa24b4f122fc79c50b7964ca7ac62670"
+  },
+  "source/wiikit/runtime/tls_vk_msaa_depth_resolve.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "65322166b38a810cef3b2367a2b60a8e10c8768e4ead809ddaa5ae828b3aaa71"
+  },
+  "source/wiikit/runtime/tls_vk_native_gx_renderer.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "26f3ec0bedb204179b8fc577a31d011f0e57965be0f16e0d2769c9103e46ad42"
+  },
+  "source/wiikit/runtime/tls_vk_native_presenter.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "122b17f0e082d3a56c0d151e63823c49a2f719eba03d7ee801605d3e8f04b696"
+  },
+  "source/wiikit/runtime/tls_vk_native_presenter.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "6fed8f7919342c7ce24a2a212fa422f817117cabdd2123ef451f78b6b24f8383"
+  },
+  "source/wiikit/runtime/tls_vk_pe_state.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "8f9322a41ab475be8faf120743e15c30581838e429b5cd44eaa05f4676c6d932"
+  },
+  "source/wiikit/runtime/tls_vk_pipeline_disk_cache.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "72ed52388de748bb212e55673e01f605722a13d1397edde55f1a2fa3372b4f9a"
+  },
+  "source/wiikit/runtime/tls_vk_present_compositor.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "af0b97886a878a71b904a29ba481dede2bdb5edbd54fb554d09ac7420858e2e6"
+  },
+  "source/wiikit/runtime/tls_vk_present_compositor.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "1c0f8135e1432760fe33e3ff9ef87b646b78fecf4ea5b548d4908893a4414199"
+  },
+  "source/wiikit/runtime/tls_vk_runtime_shaders.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "b003ff1fdfd12527c8a530b5fb26d238f265833faf2a007c89c6df049d959fca"
+  },
+  "source/wiikit/runtime/tls_vk_runtime_shaders.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "71ea86bb4d95ab72d7ce9e0c9be3c9bb2d9c7f9f9df294265b244498e9ed97ee"
+  },
+  "source/wiikit/runtime/tls_vk_scene_blur.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "756174e8db712900d7d59cac4e2e1f6945310032839c55010cf9ca4f11f69062"
+  },
+  "source/wiikit/runtime/tls_vk_selfshadow.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "c9375825bc0c3bda229384d9956cfe49b62ff82f3654427f789660c855c5ab5a"
+  },
+  "source/wiikit/runtime/tls_vk_shader_disk_cache.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "4eef6b1c5bd85bdea94717758bc6998fd371e862ff13cafb4aee0cd0f9fb213b"
+  },
+  "source/wiikit/runtime/tls_vk_spirv.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "96b485684c05ebf24c197439630163550e21c2fcaa18fb6341f46f50451e4b1d"
+  },
+  "source/wiikit/runtime/tls_vk_ssao.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "148838c0f07a2e1173ebe882af13a80e771839090e3a885ab062582f955516f2"
+  },
+  "source/wiikit/runtime/tls_vk_swapchain.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "6e4cb8ddd8f7b5fb9a1af0b802baffceda18ea27cc89c99d376f06fbf367db78"
+  },
+  "source/wiikit/runtime/tls_vk_swapchain.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "5d32bc316b8a94ea429802b1ded0a1d8d747ffb7d3596161a23ad6caf8aba156"
+  },
+  "source/wiikit/runtime/tls_vk_tev_bindings.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "906ce8e75fa5b77ee9976e59b39ed1a9b7b655e4895eaa2ad6334a326c9b29f0"
+  },
+  "source/wiikit/runtime/tls_vk_tev_capture.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "e87b232e45cb8d27523093eba2737c8975cb500241c3201db250d5ca03649db2"
+  },
+  "source/wiikit/runtime/tls_vk_tev_gpu.inc": {
+    "origin": "R2 recovery archive",
+    "sha256": "37515c7d314bb2de82491398d11c3074d3bdea91944bdf74876c8bbf9e25e7fe"
+  },
+  "source/wiikit/runtime/tls_vk_tev_program_db.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "ccd3d284873e36ba25cf01f61b4c58900e134e83be54f91e0a6948893ad6d3d8"
+  },
+  "source/wiikit/runtime/tls_vk_tev_spirv.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "09074e46f57e87ceddc5f5791556eec241b9a1d2606bccbdd243c6ebdd9acbad"
+  },
+  "source/wiikit/runtime/tls_vk_tev_uniforms.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "afbc7ed2996f56205b6210b1f60aaf3e6c2d6cd9b7ae3c9bee44907ade5da7a7"
+  },
+  "source/wiikit/runtime/tls_vk_utility_passes.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "aef7c9639c9d8d884b123422f98e44dcc31ef16d33219599eac0be1deeba183e"
+  },
+  "source/wiikit/runtime/tls_vk_wsi.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "568acbff96c01d35a1fa69051656b10acffd4488f1b21f94ae63738037c09555"
+  },
+  "source/wiikit/runtime/tls_vk_wsi.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "13357ac695bd150b0a0e0b6825ee0dafda9407b8ef416c279a9e2b4250aafbd8"
+  },
+  "source/wiikit/runtime/tls_vk_xfb_capture.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "2ac94bf682f151d837524620ba93dc13681fea1759450aa6b4e21ec2a3763267"
+  },
+  "source/wiikit/runtime/tls_vk_xfb_capture.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "d015454b57d9a5bba47372922c371817f9df3b2bb10b25974a21f1c5419156ef"
+  },
+  "source/wiikit/runtime/tls_vk_xfb_crop.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "a97394ee0d1446b33936325e6f6f76e23d953b9a6fc24e835fa08d4b0ae0e3b6"
+  },
+  "source/wiikit/runtime/tls_vk_xfb_images.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "2bfeb85f5430f7e311151db31adcda521709d15907500d4b261e84f61c2a6b8f"
+  },
+  "source/wiikit/runtime/tls_vk_xfb_images.hpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "39a0b5ce889f1f132b99a8c2262fb2fd3b871710c943e56296860793bf23c811"
+  },
+  "source/wiikit/runtime/video.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "67eb0fd3e5ffbec27942f4a5634a63216a2b8d81b0980545b4154935ef75e952"
+  },
+  "source/wiikit/runtime/video.h": {
+    "origin": "R2 recovery archive",
+    "sha256": "0af6e59bc05b2f1a91c2efff210ac9e10db1bf0800736b83f233ff5d06a3d04f"
+  },
+  "source/wiikit/runtime/wiiboot.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "89797cec1d018a42879b040ca50d822b2eab3db6ab0daf0fdce4b19a23355d3a"
+  },
+  "source/wiikit/runtime/wpad.cpp": {
+    "origin": "R2 recovery archive",
+    "sha256": "e8c3271d3beccd1805c2da5a5850ed51813440086bdeba87f5e16b6da2850412"
+  },
+  "source/wiikit/rvz.py": {
+    "origin": "December 2 private builder",
+    "sha256": "37b23a6dee5026559294d2e2230738bb1c2d29390227b1a4e8adbaf13f0873a5"
+  },
+  "source/wiikit/tpl.py": {
+    "origin": "December 2 private builder",
+    "sha256": "b1322820d3bb74e86f4c624b2d8522c28d02fccbff20fd8e48cb6aa10708c1a7"
+  },
+  "source/wiikit/u8.py": {
+    "origin": "December 2 private builder",
+    "sha256": "3e6249d6c84ad1b6523cd017401bebe9f319a34f0b432033e8a856a06e1b0ab8"
+  },
+  "validate_shipped_spirv.py": {
+    "origin": "R2 recovery archive",
+    "sha256": "2eae97d0ae6e2d7fbe656408830a3d2e4dfbcabd1419047f232b90041f72ad53"
+  }
+}

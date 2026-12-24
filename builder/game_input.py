@@ -33,7 +33,38 @@ def classify(path):
             p = ordinary(candidates[0])
             if (p/'sys').is_dir() and (p/'files').is_dir(): return 'folder', p
         fail('Choose an extracted game DATA folder containing sys/ and files/.')
-    fail('Select an extracted NTSC-U game folder containing sys/ and files/. Disc images are not supported.')
+    if not path.is_file(): fail('Choose a regular game backup file or extracted folder.')
+    ext = path.suffix.lower()
+    if ext == '.iso': return 'iso', path
+    if ext == '.wbfs': return 'wbfs', path
+    if re.fullmatch(r'\.wbf[0-9]+', ext): fail('Select the first .wbfs file, not a split companion.')
+    fail('Supported game inputs: .iso, .wbfs (with split companions), or extracted folder.')
+
+
+def image_parts(kind, path):
+    """Validate companion paths before the pinned reader opens them."""
+    if kind == 'iso':
+        parts = [path]
+    elif kind == 'wbfs':
+        parts_by_index = {}
+        for p in path.parent.iterdir():
+            if p.stem.casefold() != path.stem.casefold(): continue
+            m = re.fullmatch(r'\.wbf([1-9][0-9]*)', p.suffix, re.I)
+            if m:
+                i = int(m.group(1))
+                if i > 99 or i in parts_by_index: fail('Duplicate or excessive WBFS split companions.')
+                parts_by_index[i] = p
+        if parts_by_index and set(parts_by_index) != set(range(1,max(parts_by_index)+1)):
+            fail('Missing WBFS split companion. Keep all parts in the same directory.')
+        parts = [path] + [parts_by_index[i] for i in sorted(parts_by_index)]
+    else: fail('Not a disc image.')
+    for p in parts:
+        if not ordinary(p).is_file() or not p.stat().st_size: fail('Missing or empty disc image part: '+str(p))
+    with path.open('rb') as f: h = f.read(0x20)
+    if kind == 'wbfs' and h[:4] != b'WBFS': fail('Selected .wbfs does not have a WBFS header.')
+    if kind == 'iso' and (len(h)<0x20 or h[:6]!=GAME_ID.encode() or int.from_bytes(h[0x18:0x1c],'big')!=WII_MAGIC):
+        fail('Selected .iso is not an NTSC-U SLSEXJ Wii disc image.')
+    return parts
 
 
 def safe_component(name):

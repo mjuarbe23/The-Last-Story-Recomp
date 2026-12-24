@@ -1,75 +1,78 @@
-# The Last Story: Recompiled
+# The Last Story: Recompiled — v0.1.1
 
-An unofficial enhanced Windows PC port of **The Last Story** (Wii), built on Samuele Voltan's [pc-thelaststory](https://github.com/vs-sr-dev/pc-thelaststory) and [WiiKit](https://github.com/vs-sr-dev/wiikit). This project extends their static-recompilation work with graphics improvements, a native Vulkan rendering backend and a configurable launcher.
+An unofficial native Windows PC recompilation of The Last Story (Wii),
+built on Samuele Voltan's [pc-thelaststory](https://github.com/vs-sr-dev/pc-thelaststory)
+and [WiiKit](https://github.com/vs-sr-dev/wiikit). This project does not
+include the original game. Use your own compatible NTSC-U (SLSEXJ) game
+data. The project is not affiliated with the original rights holders.
 
-**Status: v0.1.0 Early Access — extracted-folder-only candidate.** See [current installation and licensing status](docs/EXTRACTED-FOLDER-RELEASE.md).
+## What's new in v0.1.1
 
-[Current release and licensing status](docs/RELEASE-STATUS-v0.1.0.md). Historical R2 notes describe the earlier tested baseline.
+- Integrated the tested 6R Vulkan optimization and stability work.
+- Preserved the independent baseline OpenGL renderer and original 30 FPS
+  game timing.
+- Native installer and existing-installation updater, with the missing
+  runtime DLL repair integrated.
+- Full local setup supports ISO, WBFS (including split WBFS), and extracted
+  DATA folders. The privately supplied image reader and toolchain are not
+  contained in this GitHub source tree.
+- Launcher version is derived from the installed release receipt; the
+  updated launcher displays v0.1.1.
+- Existing installations can be upgraded without extracting the game again
+  or overwriting the OpenGL executable, NAND save directories, settings
+  or shader caches.
 
-## Current features
+## Installation and upgrade
 
-| Feature | Status |
-|---|---|
-| Native PC static recompilation | Original OpenGL playtesting baseline |
-| OpenGL and Vulkan | Both selectable in one Field Notes launcher; Vulkan experimental |
-| Internal resolution | 1×–6× controls; full Vulkan coverage still under test |
-| Texture filtering and anisotropic filtering | Controls implemented |
-| MSAA, FXAA, SMAA | Implemented; Vulkan visual parity pending |
-| CAS and FSR 1 spatial upscaling | Implemented; not frame generation |
-| Enhanced bloom, fog and depth of field | Implemented; visual parity pending |
-| Character self-shadowing and SSAO | Implemented; visual parity pending |
-| THP video ghosting protection | Hook and call order verified in compiled R2; full visual test pending |
-| Persistent Vulkan shader and pipeline caches | Implemented; observed in R2 gameplay |
-| Controller and keyboard configuration, audio, save backups | Existing launcher features |
+Two release-package types are intended for v0.1.1:
 
-OpenGL remains the default and its known-good executable is preserved in the developer's main installation. Vulkan uses an experimental R2 executable and separate save data. Switching APIs must not invalidate the other API's cache or silently overwrite saves.
+| Package | Use it when |
+| --- | --- |
+| Full setup | Installing for the first time; build both APIs locally from your own compatible NTSC-U backup |
+| Update | You have a working v0.1.0 installation; retain the original verified v0.1.0 setup ZIP or extracted kit for the local compiler |
 
-## Does it support 60 FPS?
+See [installation and upgrade instructions](INSTALLATION.md). The download
+assets are separate from the source repository. No game image, installed
+game, compiled guest executable, console keys, or private setup kit should
+be committed to this repository.
 
-The original 30 FPS timing is the current target. **Native 60 FPS is planned, not implemented.** We will investigate game timing rather than simply reuse an imperfect Dolphin frame-rate patch. If native 60 FPS cannot preserve gameplay, animation and cutscene synchronization, optional frame interpolation from 30 to 60 presented FPS is an alternative research goal. Interpolation is not native 60 FPS. Neither feature is included in R2.
+## Known limitations
 
-## Development progress
+- **Save files are currently separate for OpenGL and Vulkan.** Switching
+  back to the original renderer restores access to that renderer's saved
+  progress. Shared saves are planned for a later version.
+- Vulkan remains experimental and stutter can still occur, particularly
+  during first-use shader/pipeline work and demanding battles.
+- OpenGL rendering problems have been reported on some systems (including
+  some Intel/Proton setups). Vulkan may work on those systems; this is not
+  a guarantee of compatibility.
+- Windows x64 and NTSC-U are the tested release targets. PAL, Linux/Proton,
+  Steam Deck, native 60 FPS and DX12 are not confirmed supported.
+- The Microsoft Visual C++ x64 runtime may be needed; the installer does
+  not silently install system software. There is no automatic updater.
+- No claim of full-game or all-GPU validation.
 
-R2 was compiled on Windows and completed a 14-minute, 38-second Vulkan test at 4× internal resolution and 4× MSAA before a normal user-initiated exit. The session reported 25,236 frames, 28,331 submissions, zero failed submissions, zero dropped batches and zero unresolved shader captures. This is a limited run, not a guarantee of stability or enhancement correctness across the game or GPU vendors.
+## Source layout
 
-See [roadmap](docs/ROADMAP.md), [build status](docs/BUILD-STATUS.md), [credits and licensing](docs/CREDITS-AND-LICENSING.md) and [snapshot verification](docs/verification.md).
+- `source/`: original R2 baseline/runtime sources used by the OpenGL build.
+- `release6r/candidate/`: the exact 507-file frozen 6R Vulkan source
+  candidate used by the v0.1.1 full setup and updater.
+- `release6r/build_fix.py`: local Vulkan build and fresh-install coordinator.
+- `builder/`: verified local source build, image/folder preflight and loader
+  staging, runtime dependency repair, setup UI and host regression tests.
+- `launcher/`: the release-aware launcher and controls/graphics settings.
+- `updater/`: exact updater scripts and a source-only packaging helper.
+  See [updater build instructions](updater/BUILD.md).
+- `shaders/`, `enhancement-regression/`, `offline-tests/`: baseline shader
+  sources and regression tools.
+- `docs/`: current release notes, known limitations, attribution and
+  historical provenance records.
 
-## Bring your own game
+Relevant links: [release notes](docs/RELEASE-NOTES-v0.1.1.md),
+[credits](docs/CREDITS-AND-LICENSING.md),
+[licensing](LICENSING.md), [current source release status](docs/RELEASE-STATUS-v0.1.1.md),
+[roadmap](docs/ROADMAP.md).
 
-The original game belongs to its respective rights holders. This project is not affiliated with or endorsed by them. No original game image, extracted game assets, generated guest executable, save data, console keys or game downloads are provided. The current development builder builds from the user's own compatible game dump and locally supplied prerequisites. The current tested local target is NTSC-U (SLSEXJ); additional region support is not promised. This edition accepts only already-extracted NTSC-U Wii DATA folders. Earlier private multi-format builds were tested on Windows; direct image support is removed from this edition. OpenGL and Vulkan Chapter 1 startup and one visual comparison passed; broader testing and real split-WBFS remain pending.
-
-## Source tree
-
-- `source/` — WiiKit runtime, static recompilation toolkit and game-specific tooling; R2 renderer source preserved verbatim.
-- `shaders/` — existing Vulkan GLSL source inputs.
-- `launcher/` — single-launcher R2 Python source; game artwork omitted from this archive.
-- `enhancement-regression/`, `offline-tests/` — source checks and selected regression tests.
-- `builder/` — current R2 offline source builder, with unified native compilation, shader checks, launcher staging and opt-in desktop shortcut. See [builder instructions](builder/README.md). Fresh ISO, WBFS and extracted-folder compilation reported successful; first-launch save guard corrected and both backends reached Chapter 1. Private portable Setup.exe was assembled by the owner; a lean x64-only candidate is available. The R2 lean installer and launcher update passed Windows installation and Vulkan Chapter 1 startup. The extracted-folder-only v0.1.0 candidate completed a fresh Windows build.
-- `docs/` — status, release gates, licensing and source provenance.
-
-This source repository does not contain the self-contained dependency kit or a game installation. Do not upload your working game folder, builder binaries or diagnostics to the source tree.
-
-Private portable setup candidate: see [assembly instructions](docs/PORTABLE-SETUP.md). Do not upload the assembled dependency bundle or local game installation.
-
-The owner reported a successful Windows installation from the timestamp-corrected lean package. The launcher changes and the extracted-folder-only Windows compilation have been tested. Clean-PC and remaining redistribution checks are not certified.
-
-## v0.1.0 private review candidate
-The owner verified the previous lean Windows build and Vulkan Chapter 1 startup. This candidate removes game-derived launcher artwork, removes unused tool binaries, updates version labels and removes disc-image decryption. The owner reported successful Windows compilation of the extracted-folder edition. See [release audit](docs/RELEASE-AUDIT-v0.1.0.md). Not cleared for redistribution.
-
-## Required Windows runtime
-
-Install the latest supported **Microsoft Visual C++ v14 Redistributable (x64)** before running Setup.exe, if it is not already installed. The bundled Vulkan shader tools require this runtime. Download it directly from [Microsoft](https://aka.ms/vc14/vc_redist.x64.exe); see the [official download documentation](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/). The game builder itself performs no automatic downloads or system-wide dependency installation. Once prerequisites are installed, recompilation is offline.
-
-See [Dolphin provenance comparison](docs/DOLPHIN-PROVENANCE.md).
-
-## License
-
-Project-owned contributions: GPL-3.0-or-later. Original upstream and third-party notices remain in place. See [LICENSING.md](LICENSING.md).
-
-## Support My Work
-
-My projects will always be free. If you enjoy my
-work and would like to buy me a coffee, I would
-greatly appreciate it!
-
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/coolhardy100)
+For a bug report, include version, renderer, OS/driver/GPU, reproduction steps
+and redacted relevant diagnostics. Do not attach your game data, keys, saves
+or extracted guest source.

@@ -1,0 +1,3361 @@
+{
+  "basis": "archived tested v0.1.0 setup repository; live GitHub tree not independently verified",
+  "added": [
+    "INSTALLATION.md",
+    "LICENSE",
+    "LICENSING.md",
+    "builder/input_probe.py",
+    "builder/runtime_dlls.py",
+    "docs/RELEASE-NOTES-v0.1.1.md",
+    "docs/RELEASE-STATUS-v0.1.1.md",
+    "release6r/build_fix.py",
+    "release6r/candidate-manifest.json",
+    "release6r/candidate/LICENSE",
+    "release6r/candidate/LICENSING.md",
+    "release6r/candidate/compile_dual_tev.py",
+    "release6r/candidate/compile_spirv.py",
+    "release6r/candidate/docs/BUILD-STATUS.md",
+    "release6r/candidate/docs/CREDITS-AND-LICENSING.md",
+    "release6r/candidate/docs/DEPENDENCY-EVIDENCE.json",
+    "release6r/candidate/docs/DOLPHIN-PROVENANCE.md",
+    "release6r/candidate/docs/EXTRACTED-FOLDER-RELEASE.md",
+    "release6r/candidate/docs/GITHUB-IMPORT.md",
+    "release6r/candidate/docs/PORTABLE-SETUP.md",
+    "release6r/candidate/docs/REDISTRIBUTION-EVIDENCE.md",
+    "release6r/candidate/docs/RELEASE-AUDIT-v0.1.0.md",
+    "release6r/candidate/docs/RELEASE-COMPLIANCE-NEXT.md",
+    "release6r/candidate/docs/RELEASE-STATUS-v0.1.0.md",
+    "release6r/candidate/docs/RESOURCE-PROVENANCE.json",
+    "release6r/candidate/docs/ROADMAP.md",
+    "release6r/candidate/docs/license-supplement/NOTICE-HASHES.json",
+    "release6r/candidate/docs/license-supplement/Pillow-12.3.0-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/README.md",
+    "release6r/candidate/docs/license-supplement/UPSTREAM-FILES.json",
+    "release6r/candidate/docs/license-supplement/common/Apache-2.0",
+    "release6r/candidate/docs/license-supplement/common/GPL-2",
+    "release6r/candidate/docs/license-supplement/common/GPL-3",
+    "release6r/candidate/docs/license-supplement/common/LGPL-2.1",
+    "release6r/candidate/docs/license-supplement/common/LGPL-3",
+    "release6r/candidate/docs/license-supplement/dolphin/COPYING",
+    "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.cpp",
+    "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.h",
+    "release6r/candidate/docs/license-supplement/dolphin/GPL-2.0-or-later.txt",
+    "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.cpp",
+    "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.h",
+    "release6r/candidate/docs/license-supplement/dolphin/dsp_rom_readme.txt",
+    "release6r/candidate/docs/license-supplement/dolphin/font-licenses.txt",
+    "release6r/candidate/docs/license-supplement/dolphin/generate_coefs.py",
+    "release6r/candidate/docs/license-supplement/upstream/AMD-CAS-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/AMD-FSR-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/CMake-3.31.12-Copyright.txt",
+    "release6r/candidate/docs/license-supplement/upstream/Inter-OFL-reference.txt",
+    "release6r/candidate/docs/license-supplement/upstream/Ninja-1.13.2-COPYING.txt",
+    "release6r/candidate/docs/license-supplement/upstream/OpenSSL-3.0.15-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/PyCryptodome-3.22.0-LICENSE.rst",
+    "release6r/candidate/docs/license-supplement/upstream/SPIRV-Headers-1.4.309.0-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/SPIRV-Tools-1.4.309.0-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/Tcl-8.6.14-license.terms",
+    "release6r/candidate/docs/license-supplement/upstream/Tk-8.6.14-license.terms",
+    "release6r/candidate/docs/license-supplement/upstream/Vulkan-Headers-1.4.309.0-LICENSE.md",
+    "release6r/candidate/docs/license-supplement/upstream/glslang-1.4.309.0-LICENSE.txt",
+    "release6r/candidate/docs/license-supplement/upstream/zlib-1.3.1-LICENSE.txt",
+    "release6r/candidate/docs/source-provenance.json",
+    "release6r/candidate/docs/third-party/dolphin/COPYING",
+    "release6r/candidate/docs/third-party/dolphin/GPL-2.0-or-later.txt",
+    "release6r/candidate/docs/third-party/dolphin/dsp_rom_readme.txt",
+    "release6r/candidate/docs/third-party/dolphin/font-licenses.txt",
+    "release6r/candidate/docs/third-party/dolphin/generate_coefs.py",
+    "release6r/candidate/docs/third-party/tev-rebuild/README.md",
+    "release6r/candidate/docs/third-party/tev-rebuild/SOURCE-HASHES.json",
+    "release6r/candidate/docs/third-party/tev-rebuild/export_tev.cpp",
+    "release6r/candidate/docs/third-party/tev-rebuild/rebuild.py",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_000.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_001.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_002.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_003.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_004.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_005.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_006.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_007.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_008.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_009.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_010.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_011.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_012.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_013.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_014.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_015.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_016.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_017.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_018.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_019.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_020.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_021.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_022.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_023.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_024.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_025.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_026.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_027.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_028.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_029.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_030.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_031.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_032.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_033.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_034.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_035.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_036.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_037.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_038.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_039.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_040.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_041.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_042.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_043.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_044.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_045.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_046.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_047.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_048.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_049.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_050.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_051.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_052.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_053.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_054.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_055.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_056.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_057.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_058.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_059.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_060.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_061.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_062.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_063.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_064.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_065.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_066.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_067.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_068.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_069.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_070.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_071.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_072.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_073.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_074.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_075.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_076.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_077.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_078.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_079.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_080.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_081.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_082.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_083.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_084.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_085.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_086.vert",
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_087.vert",
+    "release6r/candidate/docs/verification.md",
+    "release6r/candidate/launcher/tls_graphics_launch.py",
+    "release6r/candidate/launcher/tls_runtime_features.py",
+    "release6r/candidate/offline-tests/allocation_shader_6i_test.cpp",
+    "release6r/candidate/offline-tests/cache_reliability_test.cpp",
+    "release6r/candidate/offline-tests/capture_prefetch_6o_test.cpp",
+    "release6r/candidate/offline-tests/cpu_profile_nested_test.cpp",
+    "release6r/candidate/offline-tests/depth_coverage_6d_test.cpp",
+    "release6r/candidate/offline-tests/depth_resolve_command_6d_test.cpp",
+    "release6r/candidate/offline-tests/descriptor_reuse_mock_test.cpp",
+    "release6r/candidate/offline-tests/draw_prepare_regression.cpp",
+    "release6r/candidate/offline-tests/drawdone_6n_regression.py",
+    "release6r/candidate/offline-tests/efb_cache_regression.py",
+    "release6r/candidate/offline-tests/export_utility_shaders.cpp",
+    "release6r/candidate/offline-tests/field_xf_shader_6g_test.cpp",
+    "release6r/candidate/offline-tests/filter_override_test.cpp",
+    "release6r/candidate/offline-tests/fog_host_config_test.cpp",
+    "release6r/candidate/offline-tests/graphics_backend_test.cpp",
+    "release6r/candidate/offline-tests/gx_stream_scheduler_mock.cpp",
+    "release6r/candidate/offline-tests/hybrid_6k_test.cpp",
+    "release6r/candidate/offline-tests/hybrid_layout_6m_mock_test.cpp",
+    "release6r/candidate/offline-tests/hybrid_mode_6l_test.cpp",
+    "release6r/candidate/offline-tests/index_shader_abi_test.py",
+    "release6r/candidate/offline-tests/integrated_6b_gpu_mock_test.py",
+    "release6r/candidate/offline-tests/lookahead_6o_regression.py",
+    "release6r/candidate/offline-tests/msaa_regression.py",
+    "release6r/candidate/offline-tests/native_batch_regression.py",
+    "release6r/candidate/offline-tests/native_primitive_regression.py",
+    "release6r/candidate/offline-tests/native_stream_regression.py",
+    "release6r/candidate/offline-tests/native_texture_cache_regression.py",
+    "release6r/candidate/offline-tests/native_texture_retire_bridge_regression.py",
+    "release6r/candidate/offline-tests/native_texture_retirement_test.cpp",
+    "release6r/candidate/offline-tests/new_game_shader_cache_test.cpp",
+    "release6r/candidate/offline-tests/optimization_6j_test.cpp",
+    "release6r/candidate/offline-tests/pe_factor_test.cpp",
+    "release6r/candidate/offline-tests/pipeline_disk_cache_test.cpp",
+    "release6r/candidate/offline-tests/pipeline_recipe_test.cpp",
+    "release6r/candidate/offline-tests/prepare_gpu_mock_test.py",
+    "release6r/candidate/offline-tests/prepare_worker_test.cpp",
+    "release6r/candidate/offline-tests/readback_6h_test.cpp",
+    "release6r/candidate/offline-tests/readback_call_regression.py",
+    "release6r/candidate/offline-tests/recipe_checkpoint_6o.py",
+    "release6r/candidate/offline-tests/retrace_cache_6f_test.cpp",
+    "release6r/candidate/offline-tests/runtime_shader_cache_test.cpp",
+    "release6r/candidate/offline-tests/scene_blur_regression.py",
+    "release6r/candidate/offline-tests/scene_guard_test.cpp",
+    "release6r/candidate/offline-tests/selfshadow_gpu_regression.py",
+    "release6r/candidate/offline-tests/selfshadow_native_capture_regression.py",
+    "release6r/candidate/offline-tests/selfshadow_plan_test.cpp",
+    "release6r/candidate/offline-tests/selfshadow_shader_parity.py",
+    "release6r/candidate/offline-tests/shader_disk_cache_test.cpp",
+    "release6r/candidate/offline-tests/shader_priority_6q_test.cpp",
+    "release6r/candidate/offline-tests/shared_efb_geometry_test.cpp",
+    "release6r/candidate/offline-tests/shared_render_state_parity.cpp",
+    "release6r/candidate/offline-tests/smaa_source_parity.py",
+    "release6r/candidate/offline-tests/ssao_contact_reference_test.py",
+    "release6r/candidate/offline-tests/ssao_gpu_regression.py",
+    "release6r/candidate/offline-tests/ssao_runtime_mode_test.cpp",
+    "release6r/candidate/offline-tests/ssao_viewport_projection_test.cpp",
+    "release6r/candidate/offline-tests/ssao_viewport_shader_test.py",
+    "release6r/candidate/offline-tests/startup_and_draw_run_test.cpp",
+    "release6r/candidate/offline-tests/startup_device_6r_mock.py",
+    "release6r/candidate/offline-tests/startup_recovery_6r_test.cpp",
+    "release6r/candidate/offline-tests/tev_pixel_test.cpp",
+    "release6r/candidate/offline-tests/texture_ranges_6l_test.cpp",
+    "release6r/candidate/offline-tests/trace_checkpoint_6o.py",
+    "release6r/candidate/offline-tests/trace_profile_6p.py",
+    "release6r/candidate/offline-tests/trace_seed_6l.py",
+    "release6r/candidate/offline-tests/trace_seed_6m.py",
+    "release6r/candidate/offline-tests/upload_arena_6i_regression.py",
+    "release6r/candidate/offline-tests/utility_plan_test.cpp",
+    "release6r/candidate/offline-tests/utility_shader_source_test.cpp",
+    "release6r/candidate/offline-tests/watchdog_6o_regression.py",
+    "release6r/candidate/offline-tests/xf_dirty_pages_test.cpp",
+    "release6r/candidate/offline-tests/xf_intern_test.cpp",
+    "release6r/candidate/shaders/efb_bloom.frag",
+    "release6r/candidate/shaders/efb_copy.frag",
+    "release6r/candidate/shaders/efb_copy.vert",
+    "release6r/candidate/shaders/efb_mask_clear.frag",
+    "release6r/candidate/shaders/efb_msaa_depth.frag",
+    "release6r/candidate/shaders/gx_line.geom",
+    "release6r/candidate/shaders/gx_point.geom",
+    "release6r/candidate/shaders/scene_dof.frag",
+    "release6r/candidate/shaders/scene_dof.vert",
+    "release6r/candidate/shaders/scene_ssao_ao.frag",
+    "release6r/candidate/shaders/scene_ssao_blend.frag",
+    "release6r/candidate/shaders/scene_ssao_filter.frag",
+    "release6r/candidate/shaders/shadow_depth.frag",
+    "release6r/candidate/shaders/shadow_light.vert",
+    "release6r/candidate/shaders/shadow_overlay.frag",
+    "release6r/candidate/shaders/shadow_receiver.vert",
+    "release6r/candidate/shaders/tev_000.frag",
+    "release6r/candidate/shaders/tev_001.frag",
+    "release6r/candidate/shaders/tev_002.frag",
+    "release6r/candidate/shaders/tev_003.frag",
+    "release6r/candidate/shaders/tev_004.frag",
+    "release6r/candidate/shaders/tev_005.frag",
+    "release6r/candidate/shaders/tev_006.frag",
+    "release6r/candidate/shaders/tev_007.frag",
+    "release6r/candidate/shaders/tev_008.frag",
+    "release6r/candidate/shaders/tev_009.frag",
+    "release6r/candidate/shaders/tev_010.frag",
+    "release6r/candidate/shaders/tev_011.frag",
+    "release6r/candidate/shaders/tev_012.frag",
+    "release6r/candidate/shaders/tev_013.frag",
+    "release6r/candidate/shaders/tev_014.frag",
+    "release6r/candidate/shaders/tev_015.frag",
+    "release6r/candidate/shaders/tev_016.frag",
+    "release6r/candidate/shaders/tev_017.frag",
+    "release6r/candidate/shaders/tev_018.frag",
+    "release6r/candidate/shaders/tev_019.frag",
+    "release6r/candidate/shaders/tev_020.frag",
+    "release6r/candidate/shaders/tev_021.frag",
+    "release6r/candidate/shaders/tev_022.frag",
+    "release6r/candidate/shaders/tev_023.frag",
+    "release6r/candidate/shaders/tev_024.frag",
+    "release6r/candidate/shaders/tev_025.frag",
+    "release6r/candidate/shaders/tev_026.frag",
+    "release6r/candidate/shaders/tev_027.frag",
+    "release6r/candidate/shaders/tev_028.frag",
+    "release6r/candidate/shaders/tev_029.frag",
+    "release6r/candidate/shaders/tev_030.frag",
+    "release6r/candidate/shaders/tev_031.frag",
+    "release6r/candidate/shaders/tev_032.frag",
+    "release6r/candidate/shaders/tev_033.frag",
+    "release6r/candidate/shaders/tev_034.frag",
+    "release6r/candidate/shaders/tev_035.frag",
+    "release6r/candidate/shaders/tev_036.frag",
+    "release6r/candidate/shaders/tev_037.frag",
+    "release6r/candidate/shaders/tev_038.frag",
+    "release6r/candidate/shaders/tev_039.frag",
+    "release6r/candidate/shaders/tev_040.frag",
+    "release6r/candidate/shaders/tev_041.frag",
+    "release6r/candidate/shaders/tev_042.frag",
+    "release6r/candidate/shaders/tev_043.frag",
+    "release6r/candidate/shaders/tev_044.frag",
+    "release6r/candidate/shaders/tev_045.frag",
+    "release6r/candidate/shaders/tev_046.frag",
+    "release6r/candidate/shaders/tev_047.frag",
+    "release6r/candidate/shaders/tev_048.frag",
+    "release6r/candidate/shaders/tev_049.frag",
+    "release6r/candidate/shaders/tev_050.frag",
+    "release6r/candidate/shaders/tev_051.frag",
+    "release6r/candidate/shaders/tev_052.frag",
+    "release6r/candidate/shaders/tev_053.frag",
+    "release6r/candidate/shaders/tev_054.frag",
+    "release6r/candidate/shaders/tev_055.frag",
+    "release6r/candidate/shaders/tev_056.frag",
+    "release6r/candidate/shaders/tev_057.frag",
+    "release6r/candidate/shaders/tev_058.frag",
+    "release6r/candidate/shaders/tev_059.frag",
+    "release6r/candidate/shaders/tev_060.frag",
+    "release6r/candidate/shaders/tev_061.frag",
+    "release6r/candidate/shaders/tev_062.frag",
+    "release6r/candidate/shaders/tev_063.frag",
+    "release6r/candidate/shaders/tev_064.frag",
+    "release6r/candidate/shaders/tev_065.frag",
+    "release6r/candidate/shaders/tev_066.frag",
+    "release6r/candidate/shaders/tev_067.frag",
+    "release6r/candidate/shaders/tev_068.frag",
+    "release6r/candidate/shaders/tev_069.frag",
+    "release6r/candidate/shaders/tev_070.frag",
+    "release6r/candidate/shaders/tev_071.frag",
+    "release6r/candidate/shaders/tev_072.frag",
+    "release6r/candidate/shaders/tev_073.frag",
+    "release6r/candidate/shaders/tev_074.frag",
+    "release6r/candidate/shaders/tev_075.frag",
+    "release6r/candidate/shaders/tev_076.frag",
+    "release6r/candidate/shaders/tev_077.frag",
+    "release6r/candidate/shaders/tev_078.frag",
+    "release6r/candidate/shaders/tev_079.frag",
+    "release6r/candidate/shaders/tev_080.frag",
+    "release6r/candidate/shaders/tev_081.frag",
+    "release6r/candidate/shaders/tev_082.frag",
+    "release6r/candidate/shaders/tev_083.frag",
+    "release6r/candidate/shaders/tev_084.frag",
+    "release6r/candidate/shaders/tev_085.frag",
+    "release6r/candidate/shaders/tev_086.frag",
+    "release6r/candidate/shaders/tev_087.frag",
+    "release6r/candidate/shaders/uber_gx.frag",
+    "release6r/candidate/shaders/uber_gx.vert",
+    "release6r/candidate/shaders/uber_gx_dual.frag",
+    "release6r/candidate/shaders/utility.vert",
+    "release6r/candidate/shaders/utility_cas.frag",
+    "release6r/candidate/shaders/utility_easu.frag",
+    "release6r/candidate/shaders/utility_fxaa.frag",
+    "release6r/candidate/shaders/utility_rcas.frag",
+    "release6r/candidate/shaders/utility_smaa_blend.frag",
+    "release6r/candidate/shaders/utility_smaa_edge.frag",
+    "release6r/candidate/shaders/utility_smaa_weight.frag",
+    "release6r/candidate/source/.recomp.json",
+    "release6r/candidate/source/LICENSE",
+    "release6r/candidate/source/README.md",
+    "release6r/candidate/source/tools/__init__.py",
+    "release6r/candidate/source/tools/apply_thp_guard.py",
+    "release6r/candidate/source/tools/dolphin.py",
+    "release6r/candidate/source/tools/look.py",
+    "release6r/candidate/source/tools/master-generated-hashes.json",
+    "release6r/candidate/source/tools/names-manual.tsv",
+    "release6r/candidate/source/tools/names.py",
+    "release6r/candidate/source/tools/neighbors.py",
+    "release6r/candidate/source/tools/shaderlist.txt",
+    "release6r/candidate/source/tools/sigmatch.py",
+    "release6r/candidate/source/tools/tls-hooks.txt",
+    "release6r/candidate/source/tools/tls.cmake",
+    "release6r/candidate/source/tools/tls.cpp",
+    "release6r/candidate/source/tools/verify_master_generated.py",
+    "release6r/candidate/source/tools/verify_thp_binary.py",
+    "release6r/candidate/source/wiikit/LICENSE",
+    "release6r/candidate/source/wiikit/README.md",
+    "release6r/candidate/source/wiikit/__init__.py",
+    "release6r/candidate/source/wiikit/aes.py",
+    "release6r/candidate/source/wiikit/cw.py",
+    "release6r/candidate/source/wiikit/dol.py",
+    "release6r/candidate/source/wiikit/dsp.py",
+    "release6r/candidate/source/wiikit/gxtex.py",
+    "release6r/candidate/source/wiikit/ppc.py",
+    "release6r/candidate/source/wiikit/profile.py",
+    "release6r/candidate/source/wiikit/recomp/__init__.py",
+    "release6r/candidate/source/wiikit/recomp/__main__.py",
+    "release6r/candidate/source/wiikit/recomp/discover.py",
+    "release6r/candidate/source/wiikit/recomp/emit.py",
+    "release6r/candidate/source/wiikit/recomp/program.py",
+    "release6r/candidate/source/wiikit/rso.py",
+    "release6r/candidate/source/wiikit/runtime/audio.cpp",
+    "release6r/candidate/source/wiikit/runtime/ax.cpp",
+    "release6r/candidate/source/wiikit/runtime/boot.cpp",
+    "release6r/candidate/source/wiikit/runtime/boot.h",
+    "release6r/candidate/source/wiikit/runtime/core.cpp",
+    "release6r/candidate/source/wiikit/runtime/disc.cpp",
+    "release6r/candidate/source/wiikit/runtime/disc.h",
+    "release6r/candidate/source/wiikit/runtime/gl.h",
+    "release6r/candidate/source/wiikit/runtime/gx.cpp",
+    "release6r/candidate/source/wiikit/runtime/gx_render_commands.cpp",
+    "release6r/candidate/source/wiikit/runtime/gx_render_commands.hpp",
+    "release6r/candidate/source/wiikit/runtime/gxshader.cpp",
+    "release6r/candidate/source/wiikit/runtime/gxtex.cpp",
+    "release6r/candidate/source/wiikit/runtime/gxtex.h",
+    "release6r/candidate/source/wiikit/runtime/hooks.txt",
+    "release6r/candidate/source/wiikit/runtime/hw.cpp",
+    "release6r/candidate/source/wiikit/runtime/ios.cpp",
+    "release6r/candidate/source/wiikit/runtime/linkcheck.cpp",
+    "release6r/candidate/source/wiikit/runtime/mem.cpp",
+    "release6r/candidate/source/wiikit/runtime/mem.h",
+    "release6r/candidate/source/wiikit/runtime/os.cpp",
+    "release6r/candidate/source/wiikit/runtime/ppc.h",
+    "release6r/candidate/source/wiikit/runtime/rso.cpp",
+    "release6r/candidate/source/wiikit/runtime/rt.h",
+    "release6r/candidate/source/wiikit/runtime/runtime.cmake",
+    "release6r/candidate/source/wiikit/runtime/services_stub.cpp",
+    "release6r/candidate/source/wiikit/runtime/sysconf.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_6e_trace.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_dof_high_v1.inl",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_backend.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_backend_adapters.inl",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_bloom.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_dof.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_efb_geometry.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_msaa.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_pixel_uniforms.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_render_state.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_scene_guard.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_plan.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_shaders.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_smaa.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_texture.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_plan.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_shaders.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_gx_record_dispatch.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_msaa_v1.inl",
+    "release6r/candidate/source/wiikit/runtime/tls_precache_font.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_selfshadow_v1.inl",
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_areatex.h",
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_searchtex.h",
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_vendor.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_ssao_experiment_v0.inl",
+    "release6r/candidate/source/wiikit/runtime/tls_ssao_runtime_mode.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_alpha_spirv.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_batch_limits.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_cache_io.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_cpu_profile.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_depth_coverage.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_depth_spirv.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_descriptor_reuse.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_device.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_device.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_draw_prepare.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_draw_run.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_converter.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_mask_clear.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_prewarm_6m.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_revision_cache.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_intervals.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_projection.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_hybrid_6k.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_mip_chain.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_missing_shaders.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_msaa_depth_resolve.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_gx_renderer.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pe_state.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_disk_cache.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_lookahead.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_recipes.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_prepare_worker.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_readback_6h.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_retrace_priority.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_scene_blur.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_selfshadow.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_shader_disk_cache.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_spirv.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_ssao.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_startup_recovery.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_startup_workers.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_bindings.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_capture.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_gpu.inc",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_program_db.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_spirv.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_uniforms.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_texture_pool_6l.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_upload_arena_6i.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_upload_worker.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_utility_passes.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_vi_field.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi_retirement_6m.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xf_intern.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xf_pages.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_crop.hpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.cpp",
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.hpp",
+    "release6r/candidate/source/wiikit/runtime/video.cpp",
+    "release6r/candidate/source/wiikit/runtime/video.h",
+    "release6r/candidate/source/wiikit/runtime/wiiboot.cpp",
+    "release6r/candidate/source/wiikit/runtime/wpad.cpp",
+    "release6r/candidate/source/wiikit/rvz.py",
+    "release6r/candidate/source/wiikit/tpl.py",
+    "release6r/candidate/source/wiikit/u8.py",
+    "release6r/candidate/validate_shipped_spirv.py",
+    "release6r/local-toolchain-manifest.json",
+    "updater/BUILD.md",
+    "updater/DISTRIBUTION-STATUS.md",
+    "updater/FIX-LAUNCHER-LABEL.cmd",
+    "updater/LICENSE",
+    "updater/LICENSING.md",
+    "updater/README.txt",
+    "updater/RELEASE-NOTES.md",
+    "updater/RELEASE-VALIDATION.txt",
+    "updater/ROLLBACK-v0.1.1.cmd",
+    "updater/TheLastStoryLauncher.py",
+    "updater/UPDATE-v0.1.1.cmd",
+    "updater/build_fix.py",
+    "updater/launcher_label_fix.py",
+    "updater/package_update.py",
+    "updater/runtime_dlls.py",
+    "updater/update-files.json"
+  ],
+  "changed": [
+    ".gitignore",
+    "CHANGELOG.md",
+    "README.md",
+    "builder/README.md",
+    "builder/assemble_portable_setup.py",
+    "builder/build_from_dump.py",
+    "builder/build_helpers.py",
+    "builder/game_input.py",
+    "builder/local-kit-identity.json",
+    "builder/setup_gui.pyw",
+    "builder/source-manifest.json",
+    "builder/test_disc_reader.py",
+    "builder/test_game_input.py",
+    "builder/test_launcher_labels.py",
+    "docs/BUILD-STATUS.md",
+    "docs/GITHUB-IMPORT.md",
+    "docs/ROADMAP.md",
+    "launcher/TheLastStoryLauncher.py"
+  ],
+  "removed": [],
+  "always_sync": [
+    ".gitattributes"
+  ],
+  "files": {
+    ".gitattributes": {
+      "before": "07462862cd7d9100b8e7d65a5a38d6b57226a505bb06ba43b4f3a07a622493e8",
+      "after": "07462862cd7d9100b8e7d65a5a38d6b57226a505bb06ba43b4f3a07a622493e8"
+    },
+    ".gitignore": {
+      "before": "460115aebfe383e558ccedf72a92322ce4dd0b2bcd68f82c8ad6478221c48086",
+      "after": "4939a5b03d74d33981fa16fbc311e0679f81b382104d58eebaa1289a1fbc3217"
+    },
+    "CHANGELOG.md": {
+      "before": "687eeda4c39fcf11e50073cd39729f39f7af766b93961a8d8e0634e28f7f61b8",
+      "after": "13735b2495a4cf951739abccdd74ffb8c9889175215859d14f4606e0450e96e7"
+    },
+    "INSTALLATION.md": {
+      "before": null,
+      "after": "8708b08842cef8b4447417aaf918cf92ea6f01f2b39d4a04c879a9b0d4a58516"
+    },
+    "LICENSE": {
+      "before": null,
+      "after": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "LICENSING.md": {
+      "before": null,
+      "after": "861ef2347c52daddbe3e5f868273d3f8d4e10153d48646ff2727936c02e11bd2"
+    },
+    "README.md": {
+      "before": "6658972fd886e18629372f646cbf2b5abdaecb0de801e5e00d8d60882e99f683",
+      "after": "40a9072fbd73cc1bd76717e8061294147d2311c2c2d9512b44cb0319e2dd5b2b"
+    },
+    "builder/README.md": {
+      "before": "155506671caf54a19df9215e5619e8cf418e646881ba75b51ca297443b7e91bb",
+      "after": "98a706d8d6904642464da7c2b67d43ac22ac65fdf8c6ec15f248bbd056ecd4f1"
+    },
+    "builder/assemble_portable_setup.py": {
+      "before": "b341a56f908ef747d603485dec7ef2ceb927de72db6428c459aaf4ec421603d0",
+      "after": "6388e46262b3496f5b60575850b25eefeb260d06c0b47dbe745c857230221d94"
+    },
+    "builder/build_from_dump.py": {
+      "before": "1c477904dd696fd5b82570d9bbf5bd09b627beb6675b0fa5ac7ab8613f7a65d5",
+      "after": "ae10c83ed5ac06c10701ca5cb66e675f2cf6a924bed9ad4bf2c42647d69a6f00"
+    },
+    "builder/build_helpers.py": {
+      "before": "421698cb5e85903f59bac06b9f67fa68c2dcf99ae5273385ce530bb8fd24f2c9",
+      "after": "575b186245b461cfb7a2b9387d06e5b51151590ce5906a0a514bc905225ebedf"
+    },
+    "builder/game_input.py": {
+      "before": "ed5214331a935ebf3ba5e70750fc135429eae00fb1777ca511bd824ef12f7fbd",
+      "after": "33662d4078f0d8ff612385c8493996749f512d0f4b71e85bac2ff2f4328b56ac"
+    },
+    "builder/input_probe.py": {
+      "before": null,
+      "after": "3090bbb334bc9a17cc35b7578aabd505952f1813deb321e46128a7df4e14501f"
+    },
+    "builder/local-kit-identity.json": {
+      "before": "22c12dec7b70cb647d76104b639feda81259c97db5e1cad30fb2bc5bc52f975c",
+      "after": "908cfa8b3cb2c8a42bb5e4aa3f0c8153491413e1b4b41c0b543dd7e6987a0dd8"
+    },
+    "builder/runtime_dlls.py": {
+      "before": null,
+      "after": "f4fe51b6146a6cc277f1ffa224111b4efed9418b6ba98dc68437907ea87ec12f"
+    },
+    "builder/setup_gui.pyw": {
+      "before": "3fa6ff54d45dda1ecc5c1a0cd53cc5095f11e3eca6ed0694f3b2edd46e17c627",
+      "after": "1a3c46a38b667c27a85da0f7f26c12de658f34256458e163e4dc977e8e8f4177"
+    },
+    "builder/test_disc_reader.py": {
+      "before": "536363e658de2c00bba2bc87dd8eb41a9825b2816cb90bee8795b4ef86c2c448",
+      "after": "016e0869f0d40313c104d74f12dcad86e8d26f8148f727ffcbd33221c8a6f3fb"
+    },
+    "builder/test_game_input.py": {
+      "before": "df3cdfbda542a50d9f7f2b2e398814ed336d96f064835e116d800d03760eca10",
+      "after": "a9f8c429148e8ed10370294a12b9512586ea48809dcb042e7b1a08b2e28d4a04"
+    },
+    "builder/test_launcher_labels.py": {
+      "before": "8491ead7be1f4c8fd394cb7c03b3ce08e3b7863db05dc8dad40994adecacf1b3",
+      "after": "a3befc3cf3fb628dc0e6fe64f82b366e1726cc64aa5bb57d492932c9a486f6ec"
+    },
+    "docs/BUILD-STATUS.md": {
+      "before": "35454ca216c4e68eb013678fd14ed13d7354c9086b0a6962ca60dd7bcbd60179",
+      "after": "24e19ad96dd5bdc7cf1c10c9d184f9f146f4ab9d01f95a6c867ead6465114431"
+    },
+    "docs/GITHUB-IMPORT.md": {
+      "before": "70ea761b8b3de74b94e1495ad6b97393f5e5d49ca80b01a2ffc81c4842ecc97d",
+      "after": "7a4244bc33796a557137afef25bedbc62f9389069e6e2e7ef36da74d0b3c6043"
+    },
+    "docs/RELEASE-NOTES-v0.1.1.md": {
+      "before": null,
+      "after": "f32f4606c2e1749cb8dffafe2568618b6ba3840e8161b70dbca46bf4bbda5bce"
+    },
+    "docs/RELEASE-STATUS-v0.1.1.md": {
+      "before": null,
+      "after": "664e36e4ee83249b1dca8db24cc5d303d8eb4711980cb469a687fc69b4e27d5f"
+    },
+    "docs/ROADMAP.md": {
+      "before": "3b863975956e0317dba81125ac5746b711cc2a289b55ce1d0e7be7a4644ba746",
+      "after": "d76d26ab89d77fc59459931a1bca5a2122c1d5b0a75a1969d7b5f683ddbab70a"
+    },
+    "launcher/TheLastStoryLauncher.py": {
+      "before": "43ab3d52b92400a7432429df98f2dd67e1ef18abedcad783f73a18e04bd3ae15",
+      "after": "a1eeb94e699d4f87efc6b6a9a30f6cb15924842e06423c0f6f7087bd6df381c6"
+    },
+    "release6r/build_fix.py": {
+      "before": null,
+      "after": "e2e78c7e8c97905a130be2fd8ec5cc0acad433f08ce8d3ed926ca96c9a3fb028"
+    },
+    "release6r/candidate/LICENSE": {
+      "before": null,
+      "after": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "release6r/candidate/LICENSING.md": {
+      "before": null,
+      "after": "15cec1936d1756eeeaa450d41778741fe0220c31f2ac6f9050787b63ad989287"
+    },
+    "release6r/candidate/compile_dual_tev.py": {
+      "before": null,
+      "after": "3f34e43284bfdab5119bd57c6cb0610bd5b4f84af107c248c145b432560d7965"
+    },
+    "release6r/candidate/compile_spirv.py": {
+      "before": null,
+      "after": "a98375235a84b4831268d116c4a7f40579b0ec8db78aa864d2e26a0eb9aa0b10"
+    },
+    "release6r/candidate/docs/BUILD-STATUS.md": {
+      "before": null,
+      "after": "35454ca216c4e68eb013678fd14ed13d7354c9086b0a6962ca60dd7bcbd60179"
+    },
+    "release6r/candidate/docs/CREDITS-AND-LICENSING.md": {
+      "before": null,
+      "after": "588179866ffae0b35690ed0ff335b7e71961b2b7da02b68cedf93a4bbfd228ec"
+    },
+    "release6r/candidate/docs/DEPENDENCY-EVIDENCE.json": {
+      "before": null,
+      "after": "5fa9ac254fb8f513831443799b30aa04c3bc80c9f05644aaa17c7b24eb7e2cc4"
+    },
+    "release6r/candidate/docs/DOLPHIN-PROVENANCE.md": {
+      "before": null,
+      "after": "38a34f27e3398478ccec46b85580a09aef4675d87092d4cc2c03d36759196f89"
+    },
+    "release6r/candidate/docs/EXTRACTED-FOLDER-RELEASE.md": {
+      "before": null,
+      "after": "cc023bb8cd8f78895c09501c8bcab42c0b3ef5e6ae3e97ea3778d3ba7579cb71"
+    },
+    "release6r/candidate/docs/GITHUB-IMPORT.md": {
+      "before": null,
+      "after": "70ea761b8b3de74b94e1495ad6b97393f5e5d49ca80b01a2ffc81c4842ecc97d"
+    },
+    "release6r/candidate/docs/PORTABLE-SETUP.md": {
+      "before": null,
+      "after": "16c6193422e74c17511ca6c4c8270a282d85e08bab18e5e1301000a6bf8e0936"
+    },
+    "release6r/candidate/docs/REDISTRIBUTION-EVIDENCE.md": {
+      "before": null,
+      "after": "7077e69ea4f85d98122cda90e22b8526ba77dd3fb7e6b1bbf8339cd2aa9c2cb6"
+    },
+    "release6r/candidate/docs/RELEASE-AUDIT-v0.1.0.md": {
+      "before": null,
+      "after": "2dc604730c1b87c8b0d004597f3f54dbeafb994731d976907771901ac19c3d8d"
+    },
+    "release6r/candidate/docs/RELEASE-COMPLIANCE-NEXT.md": {
+      "before": null,
+      "after": "571dba610b11265a29b1ae1233700f06dd64754d4fbf24533e3e4738afeb75cf"
+    },
+    "release6r/candidate/docs/RELEASE-STATUS-v0.1.0.md": {
+      "before": null,
+      "after": "cc023bb8cd8f78895c09501c8bcab42c0b3ef5e6ae3e97ea3778d3ba7579cb71"
+    },
+    "release6r/candidate/docs/RESOURCE-PROVENANCE.json": {
+      "before": null,
+      "after": "18cc57c6efa29d8bd45cf995a099f89fa47f2f0aac46e8b24aa7b0f15e2995d2"
+    },
+    "release6r/candidate/docs/ROADMAP.md": {
+      "before": null,
+      "after": "3b863975956e0317dba81125ac5746b711cc2a289b55ce1d0e7be7a4644ba746"
+    },
+    "release6r/candidate/docs/license-supplement/NOTICE-HASHES.json": {
+      "before": null,
+      "after": "b20f375a96cf2449f7d47e8232239b45c159a342eb6be7841d17e6156f7b1285"
+    },
+    "release6r/candidate/docs/license-supplement/Pillow-12.3.0-LICENSE.txt": {
+      "before": null,
+      "after": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+    },
+    "release6r/candidate/docs/license-supplement/README.md": {
+      "before": null,
+      "after": "2a91ff4eac88cd81111e372384a8744d823ca621dd6736f5c341d665a19a436e"
+    },
+    "release6r/candidate/docs/license-supplement/UPSTREAM-FILES.json": {
+      "before": null,
+      "after": "186d2e9db6ff1ffc1257805ac9c2776498c693dfeef141a6de6093c6c221b0f2"
+    },
+    "release6r/candidate/docs/license-supplement/common/Apache-2.0": {
+      "before": null,
+      "after": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "release6r/candidate/docs/license-supplement/common/GPL-2": {
+      "before": null,
+      "after": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+    },
+    "release6r/candidate/docs/license-supplement/common/GPL-3": {
+      "before": null,
+      "after": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "release6r/candidate/docs/license-supplement/common/LGPL-2.1": {
+      "before": null,
+      "after": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    "release6r/candidate/docs/license-supplement/common/LGPL-3": {
+      "before": null,
+      "after": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/COPYING": {
+      "before": null,
+      "after": "695114256e306a5e1ca407bc6e2a11877b112328dbe990253b52f59726e01b4b"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.cpp": {
+      "before": null,
+      "after": "856edf7e827049827fa23f7804d020febf342d77e04bea2a4bacfe8ad180027e"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.h": {
+      "before": null,
+      "after": "8229f011242a7086134d59fad4126259dbfabcdc987433f7527a09d62492b550"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/GPL-2.0-or-later.txt": {
+      "before": null,
+      "after": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.cpp": {
+      "before": null,
+      "after": "92a73e57382006235892a7b55ad51a7becd1519e2fceac2f3f48e48a9b879b1b"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.h": {
+      "before": null,
+      "after": "bcd3fad27703e43698182ad77093cda92ddcc26fb07b14ed447c8adfa4dc69f3"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/dsp_rom_readme.txt": {
+      "before": null,
+      "after": "971d51093b422fc031ff3f3f1faec2bb0f6425027f51a7fa5640dc61228390f9"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/font-licenses.txt": {
+      "before": null,
+      "after": "5cf813ce581cbd1e8dc7d024f7190754842900d66300488bca6f1531fc1be86e"
+    },
+    "release6r/candidate/docs/license-supplement/dolphin/generate_coefs.py": {
+      "before": null,
+      "after": "b7118cdb15bee4aa7cbbd59f9dcb47b8cb7bf86f6a74c63dfaa9be90f9de9c17"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/AMD-CAS-LICENSE.txt": {
+      "before": null,
+      "after": "e008031a95f6f655def9eaf914118531c9e1055b8ea201eb98b9f95f1af9bec4"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/AMD-FSR-LICENSE.txt": {
+      "before": null,
+      "after": "db089274ce766da70f5b7d791029c3486f9f9e27c8c79c652689603d3192e802"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/CMake-3.31.12-Copyright.txt": {
+      "before": null,
+      "after": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/Inter-OFL-reference.txt": {
+      "before": null,
+      "after": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/Ninja-1.13.2-COPYING.txt": {
+      "before": null,
+      "after": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/OpenSSL-3.0.15-LICENSE.txt": {
+      "before": null,
+      "after": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/PyCryptodome-3.22.0-LICENSE.rst": {
+      "before": null,
+      "after": "4e04660d77c1c64e89d79537919fb8240fa21484a7e3db29f358b2c7f84ea073"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/SPIRV-Headers-1.4.309.0-LICENSE.txt": {
+      "before": null,
+      "after": "ff04ae7e6a468587fe59434fee2e67c0e2a749b592c794b764ff80f30b94a084"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/SPIRV-Tools-1.4.309.0-LICENSE.txt": {
+      "before": null,
+      "after": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/Tcl-8.6.14-license.terms": {
+      "before": null,
+      "after": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/Tk-8.6.14-license.terms": {
+      "before": null,
+      "after": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/Vulkan-Headers-1.4.309.0-LICENSE.md": {
+      "before": null,
+      "after": "ac24e5ea920e4318e4d02c4086ae51f53cfb03feed06c18df1019e7ada1ec7bc"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/glslang-1.4.309.0-LICENSE.txt": {
+      "before": null,
+      "after": "adb783e734e906d1f46db5df29991dbde84bdb0ceab502ac2febb44fe3c2b5f4"
+    },
+    "release6r/candidate/docs/license-supplement/upstream/zlib-1.3.1-LICENSE.txt": {
+      "before": null,
+      "after": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    "release6r/candidate/docs/source-provenance.json": {
+      "before": null,
+      "after": "49b3493b4a0893c7f3b32be92b51c5e81644c0003121cb89270a638f361cdaf5"
+    },
+    "release6r/candidate/docs/third-party/dolphin/COPYING": {
+      "before": null,
+      "after": "695114256e306a5e1ca407bc6e2a11877b112328dbe990253b52f59726e01b4b"
+    },
+    "release6r/candidate/docs/third-party/dolphin/GPL-2.0-or-later.txt": {
+      "before": null,
+      "after": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    "release6r/candidate/docs/third-party/dolphin/dsp_rom_readme.txt": {
+      "before": null,
+      "after": "971d51093b422fc031ff3f3f1faec2bb0f6425027f51a7fa5640dc61228390f9"
+    },
+    "release6r/candidate/docs/third-party/dolphin/font-licenses.txt": {
+      "before": null,
+      "after": "5cf813ce581cbd1e8dc7d024f7190754842900d66300488bca6f1531fc1be86e"
+    },
+    "release6r/candidate/docs/third-party/dolphin/generate_coefs.py": {
+      "before": null,
+      "after": "b7118cdb15bee4aa7cbbd59f9dcb47b8cb7bf86f6a74c63dfaa9be90f9de9c17"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/README.md": {
+      "before": null,
+      "after": "dd6a27d0179a0a6fd8a215b2d53748321d02e1ee5ca48c19ce946f9f3e911957"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/SOURCE-HASHES.json": {
+      "before": null,
+      "after": "52709854b73726c8ca6c2b6af51a7743d65bb9ba727784b2859d4f7ca449a22b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/export_tev.cpp": {
+      "before": null,
+      "after": "eb707e8520425bedc95e81578eab64538ba5fbaa410dfc6be400e1ce6a723d49"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/rebuild.py": {
+      "before": null,
+      "after": "ee4096875fbc3a3c9af4a0b5964898f51bbc70a95ca6d1f5920d4aa16a744565"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_000.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_001.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_002.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_003.vert": {
+      "before": null,
+      "after": "9955957c93c96f809ec424ccf0ee541c48b0dd9eb0b76c5df8d555a628deb156"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_004.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_005.vert": {
+      "before": null,
+      "after": "1c4a77e1cc4a21ea59bdd069e6e32cb81e7f9a2496542fe79ea54288f3919582"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_006.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_007.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_008.vert": {
+      "before": null,
+      "after": "9955957c93c96f809ec424ccf0ee541c48b0dd9eb0b76c5df8d555a628deb156"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_009.vert": {
+      "before": null,
+      "after": "7052b477323858bf85a9869f77335aadc21315738e63ed748acd2547ed80256d"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_010.vert": {
+      "before": null,
+      "after": "9955957c93c96f809ec424ccf0ee541c48b0dd9eb0b76c5df8d555a628deb156"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_011.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_012.vert": {
+      "before": null,
+      "after": "9c8e27e578e3c718b1c5eafb3cb5dc0b336b300fe2755226aa6bfdea78ed0d3b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_013.vert": {
+      "before": null,
+      "after": "0549a25b1b4655f6db143fe18aa9a5c58f640237a66e958da1d57390457b5494"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_014.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_015.vert": {
+      "before": null,
+      "after": "1da0e0eda5eaefd9c8d84cacfd1bc31869f80e90fedb6184f536f20d943634ad"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_016.vert": {
+      "before": null,
+      "after": "4e1ea9902d4cf8e71a11a441834cea160ae276566d0125432d50414f3321c397"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_017.vert": {
+      "before": null,
+      "after": "dc6fad1027f670e4bacba8539764cf9706bbc0257572c48046512dd6746c10eb"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_018.vert": {
+      "before": null,
+      "after": "a347bb18115d24213d9b913514af8adbaedb262c7a4503394a672cc8fd6b5d05"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_019.vert": {
+      "before": null,
+      "after": "d0f6d8e69ee89a9dc601ba4f92dd952f45424dd7117b5011c2aba7cc165d9d84"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_020.vert": {
+      "before": null,
+      "after": "3899412161945f32200f67393dca0d9b7edda6db4275a6ca74b41fad5d752949"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_021.vert": {
+      "before": null,
+      "after": "f8375fbe32327e15331211965eb82ec354fb4d948cf176d34feed92003002f18"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_022.vert": {
+      "before": null,
+      "after": "d0f6d8e69ee89a9dc601ba4f92dd952f45424dd7117b5011c2aba7cc165d9d84"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_023.vert": {
+      "before": null,
+      "after": "e418b3634a5a360f31838bfa5244254bbee42a6a8731adc059db48df5afde884"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_024.vert": {
+      "before": null,
+      "after": "e26664e3c2ff3f9b9dd3bb76c7020783c628589e07db45a8724a42afc8ac061a"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_025.vert": {
+      "before": null,
+      "after": "f525201cde6acc38888a887cac1a2276fdcc5121f6f48e7277af4ea9c045bf19"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_026.vert": {
+      "before": null,
+      "after": "286331e8b90546fd9ab4ca5d4eb16e270fbb97681f1ba1b1e77f0fb401e6f10b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_027.vert": {
+      "before": null,
+      "after": "a53f3ecfb1d2bbab10c91fcc6144668f3e3d96210c3e186f1d39c4c79d62878a"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_028.vert": {
+      "before": null,
+      "after": "43f390ce25859ee7c505ee14f02523bda6790aa4817d6a8588fd2ac3fa2f38ac"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_029.vert": {
+      "before": null,
+      "after": "2923f09159c71e499b6e6a63336d46c591e8144603f57bcadfe6b5c90af91651"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_030.vert": {
+      "before": null,
+      "after": "2923f09159c71e499b6e6a63336d46c591e8144603f57bcadfe6b5c90af91651"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_031.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_032.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_033.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_034.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_035.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_036.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_037.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_038.vert": {
+      "before": null,
+      "after": "0549a25b1b4655f6db143fe18aa9a5c58f640237a66e958da1d57390457b5494"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_039.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_040.vert": {
+      "before": null,
+      "after": "8c68fddef3e1e4d9805996a86682b14e066ff25a6d44144ae4f2f595ca9fe286"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_041.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_042.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_043.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_044.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_045.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_046.vert": {
+      "before": null,
+      "after": "75d32a1b288517156272cf49f5df81f51cd77b8c174ba21ca7a78770e6e56f37"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_047.vert": {
+      "before": null,
+      "after": "75d32a1b288517156272cf49f5df81f51cd77b8c174ba21ca7a78770e6e56f37"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_048.vert": {
+      "before": null,
+      "after": "1da0e0eda5eaefd9c8d84cacfd1bc31869f80e90fedb6184f536f20d943634ad"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_049.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_050.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_051.vert": {
+      "before": null,
+      "after": "75d32a1b288517156272cf49f5df81f51cd77b8c174ba21ca7a78770e6e56f37"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_052.vert": {
+      "before": null,
+      "after": "1da0e0eda5eaefd9c8d84cacfd1bc31869f80e90fedb6184f536f20d943634ad"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_053.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_054.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_055.vert": {
+      "before": null,
+      "after": "4f91d6ee626abcd244e1db4781d3f5f36b05e8869dd830d72aa84b4f5a7e3889"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_056.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_057.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_058.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_059.vert": {
+      "before": null,
+      "after": "c2f7314ab916b2ad0bb4a613a1a3bd56636697b68344151190677dcf505cd3a5"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_060.vert": {
+      "before": null,
+      "after": "48019af55a1c199ab2e56bc45c7638279e1e0477efe1b4fe50afec4e6439104d"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_061.vert": {
+      "before": null,
+      "after": "4667ea666436b27204da00de31ddcbcd468a7ee68686eb162835fcc50c627ff4"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_062.vert": {
+      "before": null,
+      "after": "4667ea666436b27204da00de31ddcbcd468a7ee68686eb162835fcc50c627ff4"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_063.vert": {
+      "before": null,
+      "after": "21fabb8737a646dc8c3c1b44332adc65d43fcec051fe3ad55769ac167ecc58fd"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_064.vert": {
+      "before": null,
+      "after": "21fabb8737a646dc8c3c1b44332adc65d43fcec051fe3ad55769ac167ecc58fd"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_065.vert": {
+      "before": null,
+      "after": "a347bb18115d24213d9b913514af8adbaedb262c7a4503394a672cc8fd6b5d05"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_066.vert": {
+      "before": null,
+      "after": "dc6fad1027f670e4bacba8539764cf9706bbc0257572c48046512dd6746c10eb"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_067.vert": {
+      "before": null,
+      "after": "f525201cde6acc38888a887cac1a2276fdcc5121f6f48e7277af4ea9c045bf19"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_068.vert": {
+      "before": null,
+      "after": "286331e8b90546fd9ab4ca5d4eb16e270fbb97681f1ba1b1e77f0fb401e6f10b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_069.vert": {
+      "before": null,
+      "after": "db96793687fe5fc60ac617e26b5cb4585a26f2fb8f06efdbe371e913754392ca"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_070.vert": {
+      "before": null,
+      "after": "2bc711163088d8d0198dc431f9fd9d4223d1c5825e1919df032a0e9a0593c16e"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_071.vert": {
+      "before": null,
+      "after": "e418b3634a5a360f31838bfa5244254bbee42a6a8731adc059db48df5afde884"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_072.vert": {
+      "before": null,
+      "after": "e26664e3c2ff3f9b9dd3bb76c7020783c628589e07db45a8724a42afc8ac061a"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_073.vert": {
+      "before": null,
+      "after": "0614cfbe6294b000241460511d0db9fb86cb23bdea7a5552a9ad8c59693963e2"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_074.vert": {
+      "before": null,
+      "after": "9ae591b6bfad146467d4744b4d2daf611875b475af6e59b3f309d25f9f3a91e8"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_075.vert": {
+      "before": null,
+      "after": "0614cfbe6294b000241460511d0db9fb86cb23bdea7a5552a9ad8c59693963e2"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_076.vert": {
+      "before": null,
+      "after": "286331e8b90546fd9ab4ca5d4eb16e270fbb97681f1ba1b1e77f0fb401e6f10b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_077.vert": {
+      "before": null,
+      "after": "db96793687fe5fc60ac617e26b5cb4585a26f2fb8f06efdbe371e913754392ca"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_078.vert": {
+      "before": null,
+      "after": "0549a25b1b4655f6db143fe18aa9a5c58f640237a66e958da1d57390457b5494"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_079.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_080.vert": {
+      "before": null,
+      "after": "c42449be266f93046f0690914ea9a02bd642c3f16c57ed6927ab953f1ef3fd4b"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_081.vert": {
+      "before": null,
+      "after": "2636208ea39b81f100e3b5f01a0b5fdc327d195ad252020138d7eb8e49d6a0df"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_082.vert": {
+      "before": null,
+      "after": "21fabb8737a646dc8c3c1b44332adc65d43fcec051fe3ad55769ac167ecc58fd"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_083.vert": {
+      "before": null,
+      "after": "21fabb8737a646dc8c3c1b44332adc65d43fcec051fe3ad55769ac167ecc58fd"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_084.vert": {
+      "before": null,
+      "after": "9ae591b6bfad146467d4744b4d2daf611875b475af6e59b3f309d25f9f3a91e8"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_085.vert": {
+      "before": null,
+      "after": "136e6b4a34cc71e2328bb556c23aaf8d2a9ad2929cbd7073f18b09f1426b1a56"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_086.vert": {
+      "before": null,
+      "after": "95ee4486cc4c37ef5c4523e1c3c444b3e6f979feee4432fd4fe171f6be493e67"
+    },
+    "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_087.vert": {
+      "before": null,
+      "after": "2923f09159c71e499b6e6a63336d46c591e8144603f57bcadfe6b5c90af91651"
+    },
+    "release6r/candidate/docs/verification.md": {
+      "before": null,
+      "after": "f2bea43558f9b76ac72d76424b480cc24d800432b934eb7e2c0ca5b5ebff16ff"
+    },
+    "release6r/candidate/launcher/tls_graphics_launch.py": {
+      "before": null,
+      "after": "4d4cc2e3be1b854e4236fc217ddd6f0f4fd154b1ecaf9515053f4cb12d6404bd"
+    },
+    "release6r/candidate/launcher/tls_runtime_features.py": {
+      "before": null,
+      "after": "174ebf6a3cd5e111b0b06220ec36f47d8b645bf1cd958c263f7a93a3f3d672a9"
+    },
+    "release6r/candidate/offline-tests/allocation_shader_6i_test.cpp": {
+      "before": null,
+      "after": "31fb5ae0c62a354ca8c6d2606f05916889ad16f4d9094a208a4bd1114003b793"
+    },
+    "release6r/candidate/offline-tests/cache_reliability_test.cpp": {
+      "before": null,
+      "after": "4f1c78f88179a0145d40d21e36575e7f9fe92c2cfc9e1df0d2e9d8f7e2a615b2"
+    },
+    "release6r/candidate/offline-tests/capture_prefetch_6o_test.cpp": {
+      "before": null,
+      "after": "2db855e28027c110222bb7ebfedd76286909144d5d6c09b52944dd8cd6982451"
+    },
+    "release6r/candidate/offline-tests/cpu_profile_nested_test.cpp": {
+      "before": null,
+      "after": "17e373e6c9f70413a0fba5642259b0f3283bea05b1d45bdc2c4cdcffcb3a8fda"
+    },
+    "release6r/candidate/offline-tests/depth_coverage_6d_test.cpp": {
+      "before": null,
+      "after": "a8b0ba11946cc6d3dbb2c5251383e2562a2a4ad735f685341afa5314cc8df191"
+    },
+    "release6r/candidate/offline-tests/depth_resolve_command_6d_test.cpp": {
+      "before": null,
+      "after": "f2866457da9d96c4b4950380e73675a52369e4f35a05e5e94ea2022e41ec7e8b"
+    },
+    "release6r/candidate/offline-tests/descriptor_reuse_mock_test.cpp": {
+      "before": null,
+      "after": "021ee6ee34babb96375b307db73fab25141cbfb68489cfeb7a92f83be474b8a9"
+    },
+    "release6r/candidate/offline-tests/draw_prepare_regression.cpp": {
+      "before": null,
+      "after": "b4fa48becb7e8c1118ee11d7f765e263a8d84c529ac53d7cfadefe9753379cc4"
+    },
+    "release6r/candidate/offline-tests/drawdone_6n_regression.py": {
+      "before": null,
+      "after": "8ed704958e69b7f62a9f7b6bfe9bdb28d3ca87085ad9e3cdc14752109c5cfb84"
+    },
+    "release6r/candidate/offline-tests/efb_cache_regression.py": {
+      "before": null,
+      "after": "0301a87333d804d0e27cfe1bb0a48b1b306f974bc2f88a2d312a7e07317982f9"
+    },
+    "release6r/candidate/offline-tests/export_utility_shaders.cpp": {
+      "before": null,
+      "after": "1930d76d7a8ac3ab807eca604a1deef0fc496b6f56bdb041ce569550f0695673"
+    },
+    "release6r/candidate/offline-tests/field_xf_shader_6g_test.cpp": {
+      "before": null,
+      "after": "9f43687c29103ce989ff41bc621c12ee4e9e8d6029e90889c62a044cb11a8369"
+    },
+    "release6r/candidate/offline-tests/filter_override_test.cpp": {
+      "before": null,
+      "after": "eee7866fbbd5d5e2c36aca43d05c6aa908152a2c1697b314f525e721931bb417"
+    },
+    "release6r/candidate/offline-tests/fog_host_config_test.cpp": {
+      "before": null,
+      "after": "7f4c43189e76da6e50d39c4276122e36fc933e3392ed413cd0cde43d4d199d2e"
+    },
+    "release6r/candidate/offline-tests/graphics_backend_test.cpp": {
+      "before": null,
+      "after": "914e075e15855a2a44ba6a03cb3dcc8993dcee1bb6355469ac1a454f5000ef10"
+    },
+    "release6r/candidate/offline-tests/gx_stream_scheduler_mock.cpp": {
+      "before": null,
+      "after": "590b48f63c904ca17ad0ff0f636d1bea8c4876c39b1cd9380624e32c7ac9969a"
+    },
+    "release6r/candidate/offline-tests/hybrid_6k_test.cpp": {
+      "before": null,
+      "after": "c05ee7fcf678c624cde7ab4fc8bb1df0406d0e7d648b59f69d328b710d96d3ee"
+    },
+    "release6r/candidate/offline-tests/hybrid_layout_6m_mock_test.cpp": {
+      "before": null,
+      "after": "4c6f205b6eacca6fc4f576de2e0d454492c44b288ebed3985f284bfb96a261cc"
+    },
+    "release6r/candidate/offline-tests/hybrid_mode_6l_test.cpp": {
+      "before": null,
+      "after": "70e98b0709b1f71210e0d9db8e7d2f54770a6c991006b75f0faca1a8323632c8"
+    },
+    "release6r/candidate/offline-tests/index_shader_abi_test.py": {
+      "before": null,
+      "after": "fa191ea9e2f1754a279a05c68cf9424ecbb47cb214e9069ec4f1b02093de535e"
+    },
+    "release6r/candidate/offline-tests/integrated_6b_gpu_mock_test.py": {
+      "before": null,
+      "after": "772512c81b4590661968bec580737c6959530076d09707ef6c5321ce2ea111f0"
+    },
+    "release6r/candidate/offline-tests/lookahead_6o_regression.py": {
+      "before": null,
+      "after": "f8d2fa4a9d7cbb71b3c58b418cce1461fffa1b2d4ba49a00587abe8a4e328801"
+    },
+    "release6r/candidate/offline-tests/msaa_regression.py": {
+      "before": null,
+      "after": "a8c594e657764cd2962ee25520ec843e67376b3483b61f601434737dc097e35d"
+    },
+    "release6r/candidate/offline-tests/native_batch_regression.py": {
+      "before": null,
+      "after": "b5f35de8ff78b12adfac3960bb044add42edfe30495f8c666ed8c113ec11a68f"
+    },
+    "release6r/candidate/offline-tests/native_primitive_regression.py": {
+      "before": null,
+      "after": "2693b85d1b8464250974297d4bdab55320ae5cf6b13813fd3c50ab5e85b5f53e"
+    },
+    "release6r/candidate/offline-tests/native_stream_regression.py": {
+      "before": null,
+      "after": "c7a172fc2eb6888bb96fa336b22ba2bb09ba156917316937eb8415974a312867"
+    },
+    "release6r/candidate/offline-tests/native_texture_cache_regression.py": {
+      "before": null,
+      "after": "4538323108f158f21d9a2217b91ae25b9c4460e68e9671e016b4f7cb13f6a4af"
+    },
+    "release6r/candidate/offline-tests/native_texture_retire_bridge_regression.py": {
+      "before": null,
+      "after": "e3a8fa6c9ef8826c93709a07962dad65da6f3673defe737bf20b0a6d17590148"
+    },
+    "release6r/candidate/offline-tests/native_texture_retirement_test.cpp": {
+      "before": null,
+      "after": "d5d817d61fcffef5d6af539ca6a40a3ea75ed68aa7ff443459eda26404110774"
+    },
+    "release6r/candidate/offline-tests/new_game_shader_cache_test.cpp": {
+      "before": null,
+      "after": "df8184c9004e36177c2d1911241a940fb24cd6dbdd323bd1cbdd5aedbcc18b47"
+    },
+    "release6r/candidate/offline-tests/optimization_6j_test.cpp": {
+      "before": null,
+      "after": "d0a1b88e5c7113b12af6e41b9baf7c4a6785cd5f2ef66e3c8d6a74d42eeeaab7"
+    },
+    "release6r/candidate/offline-tests/pe_factor_test.cpp": {
+      "before": null,
+      "after": "915ff273d9f8f27cda27c35a2915eb6a1f76ff2d61e572c87aa0415441390a76"
+    },
+    "release6r/candidate/offline-tests/pipeline_disk_cache_test.cpp": {
+      "before": null,
+      "after": "2888b0f3aff4326730eb3fa17bf9dc630df688808073eb1ba0191bad2de9fa4a"
+    },
+    "release6r/candidate/offline-tests/pipeline_recipe_test.cpp": {
+      "before": null,
+      "after": "6f4a2ddf8267ceab1822262cd7312597117e860dfd4c4c54720d660fd641b870"
+    },
+    "release6r/candidate/offline-tests/prepare_gpu_mock_test.py": {
+      "before": null,
+      "after": "9547c7d3384d2b0082de53f4414b7f6a4863af0353b43e022934e2ba087c7527"
+    },
+    "release6r/candidate/offline-tests/prepare_worker_test.cpp": {
+      "before": null,
+      "after": "d98005d44bc7781f754a54e515b6eb31d8ee4ef9dcb070d5517cfe53ce8c2895"
+    },
+    "release6r/candidate/offline-tests/readback_6h_test.cpp": {
+      "before": null,
+      "after": "4ba13d85d5f192a4cbfb98d4a432c3ee10501a4b239dc338cfbb0f0ffa3fb547"
+    },
+    "release6r/candidate/offline-tests/readback_call_regression.py": {
+      "before": null,
+      "after": "0ad1e80e5f14c73cc37b3c8b2ba690f0ae30b4e185a175abdcc74608c052fdc2"
+    },
+    "release6r/candidate/offline-tests/recipe_checkpoint_6o.py": {
+      "before": null,
+      "after": "e3ece2089673633314302d30cd360954747b21747323d8856bbb23bf3e73be7e"
+    },
+    "release6r/candidate/offline-tests/retrace_cache_6f_test.cpp": {
+      "before": null,
+      "after": "29dcb9fd2457836c177ba1502d9195cc6a6179dbc7500da95e30629e65f03fb8"
+    },
+    "release6r/candidate/offline-tests/runtime_shader_cache_test.cpp": {
+      "before": null,
+      "after": "e6b6e6d53d1bb9f5677b2d26b6887fa93ae6affd6d0b4ff0fd04c8f8f8ed5c91"
+    },
+    "release6r/candidate/offline-tests/scene_blur_regression.py": {
+      "before": null,
+      "after": "e0d36383a0f9be17a2d8a41af617db45280e68e6d23bf6ae4cbc35614df63e49"
+    },
+    "release6r/candidate/offline-tests/scene_guard_test.cpp": {
+      "before": null,
+      "after": "2ff5e3613ba9efca40499f25a7c1934e21d4987617dc9c395152fdddd58034ff"
+    },
+    "release6r/candidate/offline-tests/selfshadow_gpu_regression.py": {
+      "before": null,
+      "after": "c3543648ec773baed32823d8624959740af385b4cd5c815f9b7ac354ef91f7ec"
+    },
+    "release6r/candidate/offline-tests/selfshadow_native_capture_regression.py": {
+      "before": null,
+      "after": "a4a9062b9a62be3888f3918b088288dcb6bb2b451e34cfb56ba02060b7590edc"
+    },
+    "release6r/candidate/offline-tests/selfshadow_plan_test.cpp": {
+      "before": null,
+      "after": "1378c1911efaef509f9f7feb4d6812fc53bbcc7aacd689a7822c5ecb1f4c8d6d"
+    },
+    "release6r/candidate/offline-tests/selfshadow_shader_parity.py": {
+      "before": null,
+      "after": "51dc857992433335198f55db582c8752c7eb32bbed16def9c548da3e33590735"
+    },
+    "release6r/candidate/offline-tests/shader_disk_cache_test.cpp": {
+      "before": null,
+      "after": "7c93dc58d9b6624c20b886279ac1c45994bd9cc7300cee96276ba702fc76e8f1"
+    },
+    "release6r/candidate/offline-tests/shader_priority_6q_test.cpp": {
+      "before": null,
+      "after": "e8eb69f580cd2fe41f4947a4d8808fe313e736f710f85bdbce32aa5504c416c6"
+    },
+    "release6r/candidate/offline-tests/shared_efb_geometry_test.cpp": {
+      "before": null,
+      "after": "775d3983a6f26531992aaddeec9102611c73440719e7273d48a2a0df8f7dd611"
+    },
+    "release6r/candidate/offline-tests/shared_render_state_parity.cpp": {
+      "before": null,
+      "after": "3a81ed56c35f751dd8bb380cd9e4b9fe767ab45d0867f4223abbe6d804ce2dc7"
+    },
+    "release6r/candidate/offline-tests/smaa_source_parity.py": {
+      "before": null,
+      "after": "3fceaf0679977e31701cbf4a5f270eee0b103ebda871de28791a761e9fa095a6"
+    },
+    "release6r/candidate/offline-tests/ssao_contact_reference_test.py": {
+      "before": null,
+      "after": "4c9f7e160fa07709a840f31239f5ebf8d18033db0fbfa195de598eaa42512d88"
+    },
+    "release6r/candidate/offline-tests/ssao_gpu_regression.py": {
+      "before": null,
+      "after": "a4222a193e74e09082d7f45b9fd14fd14e358996795393d3c2090cbf3baf03b5"
+    },
+    "release6r/candidate/offline-tests/ssao_runtime_mode_test.cpp": {
+      "before": null,
+      "after": "c79d44d81b21cf4d30ff6bcecdf848faea237d9818b8abb665657eb4f352904b"
+    },
+    "release6r/candidate/offline-tests/ssao_viewport_projection_test.cpp": {
+      "before": null,
+      "after": "98a3aaf72dc361f002bad5c5800a334a3fdc9ca0bb390dcc0f7932963e7e6405"
+    },
+    "release6r/candidate/offline-tests/ssao_viewport_shader_test.py": {
+      "before": null,
+      "after": "7d6a31a93ed192295905c0838f7bf75384deec8e819ba901b59ca792b733a176"
+    },
+    "release6r/candidate/offline-tests/startup_and_draw_run_test.cpp": {
+      "before": null,
+      "after": "d9529cad62a0f25457e188c777267e68d086efe6a1ead5a1e973348ccb01ee59"
+    },
+    "release6r/candidate/offline-tests/startup_device_6r_mock.py": {
+      "before": null,
+      "after": "1febb104fd228840f8b973940959409051691192b3a0b07d6da61c52b39e1562"
+    },
+    "release6r/candidate/offline-tests/startup_recovery_6r_test.cpp": {
+      "before": null,
+      "after": "a2e82c6ccdb8b6fc32127cdc7a86f1cff7d25fa08be63c78ac5d3b01aa84f448"
+    },
+    "release6r/candidate/offline-tests/tev_pixel_test.cpp": {
+      "before": null,
+      "after": "78220d4fe46404bcfe945acd4a4ae7d106ce47cef7e18aef0403922aa6dbf156"
+    },
+    "release6r/candidate/offline-tests/texture_ranges_6l_test.cpp": {
+      "before": null,
+      "after": "1bce2e4f8c9d599ee05e4b5c36547d5c02ec5247538909c7f3fcae667d892a4f"
+    },
+    "release6r/candidate/offline-tests/trace_checkpoint_6o.py": {
+      "before": null,
+      "after": "e7f8a63a8d446cd38490273209d970573fab9a5a58f1061bc91176267653f761"
+    },
+    "release6r/candidate/offline-tests/trace_profile_6p.py": {
+      "before": null,
+      "after": "a82aea2ca2c3a6e062404ff151cc4e754e97245b8c8922e8ccab404ddf375198"
+    },
+    "release6r/candidate/offline-tests/trace_seed_6l.py": {
+      "before": null,
+      "after": "05b01886c3466ec26637505358afde96b8d450cfef1280dd873ed62536e3a3fd"
+    },
+    "release6r/candidate/offline-tests/trace_seed_6m.py": {
+      "before": null,
+      "after": "602e51274aae5f406901251cb84253d36f0ca3dd3a6ca6b0ca923cb94dea8dbf"
+    },
+    "release6r/candidate/offline-tests/upload_arena_6i_regression.py": {
+      "before": null,
+      "after": "fa0999f8dba66e7a78a3ddde1fb6235d9a48d5db5b1280b4781dc1286111675c"
+    },
+    "release6r/candidate/offline-tests/utility_plan_test.cpp": {
+      "before": null,
+      "after": "0fe1a6b72018525726af876011f56e43ea60e0b184c7db9f48e5b88f2f2c79e1"
+    },
+    "release6r/candidate/offline-tests/utility_shader_source_test.cpp": {
+      "before": null,
+      "after": "bcaaf13765b583ad4a6a9ed10c9cfb5751f673681ef604260d0feed040228bc2"
+    },
+    "release6r/candidate/offline-tests/watchdog_6o_regression.py": {
+      "before": null,
+      "after": "f3efaddb0dbf948fcb6b31680a0bdfe9b3dee730e8a444ea78907c443b2d4d92"
+    },
+    "release6r/candidate/offline-tests/xf_dirty_pages_test.cpp": {
+      "before": null,
+      "after": "f91f459f4cc364b3c6a370e15e0433f20aacf17fcc6684de89e22500d3df85b6"
+    },
+    "release6r/candidate/offline-tests/xf_intern_test.cpp": {
+      "before": null,
+      "after": "553fdd997de3d0f13042bc917cf820931fa1bbbad90828616800ac4a328feb26"
+    },
+    "release6r/candidate/shaders/efb_bloom.frag": {
+      "before": null,
+      "after": "002e917463d913c12d5e0d5e4b17281f242ad8262feb6b0f4f9ba35dbefe57a3"
+    },
+    "release6r/candidate/shaders/efb_copy.frag": {
+      "before": null,
+      "after": "e310c38f1ec784424826ac7bb9327928b2407412b99e34be49d4eb1d596f77e5"
+    },
+    "release6r/candidate/shaders/efb_copy.vert": {
+      "before": null,
+      "after": "649c68ff3f71a1e982d46fbd4607ef419af2cd9fc5f950cfba26ceb6910ecaeb"
+    },
+    "release6r/candidate/shaders/efb_mask_clear.frag": {
+      "before": null,
+      "after": "1601cc672c57a1b4f347a8bb4a35bfdebca25181dd05c8ee58a87b4de8200fef"
+    },
+    "release6r/candidate/shaders/efb_msaa_depth.frag": {
+      "before": null,
+      "after": "e582a0bd3a1c3334ee1a6bc99ba00c0cc67cae550ab1ed7bbf0ed361df6a2851"
+    },
+    "release6r/candidate/shaders/gx_line.geom": {
+      "before": null,
+      "after": "f3ec5cc3a66f8db15c478c288dfe863904a9c6aee401262617b74671cbec3cd4"
+    },
+    "release6r/candidate/shaders/gx_point.geom": {
+      "before": null,
+      "after": "88af4c9ef25d97079eb81f12e97094fa54fe355a337fdd11a4d4e1f710d0d140"
+    },
+    "release6r/candidate/shaders/scene_dof.frag": {
+      "before": null,
+      "after": "073d5a390ab474be82030370cb36c9bae58c44283ecfb47807faf9dcdbcaa1c6"
+    },
+    "release6r/candidate/shaders/scene_dof.vert": {
+      "before": null,
+      "after": "27b336598c6f145229782add6580edd50da679f4945ebe3f326607543a7c01f7"
+    },
+    "release6r/candidate/shaders/scene_ssao_ao.frag": {
+      "before": null,
+      "after": "e6949fb8f7e132a0ecf8427b8984cd1cc76adecb08f3e1e3b64a502ba936728e"
+    },
+    "release6r/candidate/shaders/scene_ssao_blend.frag": {
+      "before": null,
+      "after": "0b3623b9a0a1b573d072c654218da835c2488f8fb7f340e3b30f48d9be97909c"
+    },
+    "release6r/candidate/shaders/scene_ssao_filter.frag": {
+      "before": null,
+      "after": "eac09cefb30947a549f199180b2a0862b589f645097ed1d43f74bf6057eed979"
+    },
+    "release6r/candidate/shaders/shadow_depth.frag": {
+      "before": null,
+      "after": "dde7560feba6093d644b80278d5b38c6516109b6483b873c0a934fc1c5f07c71"
+    },
+    "release6r/candidate/shaders/shadow_light.vert": {
+      "before": null,
+      "after": "c2bb878abe6a414ac3bbc41cf1c77ddf5d8f1b48955e0132cfc86c6ee7e2a9aa"
+    },
+    "release6r/candidate/shaders/shadow_overlay.frag": {
+      "before": null,
+      "after": "0c3c2b0ac61f1fe516e400cb9c67c82ef5a6274cf899a479863b34d52d77fc5f"
+    },
+    "release6r/candidate/shaders/shadow_receiver.vert": {
+      "before": null,
+      "after": "e5b4e65b5585796a11178091b78b8283a5a230ff180ac9a7d1ef3703e59e9da8"
+    },
+    "release6r/candidate/shaders/tev_000.frag": {
+      "before": null,
+      "after": "140a6fe5521fa27f1cb729734831a2175cadaccab13dc6022c826d7409f59dc7"
+    },
+    "release6r/candidate/shaders/tev_001.frag": {
+      "before": null,
+      "after": "b289c4b2d29dcff94822256a4ecd1cbc064de82ddd55df92075c5f6ca917ad3d"
+    },
+    "release6r/candidate/shaders/tev_002.frag": {
+      "before": null,
+      "after": "84aee2b4848e56b054adf837fe804fa6162ec1d3fa222f7c1425f97c35c334e0"
+    },
+    "release6r/candidate/shaders/tev_003.frag": {
+      "before": null,
+      "after": "a5a9ef1249e96487474c160a7cf180edde080f6dc5d622e8d09bca186509164c"
+    },
+    "release6r/candidate/shaders/tev_004.frag": {
+      "before": null,
+      "after": "ec9d94301aeea1420dc32320b7bb25e40f0e63ddd3ccb7cd770cb316225f5c1c"
+    },
+    "release6r/candidate/shaders/tev_005.frag": {
+      "before": null,
+      "after": "81ea999dbdfd99c71b58b78b3a17d267f56c06f3a68a41da661f3ffa9821fe0d"
+    },
+    "release6r/candidate/shaders/tev_006.frag": {
+      "before": null,
+      "after": "e504fc64447a67611c22d95e88a52d4cfc06be560ea60b6ddf59c0ddfa0d0727"
+    },
+    "release6r/candidate/shaders/tev_007.frag": {
+      "before": null,
+      "after": "8f7c1e297375b259cf2944c3b8b85d62405ad1a4e8eadc893caa42f904d818dd"
+    },
+    "release6r/candidate/shaders/tev_008.frag": {
+      "before": null,
+      "after": "339939a0a46d2bb558227edab32726cc6aa575af6fb0a7ff28845e9c50ec81b2"
+    },
+    "release6r/candidate/shaders/tev_009.frag": {
+      "before": null,
+      "after": "ff6325c792fb552045e389c5ec3b96830f45d44f3f78924156cd94b8589e53f2"
+    },
+    "release6r/candidate/shaders/tev_010.frag": {
+      "before": null,
+      "after": "024a6c93466f7e289fbe45c9b7e39577ac8dc1e902a73fa080f77a3b73e3fb00"
+    },
+    "release6r/candidate/shaders/tev_011.frag": {
+      "before": null,
+      "after": "5d46c767ed42c90e1869188469fff56415d5926c56d20851ef7fc17b6b68f2c0"
+    },
+    "release6r/candidate/shaders/tev_012.frag": {
+      "before": null,
+      "after": "b265db7087f263b8fe93b0db7b49d602a6e6265f76308e48a18ffcd7abd76297"
+    },
+    "release6r/candidate/shaders/tev_013.frag": {
+      "before": null,
+      "after": "7b73e663e5cfcc8655513e719405abf8ea8ebb15c26ab01e616f4b88d96615ce"
+    },
+    "release6r/candidate/shaders/tev_014.frag": {
+      "before": null,
+      "after": "c1ca67878478c5ecde6fe9ebb179ea2cad9ec1b04925816e59261e567ae13318"
+    },
+    "release6r/candidate/shaders/tev_015.frag": {
+      "before": null,
+      "after": "8963f7b267bfa6d8bf8f7dc436a0862c47d3db8bb946a28263bd78e8957feda6"
+    },
+    "release6r/candidate/shaders/tev_016.frag": {
+      "before": null,
+      "after": "2cf47d8c749880e6df15fc7ad76a2e32476867f5458ae27baed95862dbd3a635"
+    },
+    "release6r/candidate/shaders/tev_017.frag": {
+      "before": null,
+      "after": "e0ce624bb0c0c15a41cfb0d5b734d22bf4877f1b3d4aff2507b0d57d3f662c06"
+    },
+    "release6r/candidate/shaders/tev_018.frag": {
+      "before": null,
+      "after": "bc99289aad779571bf3934f51aa1e81c60f09c34bc874d332cebe3c309678501"
+    },
+    "release6r/candidate/shaders/tev_019.frag": {
+      "before": null,
+      "after": "1bcedddfe3e2fae911949ab532d828c8c5d5af031c99d5494a2c6bf161cc8157"
+    },
+    "release6r/candidate/shaders/tev_020.frag": {
+      "before": null,
+      "after": "9d89005d9951d190e3ad9dd63041fffabb24f3c3e388291a700d435b5ed306c3"
+    },
+    "release6r/candidate/shaders/tev_021.frag": {
+      "before": null,
+      "after": "5283362cb5f2a2e28c8b45fe291c8a53f2e57e3f5793d92eafa8da56a8f80d7f"
+    },
+    "release6r/candidate/shaders/tev_022.frag": {
+      "before": null,
+      "after": "5283362cb5f2a2e28c8b45fe291c8a53f2e57e3f5793d92eafa8da56a8f80d7f"
+    },
+    "release6r/candidate/shaders/tev_023.frag": {
+      "before": null,
+      "after": "8e6e29c8a600e2d6a82199893f8d6aeec95dd4a3d31a8e5025777dee00035524"
+    },
+    "release6r/candidate/shaders/tev_024.frag": {
+      "before": null,
+      "after": "e86e04e37dc3819dacf677b790f9a5e22ef99b70097a6afdd003da01cfb7ad0c"
+    },
+    "release6r/candidate/shaders/tev_025.frag": {
+      "before": null,
+      "after": "e0ce624bb0c0c15a41cfb0d5b734d22bf4877f1b3d4aff2507b0d57d3f662c06"
+    },
+    "release6r/candidate/shaders/tev_026.frag": {
+      "before": null,
+      "after": "8e6e29c8a600e2d6a82199893f8d6aeec95dd4a3d31a8e5025777dee00035524"
+    },
+    "release6r/candidate/shaders/tev_027.frag": {
+      "before": null,
+      "after": "4b9e0e0d3ad894b8470251a1ae2701c20d6c03f222a619297157c2160d75b73f"
+    },
+    "release6r/candidate/shaders/tev_028.frag": {
+      "before": null,
+      "after": "b94ed9794809444c353de6195ff7911a0e54fcc7ed10a1c4cd80db7523ca0fcd"
+    },
+    "release6r/candidate/shaders/tev_029.frag": {
+      "before": null,
+      "after": "5015104874e8165681a59170c29aad403b732930c39d252b952741fa940b4e1b"
+    },
+    "release6r/candidate/shaders/tev_030.frag": {
+      "before": null,
+      "after": "4bbfaaa698a0200bc720785da1cace288d4f583701bead3110ea7139d9b50873"
+    },
+    "release6r/candidate/shaders/tev_031.frag": {
+      "before": null,
+      "after": "232d001a5b23d34722a19a731df1cc1bfef9179c852c6869ee0ad51cb97d5739"
+    },
+    "release6r/candidate/shaders/tev_032.frag": {
+      "before": null,
+      "after": "7d57e7e8ee7b8fb9cdf82ad57b04664b68bac94a2b236be5dfa3df07994ad8c1"
+    },
+    "release6r/candidate/shaders/tev_033.frag": {
+      "before": null,
+      "after": "0f6b8a67f200fe5d2b7c48f0922405e1b7372f93cf2fdae7a409d0f46cacd68d"
+    },
+    "release6r/candidate/shaders/tev_034.frag": {
+      "before": null,
+      "after": "769d438f9b39d2822c635e3de105b4a027f83ab0273af068da58f6adcb7ef7d5"
+    },
+    "release6r/candidate/shaders/tev_035.frag": {
+      "before": null,
+      "after": "2a41f79c77dab7364b5b91bc43e63c02a6895754adef4d650374e816d24fe55e"
+    },
+    "release6r/candidate/shaders/tev_036.frag": {
+      "before": null,
+      "after": "28e173b4d8ad95ead168e513b143956163fa38a02ef3bb4e193e48668de61b14"
+    },
+    "release6r/candidate/shaders/tev_037.frag": {
+      "before": null,
+      "after": "8a64969d7b758c0b5dc5298c9fed6c3874cc365d56a2b3badb73067eef519303"
+    },
+    "release6r/candidate/shaders/tev_038.frag": {
+      "before": null,
+      "after": "b56ec83bd6d83eea1725e30b586108351237170dc83c561879abd9f16bc48036"
+    },
+    "release6r/candidate/shaders/tev_039.frag": {
+      "before": null,
+      "after": "62136fe1fd58fb53ba4fc2233174cf832df6762375611bf6ae3aa2a832735833"
+    },
+    "release6r/candidate/shaders/tev_040.frag": {
+      "before": null,
+      "after": "27f84094e9112391b5450c368967bf03d206def615b27bfcd02f3ec2ffa10d47"
+    },
+    "release6r/candidate/shaders/tev_041.frag": {
+      "before": null,
+      "after": "4822721260a926f700e8ca84eb209adb4d104c6dc53914d35bb2ac8e955a167e"
+    },
+    "release6r/candidate/shaders/tev_042.frag": {
+      "before": null,
+      "after": "bea6fbc6e63267b7ea4961deabfe1dd15b1922f9e6de8df141ebf97b60776d00"
+    },
+    "release6r/candidate/shaders/tev_043.frag": {
+      "before": null,
+      "after": "9489fc1e2c938562248077d3d2b19fe0fd1b039e64ca7ee806be9b6d186e06fc"
+    },
+    "release6r/candidate/shaders/tev_044.frag": {
+      "before": null,
+      "after": "66965e0f0d039631ee3b38cd2bbdafc4000a359a8807b3d235e114b1e6d10b84"
+    },
+    "release6r/candidate/shaders/tev_045.frag": {
+      "before": null,
+      "after": "0afc0a566563cee062dea5e054e5649a556828861594188682c2e98671b5232b"
+    },
+    "release6r/candidate/shaders/tev_046.frag": {
+      "before": null,
+      "after": "e79945f6364342c32a4ce91623150df413ce999256c61b982478d708b9638281"
+    },
+    "release6r/candidate/shaders/tev_047.frag": {
+      "before": null,
+      "after": "15e4a57a22b2688c056a4152a277f9b0874f35d840cd02c9ab78132ee3b80981"
+    },
+    "release6r/candidate/shaders/tev_048.frag": {
+      "before": null,
+      "after": "7fd3db45827e6bb59db7717533e121fedae51d6a555ea39a90245e8ecbce8f9f"
+    },
+    "release6r/candidate/shaders/tev_049.frag": {
+      "before": null,
+      "after": "843e5c9cd11648af3e0c638f86af7fc6345476aba34897c3f6a9ac2d6df604fe"
+    },
+    "release6r/candidate/shaders/tev_050.frag": {
+      "before": null,
+      "after": "ec007fe60e4dec38d739d911ac965df517af1fa8b4fdce589dd84b2efaa21efb"
+    },
+    "release6r/candidate/shaders/tev_051.frag": {
+      "before": null,
+      "after": "8600cd5371f1e5cd0dfad0655e948f857491d6651fb0334cb5c3a4da04d8a6ec"
+    },
+    "release6r/candidate/shaders/tev_052.frag": {
+      "before": null,
+      "after": "f33e57ea58838873d492f6f9309c943e5ff304fe525840137c43896aac0ca4ad"
+    },
+    "release6r/candidate/shaders/tev_053.frag": {
+      "before": null,
+      "after": "d03043bfca00d0ad6828c92f8a3ea0c350321eed0a716540021192f2de1d0d5b"
+    },
+    "release6r/candidate/shaders/tev_054.frag": {
+      "before": null,
+      "after": "b361cf1d8f34a7cc1bc9db4359532fbd610154aa734dab0077d0cdac3d9802f5"
+    },
+    "release6r/candidate/shaders/tev_055.frag": {
+      "before": null,
+      "after": "e2cb6d1c7908433171818b25fa1bb24ad80a9ceeb1ac7287f683f6621a41d933"
+    },
+    "release6r/candidate/shaders/tev_056.frag": {
+      "before": null,
+      "after": "5f8eb8fb0465b48b032b6a0ca4d88997f0008523ad526615d93d7722e8da2673"
+    },
+    "release6r/candidate/shaders/tev_057.frag": {
+      "before": null,
+      "after": "adbe55c10049368676a623e7d2500ef0cbdabe9a9b8ba9d4b2488126ad2e4793"
+    },
+    "release6r/candidate/shaders/tev_058.frag": {
+      "before": null,
+      "after": "0232acc60109b01e8f63551cfce5b9a9dc183abf39adbe5819e51d9dad35e1ac"
+    },
+    "release6r/candidate/shaders/tev_059.frag": {
+      "before": null,
+      "after": "efe515ad9594fa8e6f6903a0c491dee95169e5d1c40ebba0f5b4de7620943eb4"
+    },
+    "release6r/candidate/shaders/tev_060.frag": {
+      "before": null,
+      "after": "ff6325c792fb552045e389c5ec3b96830f45d44f3f78924156cd94b8589e53f2"
+    },
+    "release6r/candidate/shaders/tev_061.frag": {
+      "before": null,
+      "after": "adc3495d3edf89a2729009e39c084c6a75e878f7b83b6f9348fd3357e6688c91"
+    },
+    "release6r/candidate/shaders/tev_062.frag": {
+      "before": null,
+      "after": "d8fbe3d1568e50053a256248c6efec2e5198db5fd5d23961dc9a7b424ddbbc56"
+    },
+    "release6r/candidate/shaders/tev_063.frag": {
+      "before": null,
+      "after": "7862d00c580c7c6443b2cd94354b2f83482f5b432703923804c18f207ddb9cea"
+    },
+    "release6r/candidate/shaders/tev_064.frag": {
+      "before": null,
+      "after": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+    },
+    "release6r/candidate/shaders/tev_065.frag": {
+      "before": null,
+      "after": "2336b9a9e9b53e108f882977e959f6276a5d24b0a85580bb8249d4cc781b5264"
+    },
+    "release6r/candidate/shaders/tev_066.frag": {
+      "before": null,
+      "after": "88159b6f4b3d00f0596f0117102e410f9b4471c34573a9273db2b3614e759310"
+    },
+    "release6r/candidate/shaders/tev_067.frag": {
+      "before": null,
+      "after": "88159b6f4b3d00f0596f0117102e410f9b4471c34573a9273db2b3614e759310"
+    },
+    "release6r/candidate/shaders/tev_068.frag": {
+      "before": null,
+      "after": "cdde6afdfb4fc18b1363ac36f8a178f0fbd550cfa5a34c8dad732906e9c9f8b7"
+    },
+    "release6r/candidate/shaders/tev_069.frag": {
+      "before": null,
+      "after": "e0bf605631aa85d34932588afb361fe6b947ae2e6df7b8c540e3f312dcc2b1fe"
+    },
+    "release6r/candidate/shaders/tev_070.frag": {
+      "before": null,
+      "after": "9d4eacfaca79e47770b0a8daf10e174a842500cb59d4c9b064d278ccd7a4afe9"
+    },
+    "release6r/candidate/shaders/tev_071.frag": {
+      "before": null,
+      "after": "ef11b2532cfd3228abc93fdb28f46b9c9759e31a9dcc0e04a594787261448127"
+    },
+    "release6r/candidate/shaders/tev_072.frag": {
+      "before": null,
+      "after": "75b814c08f52704b6ad164bae75bd599cb0b549577ec9023a50697a46702e8a8"
+    },
+    "release6r/candidate/shaders/tev_073.frag": {
+      "before": null,
+      "after": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+    },
+    "release6r/candidate/shaders/tev_074.frag": {
+      "before": null,
+      "after": "a898f29546f9779c3c61e48c31b9c878bba4534b2d4d5e7b61e11c453b4debc1"
+    },
+    "release6r/candidate/shaders/tev_075.frag": {
+      "before": null,
+      "after": "7862d00c580c7c6443b2cd94354b2f83482f5b432703923804c18f207ddb9cea"
+    },
+    "release6r/candidate/shaders/tev_076.frag": {
+      "before": null,
+      "after": "ef11b2532cfd3228abc93fdb28f46b9c9759e31a9dcc0e04a594787261448127"
+    },
+    "release6r/candidate/shaders/tev_077.frag": {
+      "before": null,
+      "after": "efe00f49015648d425e6af069f0e78a15773ce0575f92229a6ef6897ac1fbb6e"
+    },
+    "release6r/candidate/shaders/tev_078.frag": {
+      "before": null,
+      "after": "35c059a3fbf46ed7b2862ce333d94e603b58a2d0f0f02a344500e331f768c4d7"
+    },
+    "release6r/candidate/shaders/tev_079.frag": {
+      "before": null,
+      "after": "958188a0566f140cda8352407dcaf9f5caebade891315ec51fab6ab75888415a"
+    },
+    "release6r/candidate/shaders/tev_080.frag": {
+      "before": null,
+      "after": "d822a0e23329b8f0b8b826bc78f9b257366f10b4456722939d894cb8bf595886"
+    },
+    "release6r/candidate/shaders/tev_081.frag": {
+      "before": null,
+      "after": "c455789b3292ff190bb6270834a7ed100015498109dde757255c3ba46f2091cb"
+    },
+    "release6r/candidate/shaders/tev_082.frag": {
+      "before": null,
+      "after": "a85df195409ad56d277219899145c9aaa4a39ae3d3714166b7f149b4ab5eab60"
+    },
+    "release6r/candidate/shaders/tev_083.frag": {
+      "before": null,
+      "after": "0ee82dcb28c03c9f5391a6e7d1a4b2a00ba09dbc6d7177594c5940cba05d9595"
+    },
+    "release6r/candidate/shaders/tev_084.frag": {
+      "before": null,
+      "after": "c455789b3292ff190bb6270834a7ed100015498109dde757255c3ba46f2091cb"
+    },
+    "release6r/candidate/shaders/tev_085.frag": {
+      "before": null,
+      "after": "0552165fc4f0511e0b6e999fccd630822a67014913deb18e9f9b9008ff0a0300"
+    },
+    "release6r/candidate/shaders/tev_086.frag": {
+      "before": null,
+      "after": "a85df195409ad56d277219899145c9aaa4a39ae3d3714166b7f149b4ab5eab60"
+    },
+    "release6r/candidate/shaders/tev_087.frag": {
+      "before": null,
+      "after": "305097cb0f0ab6b804566eae032433cf16ea461eaec9889934f91cf8ccdc66a7"
+    },
+    "release6r/candidate/shaders/uber_gx.frag": {
+      "before": null,
+      "after": "aeecd29fbd9f202586e640135351f5332911ab201e85f30bd188e80dd59e8f03"
+    },
+    "release6r/candidate/shaders/uber_gx.vert": {
+      "before": null,
+      "after": "0302b042acd3b217e4a911271c1b7bb99d6a5f72f186bbdea645a303ead62800"
+    },
+    "release6r/candidate/shaders/uber_gx_dual.frag": {
+      "before": null,
+      "after": "9786eaa93ac68a386751d3a16a0e36220ea3b6817b366f39b7830751151ad49b"
+    },
+    "release6r/candidate/shaders/utility.vert": {
+      "before": null,
+      "after": "1a9ecbc4deadd4033d534f5eecb5c19209961fa9a9cb83beaa90c3ab035b1d9d"
+    },
+    "release6r/candidate/shaders/utility_cas.frag": {
+      "before": null,
+      "after": "fd2114ce30ff8fbc3e5a666aa0fcb14c68aa014f5bb30391c456f938f361d2ee"
+    },
+    "release6r/candidate/shaders/utility_easu.frag": {
+      "before": null,
+      "after": "6cccdddd8f3fc776287ef03f27e3f9c497390c4e5d189a4b5ba5048e72931201"
+    },
+    "release6r/candidate/shaders/utility_fxaa.frag": {
+      "before": null,
+      "after": "ad0905d0aefb73fb1d6236952357f45132baf581711253d64a2c2281f4f0f43e"
+    },
+    "release6r/candidate/shaders/utility_rcas.frag": {
+      "before": null,
+      "after": "2f212fa6c211e83342beef92860afaf542071d7275ac9eed62873a08e1612b45"
+    },
+    "release6r/candidate/shaders/utility_smaa_blend.frag": {
+      "before": null,
+      "after": "621115873254e8a78a64caec9c555397417371d58cb318edefe46e4cc0bd80f6"
+    },
+    "release6r/candidate/shaders/utility_smaa_edge.frag": {
+      "before": null,
+      "after": "c949ee736b48d95ad5f5c5d7d81b89d1c071156161c21a2472d7da9c5286db7a"
+    },
+    "release6r/candidate/shaders/utility_smaa_weight.frag": {
+      "before": null,
+      "after": "4fc45941d9339b8d1e3989bf87349f8f393817e0810ed67a66960c12dad1c044"
+    },
+    "release6r/candidate/source/.recomp.json": {
+      "before": null,
+      "after": "0f5bc566db67fbfadb97f0b52f96654e478a0a4a50ab6af28132bd5112e56101"
+    },
+    "release6r/candidate/source/LICENSE": {
+      "before": null,
+      "after": "4a6cce5130202480dc3833a1cc62b42d0c0c42f806427cdb216f774254cc1853"
+    },
+    "release6r/candidate/source/README.md": {
+      "before": null,
+      "after": "b236b3c487a2b20936def4b866c84667a2a9827844f06d3c0ec56ffc83820b17"
+    },
+    "release6r/candidate/source/tools/__init__.py": {
+      "before": null,
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "release6r/candidate/source/tools/apply_thp_guard.py": {
+      "before": null,
+      "after": "e1987d178a88d55d69629ce9806826459c256260f53fac220da0eff02ab66e28"
+    },
+    "release6r/candidate/source/tools/dolphin.py": {
+      "before": null,
+      "after": "c60d947c9e25620712b3a98061d5d984fb5ae3229504f5ea8c9af18494375016"
+    },
+    "release6r/candidate/source/tools/look.py": {
+      "before": null,
+      "after": "d983e91dd81363b005860c3ce6ab81dc2ee62ec6883d3372497b004747041945"
+    },
+    "release6r/candidate/source/tools/master-generated-hashes.json": {
+      "before": null,
+      "after": "14c901d7f84241e6e813b5e90f578ce3b5de43c9ac4cc754943b7d85f60cc568"
+    },
+    "release6r/candidate/source/tools/names-manual.tsv": {
+      "before": null,
+      "after": "509f0b77637003a60e37546fca59a2a8fd9eb765c1fd2fb2eddc392f233538d2"
+    },
+    "release6r/candidate/source/tools/names.py": {
+      "before": null,
+      "after": "3933a1bcf0beed1f52a0e56ffed4c083ae62b6f3deb6b4a79fc3b2ccb12ef926"
+    },
+    "release6r/candidate/source/tools/neighbors.py": {
+      "before": null,
+      "after": "603f1eb593f7d53ff973cf0933ffda4d96738b0bb6b6c77aad093ddfa0395afa"
+    },
+    "release6r/candidate/source/tools/shaderlist.txt": {
+      "before": null,
+      "after": "c4bbad34ca467338425843b8fef178c30f037592c65433b5af10fc1f6ec233c5"
+    },
+    "release6r/candidate/source/tools/sigmatch.py": {
+      "before": null,
+      "after": "7aa140b247bc13168ff811a1f8d48ec87aceca5b0431a9b10cd77f152eef6ab5"
+    },
+    "release6r/candidate/source/tools/tls-hooks.txt": {
+      "before": null,
+      "after": "cc8f4baaeba60c71b11dc58bfae3396e5aaff482638fe2799e9ddd5e286e462c"
+    },
+    "release6r/candidate/source/tools/tls.cmake": {
+      "before": null,
+      "after": "fbf0ab556ca808ca7e370d81db9acb1560ca257607910f028eba1394817adaca"
+    },
+    "release6r/candidate/source/tools/tls.cpp": {
+      "before": null,
+      "after": "4b6db7860c73fc7edbe84b75b3d5f76e08355a63349e284383639e1f6ba7aaec"
+    },
+    "release6r/candidate/source/tools/verify_master_generated.py": {
+      "before": null,
+      "after": "657b29dc7eed7b8f05ef72931efa1e059a6992278e3c5639170ef18b40bd41a2"
+    },
+    "release6r/candidate/source/tools/verify_thp_binary.py": {
+      "before": null,
+      "after": "534c5e08a77f8b3332209b12e061dd5ec05fa35711278fcfccc4dc400e2f0b3d"
+    },
+    "release6r/candidate/source/wiikit/LICENSE": {
+      "before": null,
+      "after": "4a6cce5130202480dc3833a1cc62b42d0c0c42f806427cdb216f774254cc1853"
+    },
+    "release6r/candidate/source/wiikit/README.md": {
+      "before": null,
+      "after": "7f0d24a0f68a2b8dd8f41c4c17a10ae49a7a5393922787850709eab564e0a5e4"
+    },
+    "release6r/candidate/source/wiikit/__init__.py": {
+      "before": null,
+      "after": "0a96a4399b5457fce83491d647ada4ed7f9c7c79a83d8eb0bf7dde9b9f9c4904"
+    },
+    "release6r/candidate/source/wiikit/aes.py": {
+      "before": null,
+      "after": "536363e658de2c00bba2bc87dd8eb41a9825b2816cb90bee8795b4ef86c2c448"
+    },
+    "release6r/candidate/source/wiikit/cw.py": {
+      "before": null,
+      "after": "a90aaea982f701265c84c428af4d969b692d732ae95a28f663a9156f5d21d787"
+    },
+    "release6r/candidate/source/wiikit/dol.py": {
+      "before": null,
+      "after": "211125516f658fe3e37439c0348062812abd2a7b902910a14e487e89b5640083"
+    },
+    "release6r/candidate/source/wiikit/dsp.py": {
+      "before": null,
+      "after": "67c0dcbd1fbdc1b4597e6b5d7688d353518b93ce1f194b58099a23aaba796077"
+    },
+    "release6r/candidate/source/wiikit/gxtex.py": {
+      "before": null,
+      "after": "b7c9b027a1f508d269913c390c719c7a0d06fb50029150e6cda528d86e73b5e0"
+    },
+    "release6r/candidate/source/wiikit/ppc.py": {
+      "before": null,
+      "after": "4eabbdec124fa7d8cfc8ff77a7142614de2970f8dcda09bd48b988aa17d7a1ec"
+    },
+    "release6r/candidate/source/wiikit/profile.py": {
+      "before": null,
+      "after": "232eac02af1a65d578f14e5f458fd46ff9f80d73c76f5b24d98e5c53f86d2727"
+    },
+    "release6r/candidate/source/wiikit/recomp/__init__.py": {
+      "before": null,
+      "after": "33e253d8b30b0edb17ea82677f74712439276f91305a8a3741e5c57dd93faf2d"
+    },
+    "release6r/candidate/source/wiikit/recomp/__main__.py": {
+      "before": null,
+      "after": "536ff594ba99e92444c3d4076b9be30111b7d92296ba4bafdceab518bd7dfadd"
+    },
+    "release6r/candidate/source/wiikit/recomp/discover.py": {
+      "before": null,
+      "after": "470c1eaa87b917d34828d028a3e2bc84c93594420948f127d3042fd911f5ebb0"
+    },
+    "release6r/candidate/source/wiikit/recomp/emit.py": {
+      "before": null,
+      "after": "7fb86f132e0a27493c5e6b71fe1518de3a1a78f65ce09306c17c231687f2828f"
+    },
+    "release6r/candidate/source/wiikit/recomp/program.py": {
+      "before": null,
+      "after": "c2fb8bf987c8d8f98418618bf642c325f09fd03fba6521642c47abfd706ed1f1"
+    },
+    "release6r/candidate/source/wiikit/rso.py": {
+      "before": null,
+      "after": "83e604c1ca457869a00ff217442a7595e985666782a6307ec997431b3618b092"
+    },
+    "release6r/candidate/source/wiikit/runtime/audio.cpp": {
+      "before": null,
+      "after": "cc095af71e59a70818fd87df4aa95edc3cc6640d5638a0ed1a4f45ce1f3e5083"
+    },
+    "release6r/candidate/source/wiikit/runtime/ax.cpp": {
+      "before": null,
+      "after": "72c20dfd5d66139e6f8bda905bb36b1199f9754fc5fbc13ed9c3a68386f5dbb6"
+    },
+    "release6r/candidate/source/wiikit/runtime/boot.cpp": {
+      "before": null,
+      "after": "74cd0281f69d6b60bb5e2e491285854dd2baa08517abe3adb80f776117930938"
+    },
+    "release6r/candidate/source/wiikit/runtime/boot.h": {
+      "before": null,
+      "after": "ee69c8e58308c2fad787c2575aa90fbb53d2fd0e1917324a45cdd6c40cc242e4"
+    },
+    "release6r/candidate/source/wiikit/runtime/core.cpp": {
+      "before": null,
+      "after": "2b7336d7dfa5fd8814dd3e6093fff24db42adc7ec5fe539f4876760c10464577"
+    },
+    "release6r/candidate/source/wiikit/runtime/disc.cpp": {
+      "before": null,
+      "after": "d007042cfd25e15da3e119957c82db7eb5797d186ce4d051cdcb78809dba5742"
+    },
+    "release6r/candidate/source/wiikit/runtime/disc.h": {
+      "before": null,
+      "after": "75f86c62e811bc9832e24485af073754c3065f9a250b35aece5122d929848aa9"
+    },
+    "release6r/candidate/source/wiikit/runtime/gl.h": {
+      "before": null,
+      "after": "9f4f25df9059461d041cb29092b81d84deae68cfdf1171b067c63953bba45248"
+    },
+    "release6r/candidate/source/wiikit/runtime/gx.cpp": {
+      "before": null,
+      "after": "69b38c175531bf5187c99f4bdcca934b3756af65f825757cc47d04fedd86aa1e"
+    },
+    "release6r/candidate/source/wiikit/runtime/gx_render_commands.cpp": {
+      "before": null,
+      "after": "3c300a662e0248678e1ceadbe171310e58cbb9c685a6c72d8a669dcb53a47e2b"
+    },
+    "release6r/candidate/source/wiikit/runtime/gx_render_commands.hpp": {
+      "before": null,
+      "after": "7b3332561895696400d264b3e0b84e143279f0867dee68ab7fbeb21b91bb4e97"
+    },
+    "release6r/candidate/source/wiikit/runtime/gxshader.cpp": {
+      "before": null,
+      "after": "1aa858199ed7b0a0eb369eadd7ed9cc0f7d19e52e295db8e1e28328b2d5103a6"
+    },
+    "release6r/candidate/source/wiikit/runtime/gxtex.cpp": {
+      "before": null,
+      "after": "8e17d11ddcb61828be46ff603a258c366ae678d995e7d5ed5e15523c3385283a"
+    },
+    "release6r/candidate/source/wiikit/runtime/gxtex.h": {
+      "before": null,
+      "after": "e0255d8340ae66e1de6cc2c19adfd26f83beda6e9345523fbf659b539a9287ec"
+    },
+    "release6r/candidate/source/wiikit/runtime/hooks.txt": {
+      "before": null,
+      "after": "fab250c3df0c4c03c08e8f48f9df9a272aad378610082e71a732c9e42660fc69"
+    },
+    "release6r/candidate/source/wiikit/runtime/hw.cpp": {
+      "before": null,
+      "after": "1c85674b73c686ebe75b28f8184aabc59cb9539c39da19a799c6813696e0108d"
+    },
+    "release6r/candidate/source/wiikit/runtime/ios.cpp": {
+      "before": null,
+      "after": "fd84fbc91865e3754dace0f7e2c2f059535854483c660ef4551b81157b67e45f"
+    },
+    "release6r/candidate/source/wiikit/runtime/linkcheck.cpp": {
+      "before": null,
+      "after": "d5b4169ffb4f0488b3a6416066360b129cdc5a75e59706b2f8ef1f4b03ac1f4d"
+    },
+    "release6r/candidate/source/wiikit/runtime/mem.cpp": {
+      "before": null,
+      "after": "468c1ed78496bf61da50f4885a6cbb714afaa355176a74d43dba7e82a4467ac0"
+    },
+    "release6r/candidate/source/wiikit/runtime/mem.h": {
+      "before": null,
+      "after": "d477399f41e951855c41be6f220eff65371943562c92f5999f5d892f0f9a0387"
+    },
+    "release6r/candidate/source/wiikit/runtime/os.cpp": {
+      "before": null,
+      "after": "cafbf75f671de6893d68a0a849054eb3b03e3758f4a1863f4714cafcb28a101b"
+    },
+    "release6r/candidate/source/wiikit/runtime/ppc.h": {
+      "before": null,
+      "after": "5384ecd3419df1c65128955fe906f32650a4a7785e541085d6333ac0c4f4b3b4"
+    },
+    "release6r/candidate/source/wiikit/runtime/rso.cpp": {
+      "before": null,
+      "after": "baa1f2209b949d1adf262a3bab73d4fea0c047a40e86bcd27e6fbe444929412e"
+    },
+    "release6r/candidate/source/wiikit/runtime/rt.h": {
+      "before": null,
+      "after": "fcfd22c6b82600bee02f90f427f4a6f4d021488304058b2230e59aff3493977c"
+    },
+    "release6r/candidate/source/wiikit/runtime/runtime.cmake": {
+      "before": null,
+      "after": "4f032ed378be018c0cfaf09ec0eced09fe032569ce2e48e3798d9f4fc318d55c"
+    },
+    "release6r/candidate/source/wiikit/runtime/services_stub.cpp": {
+      "before": null,
+      "after": "1009a4d371fa3d66b1b35ad0322d19de469355f244f164eb5d98b214b93b1068"
+    },
+    "release6r/candidate/source/wiikit/runtime/sysconf.cpp": {
+      "before": null,
+      "after": "59dcdaf67ee69ee59d2cb4ff46869512512b0654b4acfac00a24ea753da43019"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_6e_trace.hpp": {
+      "before": null,
+      "after": "f3f4a1ea3782ab553d73edb11fb98a31bd40c6cba500c72c2d480bce952e66d1"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_dof_high_v1.inl": {
+      "before": null,
+      "after": "b00618ac6059638c029482ee926e515dae38cfe73a3c06f87181ad67a66a9894"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_backend.hpp": {
+      "before": null,
+      "after": "42d55c32b6b77539aa0fa6865b5445b7d5a46db1095000c65aaf239c4bda7dbe"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_backend_adapters.inl": {
+      "before": null,
+      "after": "9a60d9dec6e4064fe4bbb6d2676311d2c1988ec43292d096275adca2b10e9a7f"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_bloom.hpp": {
+      "before": null,
+      "after": "ef571f6a2504aaffa02fef146f11c51b39a29007abc24d82b1c4c41befedbb5d"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_dof.hpp": {
+      "before": null,
+      "after": "f992f37911dca451dc8d8624b3b078b92b3974041ac79364c81b7aff97914c53"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_efb_geometry.hpp": {
+      "before": null,
+      "after": "28f10b9079c9ebc7defe075d427e68a1629fbc7fdeb9e0ee45ac1b81b5871b67"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_msaa.hpp": {
+      "before": null,
+      "after": "df9a356043b971a31dcb8b18049b05e04014d450fdca4dd3ef37b7c945ff6b5b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_pixel_uniforms.hpp": {
+      "before": null,
+      "after": "41b0de1ce4d19f0522f517e5ae1dd27a5bf5df7ca64ecef28d463637bc28ed52"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_render_state.hpp": {
+      "before": null,
+      "after": "4061de9588f810a69e75935e86c10c6048546d4d4d2ce3c853a59b01eb266c6e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_scene_guard.hpp": {
+      "before": null,
+      "after": "c25b6b908ced6776a5f7e680528fad72636636df206f1701b2fbe9d9f4ccd0c1"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_plan.hpp": {
+      "before": null,
+      "after": "863ff27c81f6e75a57eb5ab5f51b011b136bba97a852e9a2f74d3526d5334376"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_shaders.hpp": {
+      "before": null,
+      "after": "d26e8b8188163631fcdec5ea07112b597c14688a4e148de2f9af49c4480a02df"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_smaa.hpp": {
+      "before": null,
+      "after": "009e5457211b0ad7a828181cde0d9b05afb58e7ce7968b34fe29d701cd4aa1e2"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_texture.hpp": {
+      "before": null,
+      "after": "7a5c68ca711a693b1bdab9aa246472bbf49121fa44f4741f18cb95571845da1a"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_plan.hpp": {
+      "before": null,
+      "after": "df571a879186b55e93198a554a4a68011cba88c19fa8a12b6149d5ad8309cce4"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_shaders.hpp": {
+      "before": null,
+      "after": "d94b9593d62a555f4dc7cdc7d42620733e129330fd7b29952338d113219c6413"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_gx_record_dispatch.hpp": {
+      "before": null,
+      "after": "8b4f84136ca01d5c88e5a60fe5693d7839e947facbba1200e2b7894ba95f478e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_msaa_v1.inl": {
+      "before": null,
+      "after": "7ddb1f83da3f6674a4bed29c152076bfe263b11d97bc7765c86f5428fda0a8a1"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_precache_font.hpp": {
+      "before": null,
+      "after": "01075674a111a8219039f505c6980954c3257211e1529eefe6397a4a435fbd83"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_selfshadow_v1.inl": {
+      "before": null,
+      "after": "d97a15d77426cb6d1f26f3d9b8204a5fad1f37a04511c71fc5b918871d9b1658"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_areatex.h": {
+      "before": null,
+      "after": "126325b3950025aff18e299446a43a0b1b92f780bab9beb1da376cf430b43ab0"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_searchtex.h": {
+      "before": null,
+      "after": "8c1dc14f08bc1466af58909f48bcee4b5d1f8452adcef6fc38453a3ef4093f74"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_smaa_vendor.hpp": {
+      "before": null,
+      "after": "1f881f180d90fef4c98a6d53e97b72543b9e925815af1985f4d628bf0014e2ef"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_ssao_experiment_v0.inl": {
+      "before": null,
+      "after": "5804b8c07ecca8225aa87b659b7061f9f1c71fb267197b06757b1389a9580010"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_ssao_runtime_mode.hpp": {
+      "before": null,
+      "after": "3b79c1b55cb76bcec39ac626ad70ce5159e33eda698244a653dd68c6d14688e4"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_alpha_spirv.hpp": {
+      "before": null,
+      "after": "530d549e1361928d65c4e8f72fcb87333104b1f06b7c2dfcf34b4d20febf994b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_batch_limits.hpp": {
+      "before": null,
+      "after": "9b9ef9bdb966b43191384597f59cbfd2b11ff92a02f515f270205b2cda4b2884"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_cache_io.hpp": {
+      "before": null,
+      "after": "093cfd84dbb137aae83065188cfef741ebdba9144a9ae5b41d309c061e12d867"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_cpu_profile.hpp": {
+      "before": null,
+      "after": "50559e2ed1d3f8ecb3e675ac1860343220214eaa6d3a1a1219a53fc0ea83b55b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_depth_coverage.hpp": {
+      "before": null,
+      "after": "78046497e976590f441f14ae729261d4b1100cad27fed9dc9a2e46a2377103c6"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_depth_spirv.hpp": {
+      "before": null,
+      "after": "a2ace79487c4153fda68883ce90ea078baa83fe82d6155ac4f9c3b27d22c4e56"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_descriptor_reuse.hpp": {
+      "before": null,
+      "after": "b74d1bcaba027c05e777bff7742abd11eb998b2ff7cd54720d8ad7dd4ca42f77"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_device.cpp": {
+      "before": null,
+      "after": "d5791f4d25b4564fec9a76ed374bae541c34deb8f2993b59aa9925a59dfdf141"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_device.hpp": {
+      "before": null,
+      "after": "bffb49c27bba0eede96428c116c3b64331b7bc7b40cfdf18a886d45bc2fd9057"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_draw_prepare.hpp": {
+      "before": null,
+      "after": "c159a29aebbbbee89b955889a9f42138bd8da146a109009ee41ebe3af1fb31b4"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_draw_run.hpp": {
+      "before": null,
+      "after": "c065db134aba51ee930a9e2df874e6c8b8147df6bbc7d4cd66224d946dccbd2b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_converter.inc": {
+      "before": null,
+      "after": "014a3404aa3b519e18475f83fd7eebf6f2fe4c3cb64c1f2e919e20a19ec03909"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_mask_clear.inc": {
+      "before": null,
+      "after": "041067a190a3270c83e201f3e87e5d52d8d83eacc259a17602d816b244bc9277"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.hpp": {
+      "before": null,
+      "after": "a3076c4aa49d53e1372f410551ddbc71b2e0bf00b4ac89d967c07f76afcb2bec"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.inc": {
+      "before": null,
+      "after": "2bf19df140e9faf9f3b32184dcfd34a7467fab8b0f2ec28212ca03f528cda8df"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_prewarm_6m.hpp": {
+      "before": null,
+      "after": "6cf6c3660e0e2a31007f87ff0d42783216cb0b18d2771e58682138ed63d38750"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_efb_revision_cache.hpp": {
+      "before": null,
+      "after": "7e805c2d36e15bc4ffdbe258ba4dfbcfed02b811b3ebb6df79488872bc1a492b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_intervals.hpp": {
+      "before": null,
+      "after": "9733b75f30f00b6dfc43c8843857986648a2236e29baf3084b215756ca15b2af"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.cpp": {
+      "before": null,
+      "after": "b2d0362ade5586a0d9c9147170b21296cd5fb94ffa1db3605d29462d96a5d786"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.hpp": {
+      "before": null,
+      "after": "335e5e2ed61fa75103b0c22997d55a8c71ad5b0fed5e1329ca67c4fbbbd3c21b"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_projection.hpp": {
+      "before": null,
+      "after": "746a85727d49d83ecaa274f5029669c29f4a32f3ecec76ea30c835f28323a0bc"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.cpp": {
+      "before": null,
+      "after": "eace70c6be2ba3ba3ccf3ca718d691f475e8fb8167b666936f8bfdf18e78a07e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.hpp": {
+      "before": null,
+      "after": "4121b1275352a09bf5cb93c4ef66f090d01018819729bdf0facd0e6038a2f3f9"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_hybrid_6k.hpp": {
+      "before": null,
+      "after": "24a3e592d99385e922f080c04fb717aac5b84b91483f90ce79a316eecb96ccab"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.cpp": {
+      "before": null,
+      "after": "10052ee326761e70987bbee6df331ef8ccada20fcb00ac21a8e78c6b786d3bc2"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.hpp": {
+      "before": null,
+      "after": "fd84e81c49b95b3f095c435233abbe729a3fa9891691399961814a2bdcc9be95"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.cpp": {
+      "before": null,
+      "after": "87df34675f80b8fc6772b41cc3c9ab7dfb16f67e0a00b37cef4335229586e6cb"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.hpp": {
+      "before": null,
+      "after": "2c792fe885815136102116e666fd07d18cfafc22d40da413462524fba31ed83e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_mip_chain.hpp": {
+      "before": null,
+      "after": "39161c130c7061b3af070f01a2c03ff21fb72433192f4f4b6bf58988364ac7e4"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_missing_shaders.hpp": {
+      "before": null,
+      "after": "6e3fe4fa90bc3464201801a7f5d7d980fa24b4f122fc79c50b7964ca7ac62670"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_msaa_depth_resolve.inc": {
+      "before": null,
+      "after": "a2749fc9fe02b840c813eaee6de0394289781b19a3e66eda15cfc7561d488f65"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_gx_renderer.hpp": {
+      "before": null,
+      "after": "9217257a1088496a8c9007d8cc93230bbf165002bdb5ff8a448b825ca210d713"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.cpp": {
+      "before": null,
+      "after": "76c3b061dbdc833412a1431e1c8c6e5309844132c8c8c901b4ea3d774a0fbb60"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.hpp": {
+      "before": null,
+      "after": "1f6d7780c2ae83902062b008f389064de63b14c06a0ca4e0c9ed7d506a4a2dbc"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pe_state.hpp": {
+      "before": null,
+      "after": "8f9322a41ab475be8faf120743e15c30581838e429b5cd44eaa05f4676c6d932"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_disk_cache.hpp": {
+      "before": null,
+      "after": "a4b22f72a0a5619b0ae6da4085ab503be0fdd076b81aaabe41bee839bfbf7192"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_lookahead.hpp": {
+      "before": null,
+      "after": "31582ef1934c98eb229919f81e286e230f813a80869165c624ca0b5f7674fd38"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_recipes.hpp": {
+      "before": null,
+      "after": "f1b24b3ae3c179d4ff901c220d232e13840e601b32671ebb56bf4044352bd3d5"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_prepare_worker.hpp": {
+      "before": null,
+      "after": "9a39d3f8ed7b26306e7e0ce7b117d7711db0a8b6147beaa455a4c620fb7583ad"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.cpp": {
+      "before": null,
+      "after": "af0b97886a878a71b904a29ba481dede2bdb5edbd54fb554d09ac7420858e2e6"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.hpp": {
+      "before": null,
+      "after": "1c0f8135e1432760fe33e3ff9ef87b646b78fecf4ea5b548d4908893a4414199"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_readback_6h.hpp": {
+      "before": null,
+      "after": "a92ac0639317c97d451c3ec98acf3411673ebec9143051cbf4204b96121a4c54"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_retrace_priority.hpp": {
+      "before": null,
+      "after": "bd724a08dee04ae5b1325ee458eecf69f9dd2d6f65f5e6470fd44db770fb2778"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.cpp": {
+      "before": null,
+      "after": "659373be9bf9bab2559c1c5e06e1d31eeba5ba78cc8268482bd8f434dc02a438"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.hpp": {
+      "before": null,
+      "after": "cf80b11e1bf765fe43e1bd8f3a5a5e9721b5d216e122a4402f6030f93e418728"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_scene_blur.inc": {
+      "before": null,
+      "after": "10592ecb340054449f2b52e3bbebd9c2670ddf2160c3189d74ccde64de71cbd7"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_selfshadow.inc": {
+      "before": null,
+      "after": "7c3f867f53bcd96155d47fee31b39d6aea3c37c7fda893cd6a10d8b3c56ddf96"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_shader_disk_cache.hpp": {
+      "before": null,
+      "after": "b378e6e42e17f777187e2bef4c69859a0bd764a6a3a3271c9ee7830c0c6ff3ef"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_spirv.hpp": {
+      "before": null,
+      "after": "96b485684c05ebf24c197439630163550e21c2fcaa18fb6341f46f50451e4b1d"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_ssao.inc": {
+      "before": null,
+      "after": "55de73dcbd709f18dd29313143e00a8d6dac06347dc5a61fcae05b1950e42412"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_startup_recovery.hpp": {
+      "before": null,
+      "after": "bde7d630820c1c9c0f9a264d98dc24423d6e6d9cbab6f60ccf91153017d72a6a"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_startup_workers.hpp": {
+      "before": null,
+      "after": "0f05ff7ec6765b846c9d08a229033b951fc337131f86a56f33d00b5f7d6b0e87"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.cpp": {
+      "before": null,
+      "after": "6e4cb8ddd8f7b5fb9a1af0b802baffceda18ea27cc89c99d376f06fbf367db78"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.hpp": {
+      "before": null,
+      "after": "5d32bc316b8a94ea429802b1ded0a1d8d747ffb7d3596161a23ad6caf8aba156"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_bindings.hpp": {
+      "before": null,
+      "after": "906ce8e75fa5b77ee9976e59b39ed1a9b7b655e4895eaa2ad6334a326c9b29f0"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_capture.hpp": {
+      "before": null,
+      "after": "2ddf503cdfd4db6c3869f6915a123256439505f523684510f9b4fb60e62e3a0a"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_gpu.inc": {
+      "before": null,
+      "after": "1b962120b58be788fdc97db68fbd933828e8cde71a8b75c3d0c3ebc3005bcd88"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_program_db.hpp": {
+      "before": null,
+      "after": "ccd3d284873e36ba25cf01f61b4c58900e134e83be54f91e0a6948893ad6d3d8"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_spirv.hpp": {
+      "before": null,
+      "after": "09074e46f57e87ceddc5f5791556eec241b9a1d2606bccbdd243c6ebdd9acbad"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_tev_uniforms.hpp": {
+      "before": null,
+      "after": "afbc7ed2996f56205b6210b1f60aaf3e6c2d6cd9b7ae3c9bee44907ade5da7a7"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_texture_pool_6l.hpp": {
+      "before": null,
+      "after": "bef50fb3c19a50bf267656973026b3b05057cf636676093fe5faafd32060dadd"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_upload_arena_6i.hpp": {
+      "before": null,
+      "after": "37cf1b2cb2ea52216bcc38c5cbbf9d9d20b1b9110f96d8287d4f4b2291f7184f"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_upload_worker.hpp": {
+      "before": null,
+      "after": "15041acedda9268d4d1056bb64b620e777938e30e51b2f526b32088a869a049e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_utility_passes.hpp": {
+      "before": null,
+      "after": "aef7c9639c9d8d884b123422f98e44dcc31ef16d33219599eac0be1deeba183e"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_vi_field.hpp": {
+      "before": null,
+      "after": "cdee282eb90ec502f72b122babc3ef2412965156dfd6da2b5d0f198cd65c4a56"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.cpp": {
+      "before": null,
+      "after": "568acbff96c01d35a1fa69051656b10acffd4488f1b21f94ae63738037c09555"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.hpp": {
+      "before": null,
+      "after": "13357ac695bd150b0a0e0b6825ee0dafda9407b8ef416c279a9e2b4250aafbd8"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_wsi_retirement_6m.hpp": {
+      "before": null,
+      "after": "efeeae5fe87623ad99730bfa1df270b6feedfda0538d33c9506b4b3e60ddc44c"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xf_intern.hpp": {
+      "before": null,
+      "after": "f61539505618ca7d0abd7ec73f1d3b92bb6788600f2dd579d7b386ca65b044aa"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xf_pages.hpp": {
+      "before": null,
+      "after": "6b2b7992a17a243b8ec14e7b1ee083d8e509204eca9e9321ffd4d550695a0cea"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.cpp": {
+      "before": null,
+      "after": "2ac94bf682f151d837524620ba93dc13681fea1759450aa6b4e21ec2a3763267"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.hpp": {
+      "before": null,
+      "after": "d015454b57d9a5bba47372922c371817f9df3b2bb10b25974a21f1c5419156ef"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_crop.hpp": {
+      "before": null,
+      "after": "a97394ee0d1446b33936325e6f6f76e23d953b9a6fc24e835fa08d4b0ae0e3b6"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.cpp": {
+      "before": null,
+      "after": "2bfeb85f5430f7e311151db31adcda521709d15907500d4b261e84f61c2a6b8f"
+    },
+    "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.hpp": {
+      "before": null,
+      "after": "39a0b5ce889f1f132b99a8c2262fb2fd3b871710c943e56296860793bf23c811"
+    },
+    "release6r/candidate/source/wiikit/runtime/video.cpp": {
+      "before": null,
+      "after": "f53bd2655ead3facad85ee113c254b8eba61b1dcaa2213442d6dbc313951a773"
+    },
+    "release6r/candidate/source/wiikit/runtime/video.h": {
+      "before": null,
+      "after": "68a1fa185f646d0a7a6b6709e0086a32e2456cdea3dbb750319b90942bfe1c19"
+    },
+    "release6r/candidate/source/wiikit/runtime/wiiboot.cpp": {
+      "before": null,
+      "after": "89797cec1d018a42879b040ca50d822b2eab3db6ab0daf0fdce4b19a23355d3a"
+    },
+    "release6r/candidate/source/wiikit/runtime/wpad.cpp": {
+      "before": null,
+      "after": "e8c3271d3beccd1805c2da5a5850ed51813440086bdeba87f5e16b6da2850412"
+    },
+    "release6r/candidate/source/wiikit/rvz.py": {
+      "before": null,
+      "after": "536363e658de2c00bba2bc87dd8eb41a9825b2816cb90bee8795b4ef86c2c448"
+    },
+    "release6r/candidate/source/wiikit/tpl.py": {
+      "before": null,
+      "after": "b1322820d3bb74e86f4c624b2d8522c28d02fccbff20fd8e48cb6aa10708c1a7"
+    },
+    "release6r/candidate/source/wiikit/u8.py": {
+      "before": null,
+      "after": "3e6249d6c84ad1b6523cd017401bebe9f319a34f0b432033e8a856a06e1b0ab8"
+    },
+    "release6r/candidate/validate_shipped_spirv.py": {
+      "before": null,
+      "after": "2eae97d0ae6e2d7fbe656408830a3d2e4dfbcabd1419047f232b90041f72ad53"
+    },
+    "updater/BUILD.md": {
+      "before": null,
+      "after": "c998a394e28f4d95acc3b95e8164e214147cd07685b710fe9e8317d8ade751c4"
+    },
+    "updater/DISTRIBUTION-STATUS.md": {
+      "before": null,
+      "after": "5c90e3cb7bca938438db7c9323ca2ab087fe082fcbffa4392ccba86b29233cd8"
+    },
+    "updater/FIX-LAUNCHER-LABEL.cmd": {
+      "before": null,
+      "after": "9e4b31871edcced5b7f33f0b0b635ae302657393d07273296c06a715c9a2545b"
+    },
+    "updater/LICENSE": {
+      "before": null,
+      "after": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "updater/LICENSING.md": {
+      "before": null,
+      "after": "2071b7d1afec9d7ce54002b96aa647dc8336ba8dcbff9fa1fc83c821e5450b53"
+    },
+    "updater/README.txt": {
+      "before": null,
+      "after": "6888af8e3a428da23de8b9181e14b960974aee969cf76e05ac171c1de16c064b"
+    },
+    "updater/RELEASE-NOTES.md": {
+      "before": null,
+      "after": "df7df7d2d82759e7b81876ef617e26a6140b923a7cfa6d34716362df7e9ab677"
+    },
+    "updater/RELEASE-VALIDATION.txt": {
+      "before": null,
+      "after": "39b52407b4f690ce10600013829cff54bad9471f92af57d45427d5e3d83c12ce"
+    },
+    "updater/ROLLBACK-v0.1.1.cmd": {
+      "before": null,
+      "after": "526ce2dab5343a48ffd21ce8fd07e93390000a47e779c6655db7566a7d04a025"
+    },
+    "updater/TheLastStoryLauncher.py": {
+      "before": null,
+      "after": "a1eeb94e699d4f87efc6b6a9a30f6cb15924842e06423c0f6f7087bd6df381c6"
+    },
+    "updater/UPDATE-v0.1.1.cmd": {
+      "before": null,
+      "after": "d3f1f58b54e7b49a723725169077a8648c4d5290ad0823ce8fd81b07074deff6"
+    },
+    "updater/build_fix.py": {
+      "before": null,
+      "after": "f40ecf6ae07d7f1a634aed1ae54063db9a15f1446ecbeba0c0f982b4641fd4b5"
+    },
+    "updater/launcher_label_fix.py": {
+      "before": null,
+      "after": "e6e6c63789320c14bda83d3cf97f18492d944ff028e832f3906168f605f0648a"
+    },
+    "updater/package_update.py": {
+      "before": null,
+      "after": "1ff370b49a69d56f35b930c5e14e63796fc2edf86b2ae9006493b07d1570b23e"
+    },
+    "updater/runtime_dlls.py": {
+      "before": null,
+      "after": "f4fe51b6146a6cc277f1ffa224111b4efed9418b6ba98dc68437907ea87ec12f"
+    },
+    "builder/source-manifest.json": {
+      "before": "7860da0d3ea2a6bb04b1aa4f72bda1c6cb745c217db080bf366d65a97e02bfbe",
+      "after": "bc8348cac71330a040c53a98525970baf1fe96ceb782abfcf941ebe7d14f36d6"
+    },
+    "release6r/candidate-manifest.json": {
+      "before": null,
+      "after": "cd08958441f6b7c9ecddcde51b73b0b284b077a99f43bf832e61d84a6dc73ce1"
+    },
+    "release6r/local-toolchain-manifest.json": {
+      "before": null,
+      "after": "16963e6a4c5743a5c6bb62fa32bd8b1cf61149e2f00faedd8e70a46567adc3d8"
+    },
+    "updater/update-files.json": {
+      "before": null,
+      "after": "a3724157d1cc93e2046648756c44d42b85462ad375e3e1ef1603ccc280c960a7"
+    }
+  },
+  "browser_batches": [
+    {
+      "batch": 1,
+      "files": [
+        ".gitattributes",
+        ".gitignore",
+        "CHANGELOG.md",
+        "INSTALLATION.md",
+        "LICENSE",
+        "LICENSING.md",
+        "README.md",
+        "builder/README.md",
+        "builder/assemble_portable_setup.py",
+        "builder/build_from_dump.py",
+        "builder/build_helpers.py",
+        "builder/game_input.py",
+        "builder/input_probe.py",
+        "builder/local-kit-identity.json",
+        "builder/runtime_dlls.py",
+        "builder/setup_gui.pyw",
+        "builder/test_disc_reader.py",
+        "builder/test_game_input.py",
+        "builder/test_launcher_labels.py",
+        "docs/BUILD-STATUS.md",
+        "docs/GITHUB-IMPORT.md",
+        "docs/RELEASE-NOTES-v0.1.1.md",
+        "docs/RELEASE-STATUS-v0.1.1.md",
+        "docs/ROADMAP.md",
+        "launcher/TheLastStoryLauncher.py",
+        "release6r/build_fix.py",
+        "release6r/candidate/LICENSE",
+        "release6r/candidate/LICENSING.md",
+        "release6r/candidate/compile_dual_tev.py",
+        "release6r/candidate/compile_spirv.py",
+        "release6r/candidate/docs/BUILD-STATUS.md",
+        "release6r/candidate/docs/CREDITS-AND-LICENSING.md",
+        "release6r/candidate/docs/DEPENDENCY-EVIDENCE.json",
+        "release6r/candidate/docs/DOLPHIN-PROVENANCE.md",
+        "release6r/candidate/docs/EXTRACTED-FOLDER-RELEASE.md",
+        "release6r/candidate/docs/GITHUB-IMPORT.md",
+        "release6r/candidate/docs/PORTABLE-SETUP.md",
+        "release6r/candidate/docs/REDISTRIBUTION-EVIDENCE.md",
+        "release6r/candidate/docs/RELEASE-AUDIT-v0.1.0.md",
+        "release6r/candidate/docs/RELEASE-COMPLIANCE-NEXT.md",
+        "release6r/candidate/docs/RELEASE-STATUS-v0.1.0.md",
+        "release6r/candidate/docs/RESOURCE-PROVENANCE.json",
+        "release6r/candidate/docs/ROADMAP.md",
+        "release6r/candidate/docs/license-supplement/NOTICE-HASHES.json",
+        "release6r/candidate/docs/license-supplement/Pillow-12.3.0-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/README.md",
+        "release6r/candidate/docs/license-supplement/UPSTREAM-FILES.json",
+        "release6r/candidate/docs/license-supplement/common/Apache-2.0",
+        "release6r/candidate/docs/license-supplement/common/GPL-2",
+        "release6r/candidate/docs/license-supplement/common/GPL-3",
+        "release6r/candidate/docs/license-supplement/common/LGPL-2.1",
+        "release6r/candidate/docs/license-supplement/common/LGPL-3",
+        "release6r/candidate/docs/license-supplement/dolphin/COPYING",
+        "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.cpp",
+        "release6r/candidate/docs/license-supplement/dolphin/DSYSignatureDB.h",
+        "release6r/candidate/docs/license-supplement/dolphin/GPL-2.0-or-later.txt",
+        "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.cpp",
+        "release6r/candidate/docs/license-supplement/dolphin/SignatureDB.h",
+        "release6r/candidate/docs/license-supplement/dolphin/dsp_rom_readme.txt",
+        "release6r/candidate/docs/license-supplement/dolphin/font-licenses.txt",
+        "release6r/candidate/docs/license-supplement/dolphin/generate_coefs.py",
+        "release6r/candidate/docs/license-supplement/upstream/AMD-CAS-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/AMD-FSR-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/CMake-3.31.12-Copyright.txt",
+        "release6r/candidate/docs/license-supplement/upstream/Inter-OFL-reference.txt",
+        "release6r/candidate/docs/license-supplement/upstream/Ninja-1.13.2-COPYING.txt",
+        "release6r/candidate/docs/license-supplement/upstream/OpenSSL-3.0.15-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/PyCryptodome-3.22.0-LICENSE.rst",
+        "release6r/candidate/docs/license-supplement/upstream/SPIRV-Headers-1.4.309.0-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/SPIRV-Tools-1.4.309.0-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/Tcl-8.6.14-license.terms",
+        "release6r/candidate/docs/license-supplement/upstream/Tk-8.6.14-license.terms",
+        "release6r/candidate/docs/license-supplement/upstream/Vulkan-Headers-1.4.309.0-LICENSE.md",
+        "release6r/candidate/docs/license-supplement/upstream/glslang-1.4.309.0-LICENSE.txt",
+        "release6r/candidate/docs/license-supplement/upstream/zlib-1.3.1-LICENSE.txt",
+        "release6r/candidate/docs/source-provenance.json",
+        "release6r/candidate/docs/third-party/dolphin/COPYING",
+        "release6r/candidate/docs/third-party/dolphin/GPL-2.0-or-later.txt",
+        "release6r/candidate/docs/third-party/dolphin/dsp_rom_readme.txt",
+        "release6r/candidate/docs/third-party/dolphin/font-licenses.txt"
+      ]
+    },
+    {
+      "batch": 2,
+      "files": [
+        "release6r/candidate/docs/third-party/dolphin/generate_coefs.py",
+        "release6r/candidate/docs/third-party/tev-rebuild/README.md",
+        "release6r/candidate/docs/third-party/tev-rebuild/SOURCE-HASHES.json",
+        "release6r/candidate/docs/third-party/tev-rebuild/export_tev.cpp",
+        "release6r/candidate/docs/third-party/tev-rebuild/rebuild.py",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_000.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_001.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_002.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_003.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_004.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_005.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_006.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_007.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_008.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_009.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_010.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_011.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_012.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_013.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_014.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_015.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_016.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_017.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_018.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_019.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_020.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_021.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_022.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_023.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_024.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_025.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_026.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_027.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_028.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_029.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_030.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_031.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_032.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_033.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_034.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_035.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_036.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_037.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_038.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_039.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_040.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_041.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_042.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_043.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_044.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_045.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_046.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_047.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_048.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_049.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_050.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_051.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_052.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_053.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_054.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_055.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_056.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_057.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_058.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_059.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_060.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_061.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_062.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_063.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_064.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_065.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_066.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_067.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_068.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_069.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_070.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_071.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_072.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_073.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_074.vert"
+      ]
+    },
+    {
+      "batch": 3,
+      "files": [
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_075.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_076.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_077.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_078.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_079.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_080.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_081.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_082.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_083.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_084.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_085.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_086.vert",
+        "release6r/candidate/docs/third-party/tev-rebuild/vertex-sources/tev_087.vert",
+        "release6r/candidate/docs/verification.md",
+        "release6r/candidate/launcher/tls_graphics_launch.py",
+        "release6r/candidate/launcher/tls_runtime_features.py",
+        "release6r/candidate/offline-tests/allocation_shader_6i_test.cpp",
+        "release6r/candidate/offline-tests/cache_reliability_test.cpp",
+        "release6r/candidate/offline-tests/capture_prefetch_6o_test.cpp",
+        "release6r/candidate/offline-tests/cpu_profile_nested_test.cpp",
+        "release6r/candidate/offline-tests/depth_coverage_6d_test.cpp",
+        "release6r/candidate/offline-tests/depth_resolve_command_6d_test.cpp",
+        "release6r/candidate/offline-tests/descriptor_reuse_mock_test.cpp",
+        "release6r/candidate/offline-tests/draw_prepare_regression.cpp",
+        "release6r/candidate/offline-tests/drawdone_6n_regression.py",
+        "release6r/candidate/offline-tests/efb_cache_regression.py",
+        "release6r/candidate/offline-tests/export_utility_shaders.cpp",
+        "release6r/candidate/offline-tests/field_xf_shader_6g_test.cpp",
+        "release6r/candidate/offline-tests/filter_override_test.cpp",
+        "release6r/candidate/offline-tests/fog_host_config_test.cpp",
+        "release6r/candidate/offline-tests/graphics_backend_test.cpp",
+        "release6r/candidate/offline-tests/gx_stream_scheduler_mock.cpp",
+        "release6r/candidate/offline-tests/hybrid_6k_test.cpp",
+        "release6r/candidate/offline-tests/hybrid_layout_6m_mock_test.cpp",
+        "release6r/candidate/offline-tests/hybrid_mode_6l_test.cpp",
+        "release6r/candidate/offline-tests/index_shader_abi_test.py",
+        "release6r/candidate/offline-tests/integrated_6b_gpu_mock_test.py",
+        "release6r/candidate/offline-tests/lookahead_6o_regression.py",
+        "release6r/candidate/offline-tests/msaa_regression.py",
+        "release6r/candidate/offline-tests/native_batch_regression.py",
+        "release6r/candidate/offline-tests/native_primitive_regression.py",
+        "release6r/candidate/offline-tests/native_stream_regression.py",
+        "release6r/candidate/offline-tests/native_texture_cache_regression.py",
+        "release6r/candidate/offline-tests/native_texture_retire_bridge_regression.py",
+        "release6r/candidate/offline-tests/native_texture_retirement_test.cpp",
+        "release6r/candidate/offline-tests/new_game_shader_cache_test.cpp",
+        "release6r/candidate/offline-tests/optimization_6j_test.cpp",
+        "release6r/candidate/offline-tests/pe_factor_test.cpp",
+        "release6r/candidate/offline-tests/pipeline_disk_cache_test.cpp",
+        "release6r/candidate/offline-tests/pipeline_recipe_test.cpp",
+        "release6r/candidate/offline-tests/prepare_gpu_mock_test.py",
+        "release6r/candidate/offline-tests/prepare_worker_test.cpp",
+        "release6r/candidate/offline-tests/readback_6h_test.cpp",
+        "release6r/candidate/offline-tests/readback_call_regression.py",
+        "release6r/candidate/offline-tests/recipe_checkpoint_6o.py",
+        "release6r/candidate/offline-tests/retrace_cache_6f_test.cpp",
+        "release6r/candidate/offline-tests/runtime_shader_cache_test.cpp",
+        "release6r/candidate/offline-tests/scene_blur_regression.py",
+        "release6r/candidate/offline-tests/scene_guard_test.cpp",
+        "release6r/candidate/offline-tests/selfshadow_gpu_regression.py",
+        "release6r/candidate/offline-tests/selfshadow_native_capture_regression.py",
+        "release6r/candidate/offline-tests/selfshadow_plan_test.cpp",
+        "release6r/candidate/offline-tests/selfshadow_shader_parity.py",
+        "release6r/candidate/offline-tests/shader_disk_cache_test.cpp",
+        "release6r/candidate/offline-tests/shader_priority_6q_test.cpp",
+        "release6r/candidate/offline-tests/shared_efb_geometry_test.cpp",
+        "release6r/candidate/offline-tests/shared_render_state_parity.cpp",
+        "release6r/candidate/offline-tests/smaa_source_parity.py",
+        "release6r/candidate/offline-tests/ssao_contact_reference_test.py",
+        "release6r/candidate/offline-tests/ssao_gpu_regression.py",
+        "release6r/candidate/offline-tests/ssao_runtime_mode_test.cpp",
+        "release6r/candidate/offline-tests/ssao_viewport_projection_test.cpp",
+        "release6r/candidate/offline-tests/ssao_viewport_shader_test.py",
+        "release6r/candidate/offline-tests/startup_and_draw_run_test.cpp",
+        "release6r/candidate/offline-tests/startup_device_6r_mock.py",
+        "release6r/candidate/offline-tests/startup_recovery_6r_test.cpp",
+        "release6r/candidate/offline-tests/tev_pixel_test.cpp",
+        "release6r/candidate/offline-tests/texture_ranges_6l_test.cpp",
+        "release6r/candidate/offline-tests/trace_checkpoint_6o.py",
+        "release6r/candidate/offline-tests/trace_profile_6p.py"
+      ]
+    },
+    {
+      "batch": 4,
+      "files": [
+        "release6r/candidate/offline-tests/trace_seed_6l.py",
+        "release6r/candidate/offline-tests/trace_seed_6m.py",
+        "release6r/candidate/offline-tests/upload_arena_6i_regression.py",
+        "release6r/candidate/offline-tests/utility_plan_test.cpp",
+        "release6r/candidate/offline-tests/utility_shader_source_test.cpp",
+        "release6r/candidate/offline-tests/watchdog_6o_regression.py",
+        "release6r/candidate/offline-tests/xf_dirty_pages_test.cpp",
+        "release6r/candidate/offline-tests/xf_intern_test.cpp",
+        "release6r/candidate/shaders/efb_bloom.frag",
+        "release6r/candidate/shaders/efb_copy.frag",
+        "release6r/candidate/shaders/efb_copy.vert",
+        "release6r/candidate/shaders/efb_mask_clear.frag",
+        "release6r/candidate/shaders/efb_msaa_depth.frag",
+        "release6r/candidate/shaders/gx_line.geom",
+        "release6r/candidate/shaders/gx_point.geom",
+        "release6r/candidate/shaders/scene_dof.frag",
+        "release6r/candidate/shaders/scene_dof.vert",
+        "release6r/candidate/shaders/scene_ssao_ao.frag",
+        "release6r/candidate/shaders/scene_ssao_blend.frag",
+        "release6r/candidate/shaders/scene_ssao_filter.frag",
+        "release6r/candidate/shaders/shadow_depth.frag",
+        "release6r/candidate/shaders/shadow_light.vert",
+        "release6r/candidate/shaders/shadow_overlay.frag",
+        "release6r/candidate/shaders/shadow_receiver.vert",
+        "release6r/candidate/shaders/tev_000.frag",
+        "release6r/candidate/shaders/tev_001.frag",
+        "release6r/candidate/shaders/tev_002.frag",
+        "release6r/candidate/shaders/tev_003.frag",
+        "release6r/candidate/shaders/tev_004.frag",
+        "release6r/candidate/shaders/tev_005.frag",
+        "release6r/candidate/shaders/tev_006.frag",
+        "release6r/candidate/shaders/tev_007.frag",
+        "release6r/candidate/shaders/tev_008.frag",
+        "release6r/candidate/shaders/tev_009.frag",
+        "release6r/candidate/shaders/tev_010.frag",
+        "release6r/candidate/shaders/tev_011.frag",
+        "release6r/candidate/shaders/tev_012.frag",
+        "release6r/candidate/shaders/tev_013.frag",
+        "release6r/candidate/shaders/tev_014.frag",
+        "release6r/candidate/shaders/tev_015.frag",
+        "release6r/candidate/shaders/tev_016.frag",
+        "release6r/candidate/shaders/tev_017.frag",
+        "release6r/candidate/shaders/tev_018.frag",
+        "release6r/candidate/shaders/tev_019.frag",
+        "release6r/candidate/shaders/tev_020.frag",
+        "release6r/candidate/shaders/tev_021.frag",
+        "release6r/candidate/shaders/tev_022.frag",
+        "release6r/candidate/shaders/tev_023.frag",
+        "release6r/candidate/shaders/tev_024.frag",
+        "release6r/candidate/shaders/tev_025.frag",
+        "release6r/candidate/shaders/tev_026.frag",
+        "release6r/candidate/shaders/tev_027.frag",
+        "release6r/candidate/shaders/tev_028.frag",
+        "release6r/candidate/shaders/tev_029.frag",
+        "release6r/candidate/shaders/tev_030.frag",
+        "release6r/candidate/shaders/tev_031.frag",
+        "release6r/candidate/shaders/tev_032.frag",
+        "release6r/candidate/shaders/tev_033.frag",
+        "release6r/candidate/shaders/tev_034.frag",
+        "release6r/candidate/shaders/tev_035.frag",
+        "release6r/candidate/shaders/tev_036.frag",
+        "release6r/candidate/shaders/tev_037.frag",
+        "release6r/candidate/shaders/tev_038.frag",
+        "release6r/candidate/shaders/tev_039.frag",
+        "release6r/candidate/shaders/tev_040.frag",
+        "release6r/candidate/shaders/tev_041.frag",
+        "release6r/candidate/shaders/tev_042.frag",
+        "release6r/candidate/shaders/tev_043.frag",
+        "release6r/candidate/shaders/tev_044.frag",
+        "release6r/candidate/shaders/tev_045.frag",
+        "release6r/candidate/shaders/tev_046.frag",
+        "release6r/candidate/shaders/tev_047.frag",
+        "release6r/candidate/shaders/tev_048.frag",
+        "release6r/candidate/shaders/tev_049.frag",
+        "release6r/candidate/shaders/tev_050.frag",
+        "release6r/candidate/shaders/tev_051.frag",
+        "release6r/candidate/shaders/tev_052.frag",
+        "release6r/candidate/shaders/tev_053.frag",
+        "release6r/candidate/shaders/tev_054.frag",
+        "release6r/candidate/shaders/tev_055.frag"
+      ]
+    },
+    {
+      "batch": 5,
+      "files": [
+        "release6r/candidate/shaders/tev_056.frag",
+        "release6r/candidate/shaders/tev_057.frag",
+        "release6r/candidate/shaders/tev_058.frag",
+        "release6r/candidate/shaders/tev_059.frag",
+        "release6r/candidate/shaders/tev_060.frag",
+        "release6r/candidate/shaders/tev_061.frag",
+        "release6r/candidate/shaders/tev_062.frag",
+        "release6r/candidate/shaders/tev_063.frag",
+        "release6r/candidate/shaders/tev_064.frag",
+        "release6r/candidate/shaders/tev_065.frag",
+        "release6r/candidate/shaders/tev_066.frag",
+        "release6r/candidate/shaders/tev_067.frag",
+        "release6r/candidate/shaders/tev_068.frag",
+        "release6r/candidate/shaders/tev_069.frag",
+        "release6r/candidate/shaders/tev_070.frag",
+        "release6r/candidate/shaders/tev_071.frag",
+        "release6r/candidate/shaders/tev_072.frag",
+        "release6r/candidate/shaders/tev_073.frag",
+        "release6r/candidate/shaders/tev_074.frag",
+        "release6r/candidate/shaders/tev_075.frag",
+        "release6r/candidate/shaders/tev_076.frag",
+        "release6r/candidate/shaders/tev_077.frag",
+        "release6r/candidate/shaders/tev_078.frag",
+        "release6r/candidate/shaders/tev_079.frag",
+        "release6r/candidate/shaders/tev_080.frag",
+        "release6r/candidate/shaders/tev_081.frag",
+        "release6r/candidate/shaders/tev_082.frag",
+        "release6r/candidate/shaders/tev_083.frag",
+        "release6r/candidate/shaders/tev_084.frag",
+        "release6r/candidate/shaders/tev_085.frag",
+        "release6r/candidate/shaders/tev_086.frag",
+        "release6r/candidate/shaders/tev_087.frag",
+        "release6r/candidate/shaders/uber_gx.frag",
+        "release6r/candidate/shaders/uber_gx.vert",
+        "release6r/candidate/shaders/uber_gx_dual.frag",
+        "release6r/candidate/shaders/utility.vert",
+        "release6r/candidate/shaders/utility_cas.frag",
+        "release6r/candidate/shaders/utility_easu.frag",
+        "release6r/candidate/shaders/utility_fxaa.frag",
+        "release6r/candidate/shaders/utility_rcas.frag",
+        "release6r/candidate/shaders/utility_smaa_blend.frag",
+        "release6r/candidate/shaders/utility_smaa_edge.frag",
+        "release6r/candidate/shaders/utility_smaa_weight.frag",
+        "release6r/candidate/source/.recomp.json",
+        "release6r/candidate/source/LICENSE",
+        "release6r/candidate/source/README.md",
+        "release6r/candidate/source/tools/__init__.py",
+        "release6r/candidate/source/tools/apply_thp_guard.py",
+        "release6r/candidate/source/tools/dolphin.py",
+        "release6r/candidate/source/tools/look.py",
+        "release6r/candidate/source/tools/master-generated-hashes.json",
+        "release6r/candidate/source/tools/names-manual.tsv",
+        "release6r/candidate/source/tools/names.py",
+        "release6r/candidate/source/tools/neighbors.py",
+        "release6r/candidate/source/tools/shaderlist.txt",
+        "release6r/candidate/source/tools/sigmatch.py",
+        "release6r/candidate/source/tools/tls-hooks.txt",
+        "release6r/candidate/source/tools/tls.cmake",
+        "release6r/candidate/source/tools/tls.cpp",
+        "release6r/candidate/source/tools/verify_master_generated.py",
+        "release6r/candidate/source/tools/verify_thp_binary.py",
+        "release6r/candidate/source/wiikit/LICENSE",
+        "release6r/candidate/source/wiikit/README.md",
+        "release6r/candidate/source/wiikit/__init__.py",
+        "release6r/candidate/source/wiikit/aes.py",
+        "release6r/candidate/source/wiikit/cw.py",
+        "release6r/candidate/source/wiikit/dol.py",
+        "release6r/candidate/source/wiikit/dsp.py",
+        "release6r/candidate/source/wiikit/gxtex.py",
+        "release6r/candidate/source/wiikit/ppc.py",
+        "release6r/candidate/source/wiikit/profile.py",
+        "release6r/candidate/source/wiikit/recomp/__init__.py",
+        "release6r/candidate/source/wiikit/recomp/__main__.py",
+        "release6r/candidate/source/wiikit/recomp/discover.py",
+        "release6r/candidate/source/wiikit/recomp/emit.py",
+        "release6r/candidate/source/wiikit/recomp/program.py",
+        "release6r/candidate/source/wiikit/rso.py",
+        "release6r/candidate/source/wiikit/runtime/audio.cpp",
+        "release6r/candidate/source/wiikit/runtime/ax.cpp",
+        "release6r/candidate/source/wiikit/runtime/boot.cpp"
+      ]
+    },
+    {
+      "batch": 6,
+      "files": [
+        "release6r/candidate/source/wiikit/runtime/boot.h",
+        "release6r/candidate/source/wiikit/runtime/core.cpp",
+        "release6r/candidate/source/wiikit/runtime/disc.cpp",
+        "release6r/candidate/source/wiikit/runtime/disc.h",
+        "release6r/candidate/source/wiikit/runtime/gl.h",
+        "release6r/candidate/source/wiikit/runtime/gx.cpp",
+        "release6r/candidate/source/wiikit/runtime/gx_render_commands.cpp",
+        "release6r/candidate/source/wiikit/runtime/gx_render_commands.hpp",
+        "release6r/candidate/source/wiikit/runtime/gxshader.cpp",
+        "release6r/candidate/source/wiikit/runtime/gxtex.cpp",
+        "release6r/candidate/source/wiikit/runtime/gxtex.h",
+        "release6r/candidate/source/wiikit/runtime/hooks.txt",
+        "release6r/candidate/source/wiikit/runtime/hw.cpp",
+        "release6r/candidate/source/wiikit/runtime/ios.cpp",
+        "release6r/candidate/source/wiikit/runtime/linkcheck.cpp",
+        "release6r/candidate/source/wiikit/runtime/mem.cpp",
+        "release6r/candidate/source/wiikit/runtime/mem.h",
+        "release6r/candidate/source/wiikit/runtime/os.cpp",
+        "release6r/candidate/source/wiikit/runtime/ppc.h",
+        "release6r/candidate/source/wiikit/runtime/rso.cpp",
+        "release6r/candidate/source/wiikit/runtime/rt.h",
+        "release6r/candidate/source/wiikit/runtime/runtime.cmake",
+        "release6r/candidate/source/wiikit/runtime/services_stub.cpp",
+        "release6r/candidate/source/wiikit/runtime/sysconf.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_6e_trace.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_dof_high_v1.inl",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_backend.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_backend_adapters.inl",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_bloom.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_dof.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_efb_geometry.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_msaa.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_pixel_uniforms.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_render_state.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_scene_guard.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_plan.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_selfshadow_shaders.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_smaa.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_texture.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_plan.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_graphics_utility_shaders.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_gx_record_dispatch.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_msaa_v1.inl",
+        "release6r/candidate/source/wiikit/runtime/tls_precache_font.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_selfshadow_v1.inl",
+        "release6r/candidate/source/wiikit/runtime/tls_smaa_areatex.h",
+        "release6r/candidate/source/wiikit/runtime/tls_smaa_searchtex.h",
+        "release6r/candidate/source/wiikit/runtime/tls_smaa_vendor.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_ssao_experiment_v0.inl",
+        "release6r/candidate/source/wiikit/runtime/tls_ssao_runtime_mode.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_alpha_spirv.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_batch_limits.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_cache_io.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_cpu_profile.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_depth_coverage.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_depth_spirv.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_descriptor_reuse.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_device.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_device.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_draw_prepare.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_draw_run.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_converter.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_mask_clear.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_memory_6n.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_prewarm_6m.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_efb_revision_cache.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_frame_intervals.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_frame_scheduler.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_gx_projection.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_gx_record_player.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_hybrid_6k.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_live_bridge.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_live_raster.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_mip_chain.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_missing_shaders.hpp"
+      ]
+    },
+    {
+      "batch": 7,
+      "files": [
+        "release6r/candidate/source/wiikit/runtime/tls_vk_msaa_depth_resolve.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_native_gx_renderer.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_native_presenter.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_pe_state.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_disk_cache.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_lookahead.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_pipeline_recipes.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_prepare_worker.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_present_compositor.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_readback_6h.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_retrace_priority.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_runtime_shaders.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_scene_blur.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_selfshadow.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_shader_disk_cache.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_spirv.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_ssao.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_startup_recovery.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_startup_workers.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_swapchain.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_bindings.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_capture.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_gpu.inc",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_program_db.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_spirv.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_tev_uniforms.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_texture_pool_6l.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_upload_arena_6i.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_upload_worker.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_utility_passes.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_vi_field.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_wsi.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_wsi_retirement_6m.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xf_intern.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xf_pages.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_capture.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_crop.hpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.cpp",
+        "release6r/candidate/source/wiikit/runtime/tls_vk_xfb_images.hpp",
+        "release6r/candidate/source/wiikit/runtime/video.cpp",
+        "release6r/candidate/source/wiikit/runtime/video.h",
+        "release6r/candidate/source/wiikit/runtime/wiiboot.cpp",
+        "release6r/candidate/source/wiikit/runtime/wpad.cpp",
+        "release6r/candidate/source/wiikit/rvz.py",
+        "release6r/candidate/source/wiikit/tpl.py",
+        "release6r/candidate/source/wiikit/u8.py",
+        "release6r/candidate/validate_shipped_spirv.py",
+        "updater/BUILD.md",
+        "updater/DISTRIBUTION-STATUS.md",
+        "updater/FIX-LAUNCHER-LABEL.cmd",
+        "updater/LICENSE",
+        "updater/LICENSING.md",
+        "updater/README.txt",
+        "updater/RELEASE-NOTES.md",
+        "updater/RELEASE-VALIDATION.txt",
+        "updater/ROLLBACK-v0.1.1.cmd",
+        "updater/TheLastStoryLauncher.py",
+        "updater/UPDATE-v0.1.1.cmd",
+        "updater/build_fix.py",
+        "updater/launcher_label_fix.py",
+        "updater/package_update.py",
+        "updater/runtime_dlls.py",
+        "builder/source-manifest.json",
+        "release6r/candidate-manifest.json",
+        "release6r/local-toolchain-manifest.json",
+        "updater/update-files.json"
+      ]
+    }
+  ]
+}

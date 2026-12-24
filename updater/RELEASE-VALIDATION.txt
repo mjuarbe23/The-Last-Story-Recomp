@@ -1,0 +1,22 @@
+THE LAST STORY: RECOMPILED v0.1.1 — CLEAN PACKAGE VALIDATION
+December 24, 2026. RC3 is a packaging/documentation revision only.
+Exact prior tested 6R candidate preserved; 507 source files verified in
+both packages. Full setup kit preserved byte-for-byte from RC2 (11399
+offline dependency files, 805 manifest-tracked source files verified).
+ISO, single WBFS, two-part WBFS, extracted DATA checks and extraction
+passed with actual restored AES and reader against synthetic fixtures;
+all 1009 extracted files matched SHA-256; original input unchanged;
+missing split part rejected. Reader module hashes match RC2.
+Owner previously verified real split WBFS input: 12913 files / 5.03 GB;
+fresh source build completed and both backends reached matching gameplay.
+49 builder unit tests passed. Separate host label/upgrade transaction
+test passed, including already-upgraded RC1, fresh RC1 receipt,
+rollback, conflict and simulated failure. Exact launcher label payload
+is included in both packages, and missing runtime DLL repair retained.
+Original license and corresponding-source supplements retained unchanged;
+all 31 notice hashes verified. No new gameplay/renderer changes.
+User reported running the updater on a fresh working v0.1.0 install;
+actual label/display and post-upgrade backend verification still pending.
+No claim of complete third-party licensing clearance. This updater
+contains no private multi-format reader or embedded reader key material;
+the reader dependency fix is integrated in the separate full setup.

@@ -1,4 +1,4 @@
-"""The Last Story — unified native Windows PC launcher v0.9.0.
+"""The Last Story — unified native Windows PC launcher.
 
 A presentation-only front end for the established native wiikit executable.
 It retains the tested runtime launch logic, compiled-capability checks and existing
@@ -26,7 +26,45 @@ import tls_nand_backup
 import tls_controller_studio as studio
 import tls_keyboard_studio as kb
 
-VERSION = "0.10.5-unified-early-access"
+BASE_RELEASE = "0.1.0"
+RELEASE_VERSION = "0.1.1"
+RELEASE_CANDIDATE = "v0.1.1-opt-test-6r-startup-recovery"
+RELEASE_SOURCE_SHA256 = "cd08958441f6b7c9ecddcde51b73b0b284b077a99f43bf832e61d84a6dc73ce1"
+
+def installed_release(project):
+    """Display the installed release once at startup; never change the runtime."""
+    early = project / "build" / "unified-graphics-r2"
+    try:
+        data = json.loads((early / "Early-Integration.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return BASE_RELEASE
+    except (OSError, ValueError, TypeError):
+        return "unknown"
+    if not isinstance(data, dict):
+        return "unknown"
+    if data.get("optimization_candidate") != RELEASE_CANDIDATE:
+        return BASE_RELEASE
+    # The original full RC1 recorded 6R and its source hash, but not the
+    # release_version key. Its completed-build marker identifies that path.
+    explicit = data.get("release_version") in ("0.1.1-rc1", RELEASE_VERSION)
+    if not explicit:
+        try:
+            explicit = (data.get("release_version") is None and
+                (project.parent / "BUILD-COMPLETED-NOT-HARDWARE-VERIFIED.txt").read_text(encoding="utf-8").startswith("v0.1.1 RC1 source build completed;"))
+        except OSError:
+            explicit = False
+    if not explicit:
+        return "unknown"
+    if data.get("source_manifest_sha256") != RELEASE_SOURCE_SHA256:
+        return "unknown"
+    try:
+        runtime = graphics_launch.resolve_runtime(project, "Vulkan")
+        if runtime.executable.resolve() != (early / "wiiboot.exe").resolve():
+            return "unknown"
+    except (OSError, ValueError, TypeError, KeyError):
+        return "unknown"
+    return RELEASE_VERSION
+
 # THE LAST STORY / FIELD NOTES — hand-built, screenshot-led visual language.
 # Keep the established launcher settings and runtime behavior intact.
 PALETTE = {
@@ -63,7 +101,8 @@ NAV = [
 class PremiumLauncher(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("The Last Story — v0.1.0 Native PC Launcher")
+        self.release_version = installed_release(core.PROJECT)
+        self.title(f"The Last Story — v{self.release_version} Native PC Launcher")
         if (core.ROOT / "ISOLATED-LAUNCHER-TEST.json").is_file():
             self.title(self.title() + " — ISOLATED TEST (separate saves)")
         # Keep the launcher usable on 1080p displays with Windows scaling.
@@ -230,7 +269,7 @@ class PremiumLauncher(tk.Tk):
         mast_title = tk.Frame(mast, bg=PALETTE["night"])
         mast_title.pack(side="left", anchor="center", pady=15)
         self.label(mast_title, "THE LAST STORY", 25, "white", bg="night", font=SERIF).pack(anchor="w")
-        self.label(mast_title, "NATIVE PC EDITION     /     v0.1.0", 9, "gold", "bold", bg="night").pack(anchor="w", pady=(2, 0))
+        self.label(mast_title, f"NATIVE PC EDITION     /     v{self.release_version}", 9, "gold", "bold", bg="night").pack(anchor="w", pady=(2, 0))
         mast_right = tk.Frame(mast, bg=PALETTE["night"])
         mast_right.pack(side="right", padx=26, anchor="center")
         self.label(mast_right, "OPENGL / VULKAN", 12, "white", "bold", bg="night").pack(anchor="e")
@@ -699,7 +738,7 @@ class PremiumLauncher(tk.Tk):
                 'controller_remap': 'Native controller remapping',
                 'audio_studio': 'Audio Studio',
             }
-            lines = [f"Launcher v{VERSION} — {runtime.api} runtime features", str(runtime.executable), ""]
+            lines = [f"Launcher v{self.release_version} — {runtime.api} runtime features", str(runtime.executable), ""]
             for key, title in names.items():
                 enabled = report['features'].get(key, False)
                 evidence = report['evidence'].get(key, 'not verified')
@@ -1021,7 +1060,7 @@ class PremiumLauncher(tk.Tk):
                 graphics_launch.apply_validation_diagnostics(env, runtime, native_logs)
             flags=getattr(subprocess,"CREATE_NO_WINDOW",0)
             with self.last_log.open("w",encoding="utf-8") as log:
-                log.write(f"The Last Story launcher UI v{VERSION}\n")
+                log.write(f"The Last Story launcher UI v{self.release_version}\n")
                 log.write("Command: "+subprocess.list2cmdline(args)+"\n")
                 log.write("Graphics API: " + runtime.api + "\n")
                 log.write("Renderer settings: self-shadows=" +

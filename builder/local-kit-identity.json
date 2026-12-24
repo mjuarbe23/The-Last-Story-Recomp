@@ -112,8 +112,12 @@
     "source/SDL3/SDL3-3.4.20/x86_64-w64-mingw32/lib/libSDL3.dll.a": "e2b4776d02b0f7ba9bbdc6db64e0de873e37a4c32afcdf276e63766e864fb15a",
     "source/SDL3/SDL3-3.4.20/x86_64-w64-mingw32/lib/libSDL3_test.a": "42031670a510300ddc0402dff09ce829ed165bbbc3823c45ce28b5e67dc3e3a1",
     "source/SDL3/SDL3-3.4.20/x86_64-w64-mingw32/lib/pkgconfig/sdl3.pc": "1ea116b352477466cb2c8a60e9732a7de44bfb04eff2969116e77eaa51b79803",
-    "source/SDL3/SDL3-3.4.20/x86_64-w64-mingw32/share/licenses/SDL3/LICENSE.txt": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd"
+    "source/SDL3/SDL3-3.4.20/x86_64-w64-mingw32/share/licenses/SDL3/LICENSE.txt": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd",
+    "source/pc-thelaststory/wiikit/disc.py": "ae92e545104b688c8e278fe940dda2401104264adadc067bf3247fe1c06020f0",
+    "source/pc-thelaststory/wiikit/aes.py": "2c93eee771535f7c078b4f781c23e2378cacb88b8d48d0e994c60d451898724b",
+    "source/pc-thelaststory/wiikit/rvz.py": "37b23a6dee5026559294d2e2230738bb1c2d29390227b1a4e8adbaf13f0873a5"
   },
   "folder_offline_manifest_sha256": "52bf726b176b722557a81af9561e8bfdc628f4e7a59d1c51e7ea78771c556673",
-  "schema": 1
+  "schema": 1,
+  "private_multiformat_manifest_sha256": "57f97a5f38d61f054fa0dd3bab6c9771dfa7026f13627d59e61f799cb4fc0b48"
 }

@@ -30,13 +30,18 @@ def fixture(root):
 class GameInputTests(unittest.TestCase):
     def setUp(self): self.tmp=tempfile.TemporaryDirectory(); self.root=Path(self.tmp.name)
     def tearDown(self): self.tmp.cleanup()
-    def test_images_rejected(self):
-        for ext in ('.iso','.wbfs','.wbf1','.rvz','.wia','.dol'):
-            p=write(self.root/('game'+ext),b'fixture')
-            with self.assertRaises(RuntimeError): g.classify(p)
-    def test_incomplete_folder_rejected(self):
-        p=self.root/'incomplete'; p.mkdir()
-        with self.assertRaises(RuntimeError): g.classify(p)
+    def test_iso_magic(self):
+        p=write(self.root/'test.ISO',b'SLSEXJ'+bytes(18)+bytes.fromhex('5d1c9ea3')+bytes(4))
+        self.assertEqual(g.classify(p),('iso',p)); self.assertEqual(g.image_parts('iso',p),[p]); p.write_bytes(b'bad')
+        with self.assertRaises(RuntimeError): g.image_parts('iso',p)
+    def test_wbfs_split(self):
+        p=write(self.root/'disc.WBFS',b'WBFS'); p1=write(self.root/'DISC.wbf1',b'part'); p2=write(self.root/'disc.wbf2',b'part')
+        self.assertEqual(g.classify(p),('wbfs',p)); self.assertEqual(g.image_parts('wbfs',p),[p,p1,p2]); p1.unlink()
+        with self.assertRaises(RuntimeError): g.image_parts('wbfs',p)
+        with self.assertRaises(RuntimeError): g.classify(p2)
+    def test_wbfs_single_and_empty(self):
+        p=write(self.root/'disc.wbfs',b'WBFS'); self.assertEqual(g.image_parts('wbfs',p),[p]); write(self.root/'disc.wbf1',b'')
+        with self.assertRaises(RuntimeError): g.image_parts('wbfs',p)
     def test_folder_stage(self):
         root=self.root/'disc'/'DATA'; digest=fixture(root); dest=self.root/'new'
         self.assertEqual(g.classify(root.parent),('folder',root)); self.assertEqual(g.classify(root),('folder',root))
@@ -63,6 +68,11 @@ class GameInputTests(unittest.TestCase):
     def test_nested_fst(self):
         names=b'dir\0file\0'; fst=struct.pack('>9I',0x01000000,0,3,0x01000000,0,3,4,12,4)+names
         with patch.object(g,'MIN_FILES',1): self.assertEqual(g.parse_fst(fst),{'dir/file':4})
+    def test_redirected_companion(self):
+        p=write(self.root/'disc.wbfs',b'WBFS'); target=write(self.root/'other',b'x')
+        try: (self.root/'disc.wbf1').symlink_to(target)
+        except OSError: self.skipTest('Symlinks unavailable')
+        with self.assertRaises(RuntimeError): g.image_parts('wbfs',p)
     def test_redirected_folder_asset(self):
         root=self.root/'disc'; digest=fixture(root); f=root/'files/file0000.dat'; f.unlink(); target=write(self.root/'outside',b'abc')
         try: f.symlink_to(target)

@@ -31,22 +31,28 @@ def local_env(kit):
     return env
 
 def assemble(kit,sdk,out):
+    if (ROOT.parent/'PRIVATE-RC-INPUTS.json').exists(): fail('This RC is already assembled. Use the adjacent Setup.exe; retain the complete license/source supplements.')
     if sys.platform!='win32' or sys.maxsize<2**32: fail('Run assembly on 64-bit Windows using your existing Python.')
     kit=ordinary(kit.absolute()).resolve(strict=True); sdk=ordinary(sdk.absolute()).resolve(strict=True)
     out=safe_output(out,kit,sdk)
     m=verify_source(); verify_kit(kit); sdk_tools(sdk); verify_audited_tools(sdk)
     identity=json.loads((ROOT/'builder/local-kit-identity.json').read_text(encoding='utf-8'))
     mf=ordinary(kit/'offline-toolchain-manifest.json')
-    files=folder_subset(json.loads(mf.read_text(encoding='utf-8'))['files'])
-    lean=folder_manifest_bytes(files)
-    if digest(lean)!=identity['folder_offline_manifest_sha256']: fail('Release-review subset differs from pinned manifest.')
+    if 'private_multiformat_manifest_sha256' in identity:
+        lean=mf.read_bytes()
+        if digest(lean)!=identity['private_multiformat_manifest_sha256']: fail('Private multi-format kit differs from pinned manifest.')
+        files=json.loads(lean)['files']
+    else:
+        files=folder_subset(json.loads(mf.read_text(encoding='utf-8'))['files'])
+        lean=folder_manifest_bytes(files)
+        if digest(lean)!=identity['folder_offline_manifest_sha256']: fail('Release-review subset differs from pinned manifest.')
     resources=identity['files']
     needed=sum((kit/rel).stat().st_size for rel in set(files)|set(resources))
     if shutil.disk_usage(out.parent).free<needed+2*1024**3: fail('Insufficient space for portable setup.')
     out.mkdir(); hold=out/'ASSEMBLY-HOLD.txt'; hold.write_text('Assembly incomplete; do not launch.\n',encoding='utf-8')
     (out/'PRIVATE-LOCAL-ONLY.txt').write_text(NOTICE,encoding='utf-8')
     repo=out/'repository'; newkit=out/'kit'; newsdk=out/'sdk'
-    print('Copying exact v0.1.0 review repository inputs...',flush=True)
+    print('Copying exact v0.1.1 private review source inputs...',flush=True)
     copy_verified(ROOT,repo,m)
     shutil.copy2(ROOT/'builder/source-manifest.json',repo/'builder/source-manifest.json')
     for rel in ('README.md','CHANGELOG.md'):

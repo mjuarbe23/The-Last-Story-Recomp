@@ -91,3 +91,16 @@ ASSEMBLY-HOLD.txt
 PRIVATE-LOCAL-ONLY.txt
 
 TLS_R2_Private_Portable_Setup_Lean/
+
+# v0.1.1: local/private setup, toolchain and installed data must remain untracked
+**/kit/
+**/sdk/
+**/wiikit/disc.py
+**/TLS_v0.1.1_Full_Setup*/
+**/TheLastStory/
+**/Crypto/
+**/vk-cache-fix/
+**/PRIVATE-RC-INPUTS.json
+
+# This neutral geometric launcher icon is a tracked manifest input.
+!/launcher/assets/tls.ico

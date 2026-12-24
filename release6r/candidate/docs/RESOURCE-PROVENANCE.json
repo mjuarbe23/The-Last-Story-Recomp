@@ -1,0 +1,37 @@
+[
+  {
+    "path": "kit/offline/fonts/font_western.bin",
+    "size": 6478,
+    "sha256": "4ad991be2b0aa305f09b90a79fc50f57833b30b008890b5ef1336cc3d9d0bae0",
+    "sha1": "483a17ff25b68a8f18cae691da99f16beefbe370",
+    "status": "private only: exact origin/license verification outstanding"
+  },
+  {
+    "path": "kit/offline/fonts/font_japanese.bin",
+    "size": 259626,
+    "sha256": "38f9f59d505bc4e2d86b0196706195f33ad72b7fe9d029cf263072cde19d044f",
+    "sha1": "7fbbedcc7a1ae00414a4e9e967109cc78be1fe3b",
+    "status": "private only: exact origin/license verification outstanding"
+  },
+  {
+    "path": "kit/offline/fonts/dsp_coef.bin",
+    "size": 4096,
+    "sha256": "d7741279c2e8ec5c5fb318f8fbdd6de6bf583520d288e836a5383233a4238179",
+    "sha1": "c3f1ee843f08cd7d58ea6f9166d25ee8e12280a2",
+    "status": "private only: exact origin/license verification outstanding"
+  },
+  {
+    "path": "kit/resources/totaldb.dsy",
+    "size": 1434668,
+    "sha256": "09fb4a167946dbdfee5890c0f027e40b3eacbb6cc5ee9184adeb9d1a81c2c0aa",
+    "sha1": "82c7c34cbe8ed9c4a3f5395b2ad040252307fc6c",
+    "status": "private only: exact origin/license verification outstanding"
+  },
+  {
+    "path": "kit/source/pc-thelaststory/wiikit/disc.py",
+    "size": 18742,
+    "sha256": "ae92e545104b688c8e278fe940dda2401104264adadc067bf3247fe1c06020f0",
+    "sha1": "857a81e5cb491d359f3e6f8c37991f1868b40b25",
+    "status": "private only: exact origin/license verification outstanding"
+  }
+]

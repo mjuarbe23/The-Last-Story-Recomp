@@ -55,6 +55,48 @@ def run(args: list[str], cwd: Path, log: Path, env: dict):
 
 
 
+def precheck_game_image(dump: Path, project: Path) -> None:
+    """Read ID, fingerprint and file table BEFORE making any output directory."""
+    sys.path.insert(0, str(project))
+    from wiikit import disc
+    from wiikit.disc import open_partition, safe_rel_path
+    if not callable(getattr(disc.aes,'cbc_decrypt',None)) or not callable(getattr(disc.rvz,'Rvz',None)):
+        fail('Private image reader dependencies incomplete. Apply the RC1 reader compatibility patch.')
+    from game_input import parse_fst
+    disk, volume = open_partition(str(dump))
+    try:
+        boot = volume.boot()
+        if boot['raw'][:6] != GAME_ID.encode('ascii'):
+            fail('Wrong game region/ID. Expected NTSC-U SLSEXJ.')
+        if not (0 < boot['fst_size'] <= 64 * 1024 * 1024):
+            fail('Game file-system table is unexpectedly large or empty.')
+        off = boot['dol']
+        length = volume.dol_size(off)
+        if not (2 * 1024 * 1024 <= length <= 32 * 1024 * 1024):
+            fail('Game executable has an unreasonable length.')
+        dol = volume.read(off, length)
+        if len(dol) != length or hashlib.sha256(dol).hexdigest() != DOL_SHA256:
+            fail('Game main.dol fingerprint is not the tested NTSC-U version.')
+        expected = parse_fst(volume.read(boot['fst'], boot['fst_size']))
+        seen = set(); total = 0; count = 0
+        for rel, _, size in volume.files():
+            safe_rel_path(rel)  # rejects path traversal, Windows device names and ADS
+            key = rel.replace('\\', '/').casefold()
+            if key in seen:
+                fail('Game archive contains conflicting case-insensitive file names.')
+            seen.add(key)
+            if not 0 <= size <= 1_500_000_000:
+                fail('Disc file entry has an unreasonable size.')
+            total += size; count += 1
+            if count > 50_000 or total > 10 * 1024**3:
+                fail('Game disc file table exceeds conservative safe limits.')
+        if count != len(expected) or not 1000 <= count <= 50_000:
+            fail('Unexpected number of files in the Wii game image.')
+        print(f'Read-only disc precheck passed: {count} files, {total / 1e9:.2f} GB; verified original DOL.')
+    finally:
+        disk.close()
+
+
 def verify_dol(extract: Path):
     boot = extract / 'sys/boot.bin'
     dol = extract / 'sys/main.dol'

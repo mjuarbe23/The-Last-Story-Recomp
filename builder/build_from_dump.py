@@ -7,9 +7,10 @@ from __future__ import annotations
 import argparse, json, os, shutil, stat, sys
 from portable_sdk import verify_sdk, stage_runtime_sdk
 from lean_toolchain import folder_subset
-from game_input import classify, folder_inventory, stage_folder
+from runtime_dlls import copy_runtime_dlls, RUNTIME_HASHES
+from game_input import classify, image_parts, folder_inventory, stage_folder
 from pathlib import Path
-from build_helpers import sha256, fail, run, verify_dol, normalize_staged_source_times
+from build_helpers import sha256, fail, run, verify_dol, precheck_game_image, normalize_staged_source_times
 ROOT = Path(__file__).resolve().parent.parent
 SDL = Path('SDL3/SDL3-3.4.20/x86_64-w64-mingw32')
 
@@ -30,6 +31,23 @@ def checked(root, rel, digest):
     if not f.is_file() or sha256(f)!=digest: fail('Missing or changed file: '+str(f))
     return f
 
+READER_MODULES=('disc.py','aes.py','rvz.py')
+READER_PREFIX='source/pc-thelaststory/wiikit/'
+
+def reader_sources(kit,root=ROOT):
+    # Exact earlier private module bytes, verified before creating an install.
+    identity=json.loads((root/'builder/local-kit-identity.json').read_text())
+    return {n:checked(kit,READER_PREFIX+n,identity['files'][READER_PREFIX+n]) for n in READER_MODULES}
+
+def stage_reader(kit,package,root=ROOT):
+    package=ordinary(Path(package))
+    if not package.is_dir():fail('Reader staging package missing.')
+    for name,src in reader_sources(kit,root).items():
+        dst=ordinary(package/name)
+        shutil.copy2(src,dst)
+        if sha256(dst)!=sha256(src):fail('Staged private reader module changed: '+name)
+    print('PASS: pinned private reader, AES and RVZ dependency staged.')
+
 def inventory(root):
     result=set()
     for f in ordinary(root).rglob('*'):
@@ -41,7 +59,7 @@ def verify_source(root=ROOT):
     m=json.loads(ordinary(root/'builder/source-manifest.json').read_text(encoding='utf-8'))
     for rel,digest in m.items(): checked(root,rel,digest)
     # Refuse additional executable/code inputs in copied source folders.
-    for name in ('source','launcher','shaders','enhancement-regression','builder'):
+    for name in ('source','launcher','shaders','enhancement-regression','builder','release6r'):
         actual={name+'/'+x for x in inventory(root/name)}
         expected={x for x in m if x.startswith(name+'/')}
         if name=='builder': expected.add('builder/source-manifest.json')
@@ -53,14 +71,17 @@ def verify_kit(kit, identity=None):
     identity=identity or json.loads((ROOT/'builder/local-kit-identity.json').read_text())
     mf=ordinary(kit/'offline-toolchain-manifest.json')
     digest=sha256(mf)
-    if digest != identity['folder_offline_manifest_sha256']: fail('Use the verified extracted-folder-only dependency kit.')
+    private_digest=identity.get('private_multiformat_manifest_sha256')
+    if digest not in (identity['folder_offline_manifest_sha256'],private_digest): fail('Use the exact verified local dependency kit.')
+    multi=digest==private_digest
     resources = identity['files']
     for rel,h in resources.items(): checked(kit,rel,h)
     # Require exact inventory across the complete kit, not merely selected subfolders.
     files=json.loads(mf.read_text())['files']
-    if folder_subset(files)!=files: fail('Invalid extracted-folder-only dependency subset')
+    if not multi and folder_subset(files)!=files: fail('Invalid folder-only dependency subset')
+    if multi and (not any(r.startswith('offline/python/Lib/site-packages/Crypto/') for r in files) or not all(READER_PREFIX+n in resources for n in READER_MODULES)): fail('Incomplete private image reader kit')
     if inventory(kit) != set(resources)|set(files)|{'offline-toolchain-manifest.json'}:
-        fail('Unexpected or missing dependency files in folder-only kit.')
+        fail('Unexpected or missing dependency files in verified kit.')
     if any(not r.startswith('offline/') for r in files): fail('Invalid local toolchain manifest')
     for rel,digest in files.items(): checked(kit,rel,digest)
     actual={'offline/'+x for x in inventory(kit/'offline')}
@@ -76,12 +97,19 @@ def sdk_tools(sdk):
 def validate_destination(dest,dump,kit,sdk):
     dest=ordinary(dest.absolute()).resolve(); selected=ordinary(dump.absolute()).resolve(strict=True)
     kind,dump=classify(selected)
-    parts=[dump]
+    parts=image_parts(kind,dump) if kind!='folder' else [dump]
     if dest.exists() or dest.is_symlink() or not dest.parent.is_dir(): fail('Choose a NEW destination under an existing folder.')
     for protected in (ROOT,kit,sdk,selected,*parts):
         if dest==protected or dest in protected.parents or protected in dest.parents: fail('Destination overlaps protected input: '+str(protected))
-    if shutil.disk_usage(dest.parent).free<16*1024**3: fail('At least 16 GiB free is required.')
+    if shutil.disk_usage(dest.parent).free<24*1024**3: fail('At least 24 GiB free is required.')
     return dest,dump
+
+def validate_bundled_destination(dest,package):
+    # A single dedicated new subfolder keeps portable setup and game together.
+    # Source, kit, SDK, chosen dump and existing destination checks remain in
+    # validate_destination; permitting arbitrary children would risk overlap.
+    if dest==package or dest in package.parents or (package in dest.parents and dest!=package/'TheLastStory'):
+        fail('Choose a new external destination or the dedicated TheLastStory subfolder of this setup.')
 
 def write_receipt(project,exe,dll,compiler,source_manifest,shader_manifest):
     early=project/'build/unified-graphics-r2'
@@ -101,7 +129,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--kit',type=Path,required=True,help='Locally extracted verified private dependency kit; never uploaded to GitHub')
     p.add_argument('--vulkan-sdk',type=Path,required=True,help='Existing locally supplied Vulkan SDK')
-    p.add_argument('--dump',type=Path,help='Extracted NTSC-U DATA folder only'); p.add_argument('--destination',type=Path)
+    p.add_argument('--dump',type=Path,help='NTSC-U ISO, WBFS (first segment), or extracted DATA folder'); p.add_argument('--destination',type=Path)
     p.add_argument('--jobs',type=int,default=2); p.add_argument('--verify-only',action='store_true')
     p.add_argument('--desktop-shortcut',action='store_true',help='Opt in to creating a non-overwriting Desktop shortcut')
     p.add_argument('--bundled',action='store_true',help='Use adjacent private portable setup inputs and stage runtime shader tools')
@@ -118,9 +146,10 @@ def main():
     if not (a.dump and a.destination): fail('Specify both --dump and --destination.')
     if not 1<=a.jobs<=16: fail('Use 1–16 build jobs.')
     dest,dump=validate_destination(a.destination,a.dump,kit,sdk)
-    if a.bundled and (dest==ROOT.parent or ROOT.parent in dest.parents or dest in ROOT.parent.parents): fail('Install outside the portable setup folder.')
+    if a.bundled: validate_bundled_destination(dest,ROOT.parent)
     input_kind,dump=classify(dump)
-    folder_inventory(dump)
+    if input_kind=='folder': folder_inventory(dump)
+    else: image_parts(input_kind,dump)
     print('Game input format:',input_kind)
     python=kit/'offline/python/python.exe'; clang=kit/'offline/clang64/bin/clang++.exe'
     cmake=kit/'offline/cmake/bin/cmake.exe'; ninja=kit/'offline/ninja/ninja.exe'
@@ -128,6 +157,9 @@ def main():
     if Path(sys.executable).resolve()!=python.resolve(): fail('Start this script with the verified kit python.exe and -B.')
     if not sys.dont_write_bytecode: fail('Run the builder with Python -B to avoid modifying the source kit.')
     import tkinter
+    if input_kind!='folder':
+        from Crypto.Cipher import AES
+        reader_sources(kit)
     env=os.environ.copy()
     for k in list(env):
         if k.upper().startswith(('PYTHON','CMAKE_','TLS_','WIIKIT_')) or k.upper() in ('CC','CXX','CFLAGS','CXXFLAGS','CPPFLAGS','LDFLAGS','CPATH','LIBRARY_PATH','PKG_CONFIG_PATH','TCL_LIBRARY','TK_LIBRARY','VULKAN_SDK'):
@@ -140,6 +172,8 @@ def main():
     project=dest/'pc-thelaststory'
     ignore=shutil.ignore_patterns('__pycache__','*.pyc')
     shutil.copytree(ROOT/'source',project,ignore=ignore)
+    if input_kind!='folder':
+        stage_reader(kit,project/'wiikit')
     shutil.copytree(ROOT/'launcher',dest/'TheLastStoryLauncher',ignore=ignore)
     # Local controller photos only; use the neutral icon in source and no game art.
     for rel in json.loads((ROOT/'builder/local-kit-identity.json').read_text())['files']:
@@ -161,7 +195,13 @@ def main():
     shader_manifest.write_text(json.dumps({f.relative_to(work).as_posix():sha256(f) for f in sorted((work/'shaders').iterdir()) if f.is_file()},indent=2)+'\n')
     py=[str(python),'-B']
     def execute(args,cwd=project): run(list(map(str,args)),cwd,log,env)
-    stage_folder(dump,build/'extract')
+    if input_kind=='folder':
+        stage_folder(dump,build/'extract')
+    else:
+        image_parts(input_kind,dump)
+        precheck_game_image(dump,project)
+        execute(py+['-m','wiikit.disc',dump,'--extract',build/'extract'])
+        folder_inventory(build/'extract')
     dol=verify_dol(build/'extract')
     fonts=build/'fonts'; fonts.mkdir()
     for name in ('font_western.bin','font_japanese.bin','dsp_coef.bin'): shutil.copy2(kit/'offline/fonts'/name,fonts/name)
@@ -198,12 +238,29 @@ def main():
     if sha256(compiler)!=compiler_digest: fail('Local shader compiler changed during build.')
     receipt_compiler=stage_runtime_sdk(sdk,dest/'runtime/shader-tools') if a.bundled else compiler
     if sha256(receipt_compiler)!=compiler_digest: fail('Runtime shader compiler copy mismatch.')
-    write_receipt(project,exe,dll,receipt_compiler,work/'source-manifest.json',shader_manifest)
-    shutil.copytree(python.parent,dest/'runtime/python')
+    early=write_receipt(project,exe,dll,receipt_compiler,work/'source-manifest.json',shader_manifest)
+    # Build PATH is temporary; Windows launches both executables with DLLs
+    # resolved beside the executable. Stage exact verified runtime DLLs locally.
+    installed=copy_runtime_dlls(clang.parent,(out,early))
+    rp=early/'Early-Integration.json'
+    receipt=json.loads(rp.read_text(encoding='utf-8'))
+    receipt['runtime_dlls_sha256']=RUNTIME_HASHES
+    rp.write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
+    print('PASS: C++ runtime DLLs staged in both graphics API slots:',len(installed))
+    # Build frozen 6R in an isolated directory from verified generated sources;
+    # the original OpenGL executable remains the v0.1.0 baseline.
+    import importlib.util
+    spec=importlib.util.spec_from_file_location('tls_6r_release',ROOT/'release6r/build_fix.py')
+    mod=importlib.util.module_from_spec(spec);sys.modules[spec.name]=mod;spec.loader.exec_module(mod)
+    mod.validate_payload()
+    mod.build(dest,ROOT.parent,a.jobs,fresh=True)
+    installed=copy_runtime_dlls(clang.parent,(out,early))
+    print('PASS: all runtime DLLs verified after Vulkan build.')
+    shutil.copytree(python.parent,dest/'runtime/python',ignore=shutil.ignore_patterns('Crypto','__pycache__','*.pyc'))
     sys.path.insert(0,str(ROOT/'builder/native_launcher'))
     from create_native_launcher import build as native_launcher
     desktop=native_launcher(dest,python,clang.with_name('clang.exe'),env=env)
-    (dest/'BUILD-COMPLETED-NOT-HARDWARE-VERIFIED.txt').write_text('v0.1.0 review candidate source build completed; fresh OpenGL/Vulkan gameplay and parity not verified. Contains local game data: do not redistribute.\n')
+    (dest/'BUILD-COMPLETED-NOT-HARDWARE-VERIFIED.txt').write_text('v0.1.1 RC1 source build completed; fresh OpenGL/Vulkan gameplay and parity not verified. Contains local game data: do not redistribute.\n')
     hold.unlink()
     try:
         for api in tls_graphics_launch.APIS: tls_graphics_launch.resolve_runtime(project,api)
